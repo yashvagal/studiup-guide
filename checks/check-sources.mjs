@@ -7,7 +7,7 @@
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { join } from 'node:path';
-import { ROOT, exams, facts, posts, todayET, sources, domainAllowed } from '../build/lib.mjs';
+import { ROOT, exams, facts, posts, todayET, sources, domainAllowed, fingerprint, readVerified } from '../build/lib.mjs';
 
 const args = process.argv.slice(2);
 const ALL = args.includes('--all');
@@ -24,15 +24,27 @@ if (args.includes('--since-last-commit')) {
 const TODAY = todayET();
 const SRC = sources();
 const UA = 'Mozilla/5.0 (compatible; StudiUpGuideFactCheck/1.0; +https://guide.studiup.app/about/)';
+const BROWSER_UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 StudiUpGuideFactCheck/1.0';
+const RECORD = args.includes('--record');
 
 const cache = new Map();
 async function pageText(url) {
   if (cache.has(url)) return cache.get(url);
   const p = (async () => {
-    const r = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'text/html,application/pdf;q=0.9,*/*;q=0.8' }, redirect: 'follow', signal: AbortSignal.timeout(30000) });
-    if (!r.ok) throw new Error(`HTTP ${r.status}`);
-    const type = r.headers.get('content-type') || '';
-    const buf = Buffer.from(await r.arrayBuffer());
+    let type = '';
+    let buf;
+    try {
+      const r = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'text/html,application/pdf;q=0.9,*/*;q=0.8', 'Accept-Language': 'en-US,en;q=0.9' }, redirect: 'follow', signal: AbortSignal.timeout(30000) });
+      if (!r.ok) throw new Error(`HTTP ${r.status}`);
+      type = r.headers.get('content-type') || '';
+      buf = Buffer.from(await r.arrayBuffer());
+    } catch (e) {
+      // Some official sites refuse Node's fetch; curl usually gets through.
+      try {
+        buf = execFileSync('curl', ['-sSL', '--compressed', '--max-time', '40', '-A', BROWSER_UA, '-H', 'Accept-Language: en-US,en;q=0.9', url], { maxBuffer: 64 * 1024 * 1024 });
+        type = url.toLowerCase().includes('.pdf') ? 'application/pdf' : 'text/html';
+      } catch { throw e; }
+    }
     let text;
     if (type.includes('pdf') || url.toLowerCase().includes('.pdf')) {
       const tmp = join(process.env.RUNNER_TEMP || '/tmp', `src-${Math.abs(hash(url))}.pdf`);
@@ -88,6 +100,8 @@ async function verify(f, exam) {
 }
 
 const report = { date: TODAY, checked: 0, passed: 0, failed: [], unreachable: [], updated: [] };
+const verified = readVerified();
+const record = (f) => { if (RECORD) verified[fingerprint(f)] = TODAY; };
 let fail = false;
 
 for (const e of exams()) {
@@ -100,6 +114,7 @@ for (const e of exams()) {
     const r = await verify(f, e.slug);
     if (r.ok) {
       report.passed++;
+      record(f);
       if (UPDATE && (f.checked_at !== TODAY || f.status !== 'verified')) {
         if (f.status === 'rechecking') report.updated.push(`${f.id}: matches again, back to verified`);
         f.checked_at = TODAY; f.status = 'verified'; dirty = true;
@@ -122,12 +137,16 @@ for (const p of posts()) {
   for (const f of p.meta.facts || []) {
     report.checked++;
     const r = await verify(f, p.meta.exam);
-    if (r.ok) report.passed++;
+    if (r.ok) { report.passed++; record(f); }
     else if (r.unreachable) { report.unreachable.push(`${rel} "${f.label}": ${r.reason}`); if (!ALL) fail = true; }
     else { report.failed.push(`${rel} "${f.label}: ${f.value}": ${r.reason} [${f.source_url}]`); if (!ALL) fail = true; }
   }
 }
 
+if (RECORD) {
+  mkdirSync(join(ROOT, 'data/state'), { recursive: true });
+  writeFileSync(join(ROOT, 'data/state/verified.json'), JSON.stringify(Object.fromEntries(Object.entries(verified).sort()), null, 1) + '\n');
+}
 if (UPDATE) {
   mkdirSync(join(ROOT, 'data/state'), { recursive: true });
   writeFileSync(join(ROOT, 'data/state/source-check.json'), JSON.stringify(report, null, 1) + '\n');
