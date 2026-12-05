@@ -2,6 +2,8 @@
 // Only exams and targets listed in config/links.json are allowed (no open redirect).
 import links from '../../config/links.json';
 
+export const onRequestHead = (ctx) => onRequestGet(ctx);
+
 export async function onRequestGet({ params, request, env }) {
   const url = new URL(request.url);
   const exam = String(params.exam || '').toLowerCase();
