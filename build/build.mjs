@@ -62,6 +62,8 @@ ${S.live ? '' : '<meta name="robots" content="noindex, nofollow">'}
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0f0f12" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css">
 ${e ? `<link rel="alternate" type="application/rss+xml" title="${e.name} news" href="/${e.slug}/rss.xml">` : ''}
@@ -70,17 +72,19 @@ ${e ? `<link rel="alternate" type="application/rss+xml" title="${e.name} news" h
 <body data-kind="${kind || ''}"${e ? ` style="--c:var(--${e.slug})"` : ''}>
 <a class="skip" href="#main">Skip to content</a>
 ${S.live ? '' : '<div class="preview-bar">Preview for review. Not public yet.</div>'}
-<header class="top"><div class="wrap">
-<a class="brand" href="/" aria-label="StudiUp Guide home">${logo()}<span>studiup</span><small>guide</small></a>
-<nav class="nav" aria-label="Exams">${nav}</nav>
+<header class="nav"><div class="nav-pill">
+<a class="brand" href="/" aria-label="StudiUp Guide home">${logo()}<span class="wordmark">stud<span class="idot">ı</span>up</span><span class="brand-tag">Guide</span></a>
+<div class="nav-right"><nav class="nav-links" aria-label="Exams">${nav}</nav><a class="btn small" href="/go/home?from=nav${e ? `-${e.slug}` : ''}">Open StudiUp</a></div>
 </div></header>
+<nav class="exam-strip" aria-label="Exams">${nav.replaceAll('<a href', '<a class="chip" href')}</nav>
 <main id="main">
 ${body}
 </main>
-<footer class="foot"><div class="wrap">
-<nav aria-label="Footer"><a href="/about/">How we check facts</a><a href="https://studiup.app/">StudiUp apps</a>${EX.map((x) => `<a href="/${x.slug}/rss.xml">${x.name} RSS</a>`).join('')}<a href="mailto:hello@studiup.app?subject=Guide%20correction">Report a correction</a></nav>
-<p>StudiUp is not affiliated with or endorsed by LSAC, AAMC, ETS, GMAC, NCSBN or the American Dental Association. LSAT, MCAT, GRE, GMAT, NCLEX and DAT are trademarks of their respective owners. Dates, deadlines and fees come from the official sites linked on each page; check them there before you register.</p>
-<p>&copy; ${TODAY.slice(0, 4)} StudiUp LLC</p>
+<footer class="wrap"><div class="foot">
+<div class="foot-row"><a class="brand" href="/" aria-label="StudiUp Guide home">${logo()}<span class="wordmark">stud<span class="idot">ı</span>up</span></a>
+<nav class="foot-links" aria-label="Footer"><a href="/about/">How we check facts</a><a href="https://studiup.app/">StudiUp apps</a>${EX.map((x) => `<a href="/${x.slug}/rss.xml">${x.name} RSS</a>`).join('')}<a href="mailto:hello@studiup.app?subject=Guide%20correction">Report a correction</a></nav></div>
+<p class="fine">StudiUp is not affiliated with or endorsed by LSAC, AAMC, ETS, GMAC, NCSBN or the American Dental Association. LSAT, MCAT, GRE, GMAT, NCLEX and DAT are trademarks of their respective owners. Dates, deadlines and fees come from the official sites linked on each page; check them there before you register.</p>
+<p class="fine">&copy; ${TODAY.slice(0, 4)} StudiUp LLC</p>
 </div></footer>
 <script src="/app.js" defer></script>
 </body>
@@ -88,13 +92,8 @@ ${body}
 }
 
 function logo() {
-  const cols = ['#4C51BF', '#C8352E', '#0B7580', '#9C5700', '#8B3FD9', '#237A35'];
-  const wedges = cols.map((c, i) => {
-    const a0 = (i / 6) * Math.PI * 2 - Math.PI / 2, a1 = ((i + 1) / 6) * Math.PI * 2 - Math.PI / 2;
-    const p = (a) => `${(16 + 6 * Math.cos(a)).toFixed(2)} ${(9 + 6 * Math.sin(a)).toFixed(2)}`;
-    return `<path d="M16 9 L${p(a0)} A6 6 0 0 1 ${p(a1)} Z" fill="${c}"/>`;
-  }).join('');
-  return `<svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 16c4-2 8-2 12 1 4-3 8-3 12-1v11c-4-2-8-2-12 1-4-3-8-3-12-1z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M16 17v11" stroke="currentColor" stroke-width="2.2"/>${wedges}</svg>`;
+  // Same mark as studiup.app: open book plus the six-colour dot.
+  return `<svg viewBox="0 0 64 64" width="32" height="32" aria-hidden="true" style="color:var(--ink)"><path d="M9 30v18c9-4 17-2 23 5c6-7 14-9 23-5V30c-9-4-17-2-23 5c-6-7-14-9-23-5z" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M32 15L32.00 7.50A7.5 7.5 0 0 1 38.50 11.25Z" fill="#4C51BF"/><path d="M32 15L38.50 11.25A7.5 7.5 0 0 1 38.50 18.75Z" fill="#C8352E"/><path d="M32 15L38.50 18.75A7.5 7.5 0 0 1 32.00 22.50Z" fill="#0B7580"/><path d="M32 15L32.00 22.50A7.5 7.5 0 0 1 25.50 18.75Z" fill="#9C5700"/><path d="M32 15L25.50 18.75A7.5 7.5 0 0 1 25.50 11.25Z" fill="#8B3FD9"/><path d="M32 15L25.50 11.25A7.5 7.5 0 0 1 32.00 7.50Z" fill="#237A35"/><circle cx="32" cy="15" r="7.5" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>`;
 }
 
 // ----- facts helpers
@@ -141,7 +140,7 @@ function questionCard(e, q, iso, path) {
 <div class="reveal" hidden tabindex="-1">
 <p class="result" aria-live="polite"></p>
 <p>${esc(q.explanation)}</p>
-<div class="row"><a class="btn exam" href="${go(e.slug, `qotd-${q.id}`)}">Get 5 more in ${esc(e.app)}</a><button class="btn alt" type="button" data-share>Share this question</button></div>
+<div class="row"><a class="btn exam" href="${go(e.slug, `qotd-${q.id}`)}">Get 5 more in ${esc(e.app)}</a><button class="btn line" type="button" data-share>Share this question</button></div>
 </div>
 </div>
 <p class="muted" style="font-size:14px;margin-top:12px">An original practice question written for StudiUp. Not an official ${e.name} question.</p>`;
@@ -172,7 +171,7 @@ ${nx ? `<div class="next"><b>Next: ${nx.group === 'dates' ? `${kindWord[nx.kind]
   const news = allPosts.slice(0, 6);
   const body = `<section class="hero"><div class="wrap">
 <span class="eyebrow">Exam news and guides</span>
-<h1>Dates, fees and changes, <span class="hl serif">checked</span> against the official sites.</h1>
+<h1 class="big">Dates, fees and changes, <span class="hl serif">checked</span> against the official sites.</h1>
 <p class="lede">For the LSAT, MCAT, GRE, GMAT, NCLEX and DAT. Every date, deadline and fee links to the page it came from, with the day we checked it. Plus one free practice question a day for each exam.</p>
 </div></section>
 <section><div class="wrap"><div class="grid">${cards}</div></div></section>
@@ -206,7 +205,7 @@ ${q ? `<section><div class="wrap"><h2>Today's ${e.name} question</h2><a class="c
 }
 
 function cta(e, from) {
-  return `<div class="cta"><span class="eyebrow" style="color:#bdbdbd">${esc(e.app)}</span><h2 style="margin:0">Practice the ${e.name} five minutes at a time.</h2><p class="lede">Bite-size lessons, every answer explained, and the questions you miss come back later. Your first week is free.</p><div class="row"><a class="btn" href="${go(e.slug, from)}">Open ${esc(e.app)}</a><a class="btn alt" href="${go(e.slug, from, 'play')}">Get it on Google Play</a></div></div>`;
+  return `<div class="cta"><span class="eyebrow">${esc(e.app)}</span><h2 style="margin:0">Practice the ${e.name} five minutes at a time.</h2><p class="lede">Bite-size lessons, every answer explained, and the questions you miss come back later. Your first week is free.</p><div class="row"><a class="btn" href="${go(e.slug, from)}">Open ${esc(e.app)}</a><a class="btn line" href="${go(e.slug, from, 'play')}">Get it on Google Play</a></div></div>`;
 }
 function crumbs(items) {
   return { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: items.map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: `${BASE}${p}` })) };
@@ -241,7 +240,7 @@ function guidePage(e, g) {
 ${table}
 ${notes[g] ? `<p class="note">${esc(notes[g])}</p>` : ''}
 <p class="muted" style="font-size:15px">Always confirm on the <a href="${esc(e.bodyUrl)}" rel="noopener">${esc(e.body)} site</a> before you register or pay. Spot something out of date? <a href="mailto:hello@studiup.app?subject=${encodeURIComponent(`${e.name} ${GROUP_SHORT[g]} correction`)}">Tell us</a>.</p>
-${others.length ? `<h2 style="margin-top:32px">More ${e.name} guides</h2><div class="row">${others.map((x) => `<a class="btn alt" href="/${e.slug}/guides/${x}/">${GROUP_SHORT[x]}</a>`).join('')}</div>` : ''}
+${others.length ? `<h2 style="margin-top:32px">More ${e.name} guides</h2><div class="row">${others.map((x) => `<a class="btn line" href="/${e.slug}/guides/${x}/">${GROUP_SHORT[x]}</a>`).join('')}</div>` : ''}
 </div></section>
 <section><div class="wrap">${cta(e, `guide-${g}`)}</div></section>`;
   write(`/${e.slug}/guides/${g}/`, layout({ title: `${title} | StudiUp Guide`, description: `${title}, taken from ${e.body} and re-checked daily, with a link to the official page for every value.`, path: `/${e.slug}/guides/${g}/`, body, exam: e.slug, kind: 'guide', jsonld: [crumbs([['Guide', '/'], [e.name, `/${e.slug}/`], [GROUP_SHORT[g], `/${e.slug}/guides/${g}/`]]), { '@context': 'https://schema.org', '@type': 'Article', headline: title, dateModified: mine.map((r) => r.checked_at).sort().pop(), author: { '@type': 'Organization', name: 'StudiUp editors' }, publisher: { '@type': 'Organization', name: 'StudiUp' }, citation: [...new Set(mine.map((r) => r.source_url))] }] }));
@@ -354,11 +353,6 @@ async function fonts() {
   }
 }
 
-// favicon (black tile, white book, six-color dot) and a 512 icon for structured data
-function icons() {
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#111"/>${logo().replace(/^<svg[^>]*>/, '').replace('</svg>', '').replaceAll('currentColor', '#fff')}</svg>`;
-  writeFileSync(join(OUT, 'favicon.svg'), svg);
-}
 
 homePage();
 for (const e of EX) {
@@ -371,7 +365,6 @@ aboutPage();
 notFound();
 feeds();
 statics();
-icons();
 await fonts();
 console.log(`built ${new Set(urls).size} pages for ${TODAY} (${S.live ? 'live' : 'preview'})`);
 if (held.length) console.log(`held back until confirmed: ${[...new Set(held)].join(', ')}`);
