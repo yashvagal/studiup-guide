@@ -127,6 +127,7 @@ function qotdSchedule(exam, days = 30) {
   const out = [];
   for (let i = 0; i < days; i++) {
     const iso = isoFromDay(dayNumber(TODAY) - i);
+    if (iso < (S.qotdStart || '2026-12-05')) break; // no archive entries from before the first day
     const q = qotdFor(exam, pool, iso);
     if (q) out.push({ iso, q });
   }
