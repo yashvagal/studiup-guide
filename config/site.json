@@ -14,5 +14,6 @@
     "about": "Editorial policy"
   },
   "limits": { "newsPerExamPerDay": 2, "quotesPerPage": 1, "quoteMaxWords": 14 },
-  "factMaxAgeDays": 30
+  "factMaxAgeDays": 30,
+  "qotdStart": "2026-12-05"
 }
