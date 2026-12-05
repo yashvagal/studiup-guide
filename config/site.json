@@ -1,6 +1,6 @@
 {
   "_note": "Site switches. Only Yash changes live, approvedKinds and limits (CODEOWNERS). Agents never edit this file.",
-  "live": false,
+  "live": true,
   "siteUrl": "https://guide.studiup.app",
   "previewUrl": "https://studiup-guide.pages.dev",
   "publishingPaused": false,

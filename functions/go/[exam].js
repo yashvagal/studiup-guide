@@ -1,4 +1,4 @@
-// /go/<exam>?to=web|play&from=<page>: sends readers to the app with tracking tags and counts the click.
+// /go/<exam>?to=web|play&from=<page>: sends readers to the app (clean address, no tracking tags) and counts the click.
 // Only exams and targets listed in config/links.json are allowed (no open redirect).
 import links from '../../config/links.json';
 
@@ -12,14 +12,9 @@ export async function onRequestGet({ params, request, env }) {
   const entry = links[exam];
   const target = entry && (entry[to] || entry.web);
   if (!target) return Response.redirect(new URL('/', url).toString(), 302);
+  // No tracking tags on the destination (Yash, Dec 5): readers land on a clean address.
+  // Clicks are counted here instead, and the destination still sees guide.studiup.app as the referrer.
   const dest = new URL(target);
-  if (to === 'play') {
-    dest.searchParams.set('referrer', `utm_source=studiup_guide&utm_medium=${from.split('-')[0]}&utm_campaign=${from}`);
-  } else {
-    dest.searchParams.set('utm_source', 'studiup_guide');
-    dest.searchParams.set('utm_medium', from.split('-')[0]);
-    dest.searchParams.set('utm_campaign', from);
-  }
   // Click counting (Workers Analytics Engine, free tier). Skipped if the binding isn't set up.
   try {
     env.GO_CLICKS?.writeDataPoint({ blobs: [exam, to, from], indexes: [exam] });
