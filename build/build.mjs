@@ -2,7 +2,7 @@
 // Cloudflare Pages runs this on every push to main (build command: node build/build.mjs, output: dist).
 import { mkdirSync, writeFileSync, copyFileSync, readdirSync, rmSync, existsSync, readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
-import { ROOT, exams, site, facts, qotdPool, qotdFor, posts, esc, md, todayET, dayNumber, isoFromDay, prettyDate } from './lib.mjs';
+import { ROOT, exams, site, facts, qotdPool, qotdFor, posts, esc, md, todayET, dayNumber, isoFromDay, prettyDate, fingerprint, readVerified } from './lib.mjs';
 
 const S = site();
 const EX = exams();
@@ -18,6 +18,11 @@ const GROUP_TITLES = {
 const GROUP_SHORT = { dates: 'Dates and deadlines', fees: 'Fees', format: 'Format and timing', scores: 'Scores and retakes' };
 const GROUP_ORDER = ['dates', 'fees', 'format', 'scores'];
 const urls = []; // for the sitemap
+// Only values the source check confirmed on their official page are shown. Anything not confirmed yet
+// (a new post, a changed fact) stays hidden until the checks workflow records it, then the next build shows it.
+const VERIFIED = readVerified();
+const confirmed = (f) => Boolean(VERIFIED[fingerprint(f)]);
+const held = [];
 
 rmSync(OUT, { recursive: true, force: true });
 mkdirSync(OUT, { recursive: true });
@@ -95,7 +100,12 @@ function logo() {
 // ----- facts helpers
 function factRows(exam) {
   const f = facts(exam);
-  return { notes: f.notes || {}, rows: f.facts };
+  const rows = f.facts.map((r) => {
+    if (r.status === 'rechecking' || confirmed(r)) return r;
+    held.push(`${exam} ${r.id}`);
+    return { ...r, status: 'rechecking' };
+  });
+  return { notes: f.notes || {}, rows };
 }
 function sourceLine(row, e) {
   if (row.status === 'rechecking') return `<span class="src"><span class="badge warn">Being re-checked</span> <a href="${esc(row.source_url)}" rel="noopener">See ${esc(e.body)}</a></span>`;
@@ -137,7 +147,12 @@ function questionCard(e, q, iso, path) {
 }
 
 // ----- pages
-const allPosts = posts().filter((p) => p.meta.date <= TODAY);
+const allPosts = posts().filter((p) => {
+  if (p.meta.date > TODAY) return false;
+  const ok = (p.meta.facts || []).every(confirmed);
+  if (!ok) held.push(`post ${p.meta.slug} (waiting for the source check)`);
+  return ok;
+});
 
 function homePage() {
   const cards = EX.map((e) => {
@@ -358,3 +373,4 @@ statics();
 icons();
 await fonts();
 console.log(`built ${new Set(urls).size} pages for ${TODAY} (${S.live ? 'live' : 'preview'})`);
+if (held.length) console.log(`held back until confirmed: ${[...new Set(held)].join(', ')}`);
