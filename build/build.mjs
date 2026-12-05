@@ -403,7 +403,7 @@ async function fonts() {
   const dir = join(OUT, 'fonts');
   mkdirSync(dir, { recursive: true });
   const local = join(ROOT, 'public-fonts');
-  const names = ['bricolage-grotesque.woff2', 'figtree-400.woff2', 'figtree-600.woff2', 'figtree-800.woff2', 'instrument-serif-italic.woff2'];
+  const names = ['bricolage-grotesque.woff2', 'figtree-400.woff2', 'figtree-500.woff2', 'figtree-600.woff2', 'figtree-700.woff2', 'figtree-800.woff2', 'instrument-serif-italic.woff2'];
   for (const n of names) {
     if (existsSync(join(local, n))) { copyFileSync(join(local, n), join(dir, n)); continue; }
     try {
