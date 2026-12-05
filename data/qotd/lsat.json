@@ -1,0 +1,3608 @@
+{
+ "exam": "lsat",
+ "source": "studiup-app supabase/seed/lsat.json (read-only export)",
+ "exported_at": "2026-12-05",
+ "filter": "single choice, no passage or figure, difficulty 2-4, short stems",
+ "items": [
+  {
+   "id": "LSAT-Q-2019",
+   "section": "Logical Reasoning",
+   "topic": "Argument Structure",
+   "stem": "Music teacher: Some teachers claim that children should not begin piano lessons before age seven, because younger children lack the finger strength to play properly. But finger strength develops through playing itself, and many accomplished pianists began lessons at four or five. Children younger than seven, then, should not be kept from piano lessons on the grounds that they lack finger strength.\n\nWhich one of the following most accurately expresses the overall conclusion drawn in the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Children should begin taking piano lessons at age four or five."
+    },
+    {
+     "id": "B",
+     "text": "Weak fingers are no reason to keep children under seven from piano lessons."
+    },
+    {
+     "id": "C",
+     "text": "Finger strength develops in children through playing the piano."
+    },
+    {
+     "id": "D",
+     "text": "Many accomplished pianists began taking lessons when they were only four or five years old."
+    },
+    {
+     "id": "E",
+     "text": "Finger strength is not needed in order to play the piano properly."
+    }
+   ],
+   "answer": "B",
+   "explanation": "The teacher reports an opposing claim and its reason, then attacks the reason. The conclusion, marked by 'then,' is narrow: lack of finger strength is not a good ground for keeping young children from lessons. It does not say young children should start lessons, so choices that recommend a specific age overshoot."
+  },
+  {
+   "id": "LSAT-Q-2429",
+   "section": "Logical Reasoning",
+   "topic": "Assumption",
+   "stem": "School business officer: LED bulbs use far less electricity than the fluorescent tubes now installed throughout our school. So replacing the tubes with LED bulbs will reduce the school's total lighting costs over the next ten years.\n\nThe argument requires assuming which one of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Students and teachers prefer the light from LED bulbs to fluorescent light."
+    },
+    {
+     "id": "B",
+     "text": "The price of electricity in the school's area will rise substantially during the next ten years."
+    },
+    {
+     "id": "C",
+     "text": "Every other school in the district has already replaced its fluorescent tubes."
+    },
+    {
+     "id": "D",
+     "text": "LED bulbs last considerably longer before burning out than the school's fluorescent tubes do."
+    },
+    {
+     "id": "E",
+     "text": "The up-front cost of the LED bulbs will not outweigh all the savings they produce in ten years."
+    }
+   ],
+   "answer": "E",
+   "explanation": "The officer looks only at electricity use, but total lighting cost also includes buying and installing the new bulbs. Negate E: the up-front cost outweighs everything the switch saves over ten years. Then total lighting costs would rise, not fall, so the conclusion fails."
+  },
+  {
+   "id": "LSAT-Q-2121",
+   "section": "Logical Reasoning",
+   "topic": "Conditional Logic",
+   "stem": "Some violinists in the orchestra also sing. Every singer in the orchestra belongs to the choir.\n\nIf the statements above are true, which one of the following must also be true?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Some violinists in the orchestra do not sing."
+    },
+    {
+     "id": "B",
+     "text": "Every member of the choir sings."
+    },
+    {
+     "id": "C",
+     "text": "Every violinist in the orchestra who is in the choir sings."
+    },
+    {
+     "id": "D",
+     "text": "Some members of the choir are not violinists."
+    },
+    {
+     "id": "E",
+     "text": "Some violinists in the orchestra belong to the choir."
+    }
+   ],
+   "answer": "E",
+   "explanation": "Take the violinists who sing. Each singer is in the choir, so those violinists are in the choir. Hence some violinists belong to the choir."
+  },
+  {
+   "id": "LSAT-Q-2535",
+   "section": "Logical Reasoning",
+   "topic": "Evaluate",
+   "stem": "Sociologist: Surveys consistently show that people who volunteer regularly report greater satisfaction with their lives than people who do not volunteer. Volunteering, therefore, increases people's life satisfaction.\n\nWhich one of the following would it be most useful to know in order to evaluate the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "whether people who start volunteering were already more satisfied with life beforehand"
+    },
+    {
+     "id": "B",
+     "text": "whether volunteers usually donate money as well as time"
+    },
+    {
+     "id": "C",
+     "text": "whether volunteering is more common in small towns than in large cities"
+    },
+    {
+     "id": "D",
+     "text": "whether most volunteers work with children or with adults"
+    },
+    {
+     "id": "E",
+     "text": "whether some people who never volunteer at all nonetheless report very high life satisfaction"
+    }
+   ],
+   "answer": "A",
+   "explanation": "A correlation can run either way: perhaps satisfied people are the ones who take up volunteering. If new volunteers were already more satisfied before starting, the reverse explanation gains ground and the argument weakens. If they were no more satisfied beforehand, the later gap more plausibly comes from volunteering, which strengthens it."
+  },
+  {
+   "id": "LSAT-Q-2241",
+   "section": "Logical Reasoning",
+   "topic": "Flaw",
+   "stem": "Urban planner: A study of 140 neighborhoods in twelve cities found that neighborhoods with many street trees have markedly lower rates of residential burglary than neighborhoods with few street trees. So if our city plants trees along the streets of its sparsely planted neighborhoods, burglary in those neighborhoods will decline.\n\nThe argument's reasoning is flawed because the argument",
+   "choices": [
+    {
+     "id": "A",
+     "text": "overlooks the possibility that some third factor produces both many trees and low burglary rates"
+    },
+    {
+     "id": "B",
+     "text": "ignores the possibility that planting trees would have benefits other than reducing burglary"
+    },
+    {
+     "id": "C",
+     "text": "relies on evidence drawn from too few cities to support a conclusion about what will happen in any one city"
+    },
+    {
+     "id": "D",
+     "text": "takes for granted that residents of sparsely planted neighborhoods would welcome new trees"
+    },
+    {
+     "id": "E",
+     "text": "presumes that burglary is the most common crime in neighborhoods with few street trees"
+    }
+   ],
+   "answer": "A",
+   "explanation": "The study shows that many trees and low burglary go together, not that trees prevent burglary. A third factor, such as neighborhood wealth or well-kept property, could produce both. If so, planting trees in poorer areas would leave the real cause untouched, so the prediction does not follow."
+  },
+  {
+   "id": "LSAT-Q-2823",
+   "section": "Logical Reasoning",
+   "topic": "Inference",
+   "stem": "The Tidewell sparrow nests so close to the ground in coastal marshes that its nests are flooded by the highest monthly tides, which recur roughly every 28 days. Its eggs take about 23 days from laying to hatching, and nests begun just after a peak tide hatch far more often than nests begun at other times.\n\nThe statements above, if true, most strongly support which one of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Rising sea levels will eventually drive the Tidewell sparrow to extinction."
+    },
+    {
+     "id": "B",
+     "text": "A nest started well over five days after a peak tide risks flooding before hatching."
+    },
+    {
+     "id": "C",
+     "text": "Eggs older than 23 days can survive being flooded by a peak tide."
+    },
+    {
+     "id": "D",
+     "text": "Every Tidewell sparrow nest begun at any other time of the month is lost to flooding."
+    },
+    {
+     "id": "E",
+     "text": "Tidewell sparrows deliberately time their nesting to follow the tides."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Peak tides come about every 28 days and eggs need about 23 days, leaving a window of roughly 5 days after a peak tide. A nest begun well after that window would still hold unhatched eggs when the next peak tide arrives, so E follows strongly."
+  },
+  {
+   "id": "LSAT-Q-0110",
+   "section": "Logical Reasoning",
+   "topic": "Parallel Reasoning",
+   "stem": "Fitness columnist: I wanted to know how seriously the people of our city take their health, so last week I surveyed 500 people as they left the city's three largest gyms. Eighty percent of them said they exercise nearly every day. So about eighty percent of the city's residents exercise nearly every day, which is far more than most health officials would guess.\n\nThe flawed pattern of reasoning in the argument above is most similar to that in which one of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A poll of 300 people leaving a jazz festival found that most listen to jazz weekly. So most people in the region do too."
+    },
+    {
+     "id": "B",
+     "text": "People who own dogs exercise more often, on average, than people who do not own dogs. So owning a dog causes people to exercise more."
+    },
+    {
+     "id": "C",
+     "text": "Every musician in the orchestra is highly skilled. So the orchestra's performances, taken as a whole, will be highly skilled too."
+    },
+    {
+     "id": "D",
+     "text": "A famous actor says that jazz is the finest form of music. So jazz is the finest form of music."
+    },
+    {
+     "id": "E",
+     "text": "The critic who dislikes jazz has never played an instrument. So her views about jazz can be dismissed."
+    }
+   ],
+   "answer": "A",
+   "explanation": "The columnist generalizes to all residents from people leaving gyms, who are far more likely than average to exercise. The jazz poll repeats the error: festival-goers are unrepresentative of the region's listening habits. Match the kind of flaw, not the topic."
+  },
+  {
+   "id": "LSAT-Q-2139",
+   "section": "Logical Reasoning",
+   "topic": "Point at Issue",
+   "stem": "Ingrid: Requiring every new apartment building to include parking raises construction costs, and those costs are passed on to tenants as higher rents. The city should drop the requirement for buildings near rail stations, where many residents do not own cars.\nKwame: Dropping the requirement near stations would lower rents in those buildings, I grant. But residents there who do own cars would park on nearby streets, crowding out the customers that small shops depend on. The requirement should stay.\n\nIngrid and Kwame agree that",
+   "choices": [
+    {
+     "id": "A",
+     "text": "residents' street parking would hurt nearby shops"
+    },
+    {
+     "id": "B",
+     "text": "the parking requirement should be kept for buildings near rail stations"
+    },
+    {
+     "id": "C",
+     "text": "many residents near rail stations do not own cars"
+    },
+    {
+     "id": "D",
+     "text": "dropping the parking requirement near rail stations would lower rents there"
+    },
+    {
+     "id": "E",
+     "text": "the requirement raises construction costs throughout the city"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Ingrid's case rests on the requirement raising rents, so removing it near stations would lower them; Kwame explicitly grants that dropping the requirement near stations would lower rents there. They agree about that effect and disagree about whether the cost to shops outweighs it."
+  },
+  {
+   "id": "LSAT-Q-3042",
+   "section": "Logical Reasoning",
+   "topic": "Principle",
+   "stem": "Fiscal principle: Borrowing spreads a project's cost over time, which is fair only when those who repay the debt also enjoy what it bought. So a city should pay for a project with borrowed money only if the project will still be benefiting residents while the debt is being repaid, and the project's expected benefits exceed its full cost, including interest on the debt.\n\nWhich one of the following judgments most closely conforms to the principle stated above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Esher should not borrow to build a park, since the park will be used mostly by residents who did not support it."
+    },
+    {
+     "id": "B",
+     "text": "Aldmoor should not borrow for a summer festival, since its benefits will be over long before the ten-year loan is repaid."
+    },
+    {
+     "id": "C",
+     "text": "Brecken should borrow to build a bridge expected to last eighty years, since its benefits should exceed its full cost with interest."
+    },
+    {
+     "id": "D",
+     "text": "Corvo should not borrow to build a library, since it has borrowed for several other projects in the past few years."
+    },
+    {
+     "id": "E",
+     "text": "Delmar should pay cash for its new water plant, since paying cash rather than borrowing avoids interest charges."
+    }
+   ],
+   "answer": "B",
+   "explanation": "The principle sets two necessary conditions for borrowing: the benefits must last while the debt is repaid, and the benefits must exceed the full cost with interest. A one-summer festival financed over ten years fails the first, so the principle says Aldmoor should not borrow for it."
+  },
+  {
+   "id": "LSAT-Q-3014",
+   "section": "Logical Reasoning",
+   "topic": "Resolve the Paradox",
+   "stem": "Historian: In Varland during the 1780s, grain prices normally fell after good harvests and rose after poor ones. The harvest of 1786 was the largest in Varland's recorded history. Yet the price of grain in Varland's markets that year rose to its highest level of the decade. Records show that the 1786 crop was safely harvested and stored.\n\nWhich one of the following, if true, most helps to resolve the apparent discrepancy described above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Varland's harvest of 1787 was also considerably larger than the average harvest of the decade."
+    },
+    {
+     "id": "B",
+     "text": "Most of Varland's grain was grown on large estates rather than on small farms."
+    },
+    {
+     "id": "C",
+     "text": "Harvests failed in neighboring kingdoms in 1786, and Varland lifted its ban on grain exports."
+    },
+    {
+     "id": "D",
+     "text": "Grain made up the largest and most important part of the diet of most households in Varland."
+    },
+    {
+     "id": "E",
+     "text": "Varland's population grew at a slow, steady rate throughout the 1780s."
+    }
+   ],
+   "answer": "C",
+   "explanation": "A record harvest should bring low prices, yet prices hit a decade high. What matters is the supply left in Varland's own markets. If famine abroad raised what foreign buyers would pay and exports became legal, merchants could ship grain out, leaving less at home despite the large harvest."
+  },
+  {
+   "id": "LSAT-Q-2625",
+   "section": "Logical Reasoning",
+   "topic": "Strengthen and Weaken",
+   "stem": "Geologist: Scattered across the Morrow plain are hundreds of large granite boulders, although the nearest granite outcrops lie in mountains eighty kilometers to the north. Some have suggested that ancient floods swept the boulders onto the plain. I contend, instead, that they were carried there by glaciers.\n\nWhich one of the following, if true, most helps to support the geologist's contention?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Granite is harder than most other types of rock found on the Morrow plain."
+    },
+    {
+     "id": "B",
+     "text": "Floods in the region have sometimes moved boulders weighing several tons."
+    },
+    {
+     "id": "C",
+     "text": "Many of the boulders bear long parallel scratches typical of rock dragged beneath moving ice."
+    },
+    {
+     "id": "D",
+     "text": "Some of the boulders have been split into pieces by repeated freezing and thawing."
+    },
+    {
+     "id": "E",
+     "text": "Rivers flowing south from the northern mountains have flooded the plain several times in recorded history."
+    }
+   ],
+   "answer": "C",
+   "explanation": "The geologist must favor glaciers over floods as the way the boulders traveled eighty kilometers. Long parallel scratches are a signature of rock dragged beneath ice, so they provide evidence specific to glacial transport rather than evidence that both hypotheses could explain."
+  },
+  {
+   "id": "LSAT-Q-2021",
+   "section": "Logical Reasoning",
+   "topic": "Argument Structure",
+   "stem": "Marine ecologist: The proposal to ban all fishing in Corran Bay is likely to leave the bay's fish populations worse off, not better. The bay's commercial fishers are also its only regular patrol: they report illegal dumping and chase off the trawlers that sweep the bay at night. If fishing is banned, the local boats will leave, and with no one watching, the nighttime trawling, which takes far more fish than the local fleet ever has, will go unchecked.\n\nWhich one of the following most accurately expresses the overall conclusion drawn in the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Fishing should be allowed to continue in all protected marine areas."
+    },
+    {
+     "id": "B",
+     "text": "Nighttime trawlers take far more fish from Corran Bay than the local fishing fleet does."
+    },
+    {
+     "id": "C",
+     "text": "If fishing in Corran Bay is banned, nighttime trawling there will go unchecked."
+    },
+    {
+     "id": "D",
+     "text": "Banning all fishing in Corran Bay would probably harm the bay's fish populations."
+    },
+    {
+     "id": "E",
+     "text": "Commercial fishers in Corran Bay should be paid to patrol the bay."
+    }
+   ],
+   "answer": "D",
+   "explanation": "The ecologist states the conclusion up front: the ban will likely leave fish populations worse off. The rest explains how: local fishers deter trawlers, a ban removes the local fishers, and unchecked trawling takes more fish. The claim about unchecked trawling is a supporting step, since it is offered to show why the populations would suffer."
+  },
+  {
+   "id": "LSAT-Q-2430",
+   "section": "Logical Reasoning",
+   "topic": "Assumption",
+   "stem": "Marine biologist: Coral reefs near the island of Dremma have lost much of their color over the past decade, a sign of coral bleaching. Bleaching is often caused by rising water temperature. But satellite measurements show that the surface water temperature around Dremma has not risen at all during the decade. So something other than rising water temperature must be causing the bleaching near Dremma.\n\nWhich one of the following is an assumption that the argument requires?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Coral reefs elsewhere that bleached in the past decade grew in waters that warmed."
+    },
+    {
+     "id": "B",
+     "text": "Water at the depth of Dremma's reefs did not warm while the surface water stayed the same."
+    },
+    {
+     "id": "C",
+     "text": "Pollution from the island's growing tourist industry is what is causing the coral bleaching."
+    },
+    {
+     "id": "D",
+     "text": "Coral bleaching is never caused by more than one factor acting at the same time."
+    },
+    {
+     "id": "E",
+     "text": "Satellite measurements of water temperature are more accurate than any other method."
+    }
+   ],
+   "answer": "B",
+   "explanation": "The evidence is about surface water, but the corals live below the surface. The argument needs the surface reading to reflect conditions at the reef. Negate D: the water at reef depth did warm even though the surface did not. Then rising temperature could still be causing the bleaching, and the conclusion fails."
+  },
+  {
+   "id": "LSAT-Q-2120",
+   "section": "Logical Reasoning",
+   "topic": "Conditional Logic",
+   "stem": "No one boards the ferry unless they have shown a ticket.\n\nWhich one of the following is logically equivalent to the statement above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Anyone who shows a ticket boards the ferry."
+    },
+    {
+     "id": "B",
+     "text": "Some passengers board the ferry without showing a ticket."
+    },
+    {
+     "id": "C",
+     "text": "Anyone who has not boarded the ferry has not shown a ticket."
+    },
+    {
+     "id": "D",
+     "text": "Anyone who boards the ferry has shown a ticket."
+    },
+    {
+     "id": "E",
+     "text": "A person boards the ferry if and only if they show a ticket."
+    }
+   ],
+   "answer": "D",
+   "explanation": "'No one does X unless Y' means: if someone does X, then Y. So boarding -> shown a ticket, which is exactly 'anyone who boards has shown a ticket.'"
+  },
+  {
+   "id": "LSAT-Q-2536",
+   "section": "Logical Reasoning",
+   "topic": "Evaluate",
+   "stem": "Hospital administrator: Since our emergency department switched to new intake software, the average recorded time between a patient's arrival and the patient's first examination by a physician has fallen from 40 minutes to 25 minutes. Clearly, the new software has made our emergency department faster at getting patients examined.\n\nWhich one of the following would it be most useful to know in order to evaluate the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "whether the new software can also be used to process patients' bills"
+    },
+    {
+     "id": "B",
+     "text": "whether the department's physicians were consulted before the software was chosen"
+    },
+    {
+     "id": "C",
+     "text": "whether patients generally prefer short waits in the emergency department to long, uncertain ones"
+    },
+    {
+     "id": "D",
+     "text": "whether the new software records a patient's arrival at the same point as the old system did"
+    },
+    {
+     "id": "E",
+     "text": "whether the new software cost more than the system it replaced"
+    }
+   ],
+   "answer": "D",
+   "explanation": "The evidence is a recorded time, so the argument assumes both systems measured it the same way. If the new software logs arrival later (say, at registration instead of at the door), the drop could be a recording artifact, weakening the argument. If it logs arrival at the same point, the 15-minute drop reflects real speed, strengthening it."
+  },
+  {
+   "id": "LSAT-Q-2242",
+   "section": "Logical Reasoning",
+   "topic": "Flaw",
+   "stem": "Engineer: Each component of the new pedestrian bridge, including every cable, beam, bolt, and deck panel, was tested in the laboratory and shown to withstand forces far greater than any it will face in use. The bridge as a whole, therefore, will be able to withstand any forces it will face in use.\n\nThe engineer's argument is flawed because it",
+   "choices": [
+    {
+     "id": "A",
+     "text": "takes for granted that pedestrians will in fact use the bridge"
+    },
+    {
+     "id": "B",
+     "text": "fails to identify the specific forces that the bridge will face once it is in use"
+    },
+    {
+     "id": "C",
+     "text": "overlooks that a structure may lack a property that each of its parts has"
+    },
+    {
+     "id": "D",
+     "text": "relies on laboratory tests that were done before the bridge was built"
+    },
+    {
+     "id": "E",
+     "text": "presumes that what is true of the bridge is true of each of its parts"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Parts that are each strong in isolation can still fail together, for example through weak connections, vibration, or the way loads combine once the parts are assembled. The engineer infers the strength of the whole bridge from the strength of each component, which is a composition error."
+  },
+  {
+   "id": "LSAT-Q-2824",
+   "section": "Logical Reasoning",
+   "topic": "Inference",
+   "stem": "In laboratory trials in still water, a new hull coating, Marlex, reduced barnacle growth on test panels by 90 percent compared with uncoated panels. In trials in which water flowed past the panels at speeds typical of ships under way, Marlex reduced barnacle growth by only 30 percent. An older coating, Tidecoat, reduced barnacle growth by 60 percent under both conditions.\n\nThe statements above, if true, most strongly support which one of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Marlex is less effective than Tidecoat for ships that spend most of their time at anchor."
+    },
+    {
+     "id": "B",
+     "text": "Water flowing past a moving ship gradually washes the Marlex coating off its hull."
+    },
+    {
+     "id": "C",
+     "text": "For a ship usually under way, Tidecoat would likely beat Marlex against barnacles."
+    },
+    {
+     "id": "D",
+     "text": "Ships coated with Tidecoat burn less fuel than ships coated with Marlex do."
+    },
+    {
+     "id": "E",
+     "text": "Tidecoat is the most effective barnacle-resistant hull coating currently available."
+    }
+   ],
+   "answer": "C",
+   "explanation": "In flowing water like that past a moving ship, Tidecoat cut barnacle growth by 60 percent versus only 30 percent for Marlex. So for a ship that is mostly under way, Tidecoat would likely do better. 'Likely' fits because the evidence comes from laboratory panels, not real ships."
+  },
+  {
+   "id": "LSAT-Q-0109",
+   "section": "Logical Reasoning",
+   "topic": "Parallel Reasoning",
+   "stem": "Clinical researcher: The early results from our vaccine trial are encouraging. If the new vaccine is effective, the rate of infection among the trial participants who received it will be lower than the rate among those who received a placebo. And the infection rate among those who received the vaccine was in fact lower. So the new vaccine is effective, and we should apply for approval.\n\nThe flawed pattern of reasoning in the argument above is most similar to that in which one of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "If the roof is leaking, the attic will be damp. The roof is not leaking. So the attic is not damp."
+    },
+    {
+     "id": "B",
+     "text": "If the roof is leaking, the attic will be damp. The attic is not damp. So the roof is not leaking."
+    },
+    {
+     "id": "C",
+     "text": "If the roof is leaking, the attic will be damp. The roof is leaking. So the attic is damp."
+    },
+    {
+     "id": "D",
+     "text": "The roof is leaking, because the roofer who inspected it says so, and he is an expert on roofs."
+    },
+    {
+     "id": "E",
+     "text": "If the roof is leaking, the attic will be damp. The attic is damp. So the roof is leaking."
+    }
+   ],
+   "answer": "E",
+   "explanation": "The researcher reasons: effective -> lower rate; lower rate; so effective. That affirms the consequent, since other factors could lower the rate. The roof argument commits the same error: leak -> damp; damp; so leak (humidity could cause dampness)."
+  },
+  {
+   "id": "LSAT-Q-2141",
+   "section": "Logical Reasoning",
+   "topic": "Point at Issue",
+   "stem": "Coach Marin: Young swimmers who specialize in a single stroke before age twelve get injured more often than those who do not. Our club should have all of its swimmers under twelve train in every stroke.\nCoach Bello: Early specialization does raise the risk of injury. But swimmers under twelve who train in every stroke rarely develop the technique needed to win regional events, so our club should let its most gifted young swimmers specialize.\n\nCoach Marin and Coach Bello agree that",
+   "choices": [
+    {
+     "id": "A",
+     "text": "all of the club's swimmers under twelve should train in every stroke"
+    },
+    {
+     "id": "B",
+     "text": "the club has many gifted swimmers under twelve"
+    },
+    {
+     "id": "C",
+     "text": "swimmers who train in every stroke rarely develop winning technique"
+    },
+    {
+     "id": "D",
+     "text": "winning regional events matters more than avoiding injury"
+    },
+    {
+     "id": "E",
+     "text": "specializing in one stroke before age twelve raises injury risk"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Marin says early specialists get injured more often; Bello replies 'Early specialization does raise the risk of injury.' Both affirm this claim before parting ways on what the club should do."
+  },
+  {
+   "id": "LSAT-Q-3041",
+   "section": "Logical Reasoning",
+   "topic": "Principle",
+   "stem": "Conservation ethicist: Well-meant introductions have often gone badly. Introducing a species into an ecosystem where it does not naturally occur is wrong unless doing so is the only feasible way to save a native species from extinction and careful study has shown that the introduced species poses no threat to other native species.\n\nWhich one of the following judgments most closely conforms to the principle stated above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Keeping a nonnative parrot as a pet in a city apartment was wrong, since parrots of its kind do not occur naturally in the region."
+    },
+    {
+     "id": "B",
+     "text": "Releasing a nonnative beetle to save a native orchid was wrong, since an herbicide could have saved it, though the beetle was shown harmless."
+    },
+    {
+     "id": "C",
+     "text": "Releasing a nonnative fish into Lake Orvo was wrong, since the fish later spread from the lake into several nearby rivers."
+    },
+    {
+     "id": "D",
+     "text": "Bringing the gray vole to Seln Island was right, since it was the only feasible way to save a native owl and was shown harmless to other natives."
+    },
+    {
+     "id": "E",
+     "text": "Bringing a nonnative bee into Tamsin Valley was acceptable, since the bee pollinates crops on which the valley's farmers depend."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Introducing a nonnative species is wrong unless two conditions both hold: it is the only feasible way to prevent a native extinction, and it is shown to threaten no other native species. Because an herbicide could also have saved the orchid, the beetle was not the only feasible way, so the exception fails and the release was wrong."
+  },
+  {
+   "id": "LSAT-Q-3013",
+   "section": "Logical Reasoning",
+   "topic": "Resolve the Paradox",
+   "stem": "Agronomist: Corn variety K-7 was bred to resist the corn borer, an insect that can destroy much of a crop, and in controlled trials K-7 suffered far less borer damage than ordinary varieties did. Yet last year, farms in Belvale County that planted K-7 harvested less corn per acre, on average, than Belvale farms that planted ordinary varieties.\n\nWhich one of the following, if true, most helps to resolve the apparent discrepancy described above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Seed for K-7 costs considerably more per acre than seed for most ordinary corn varieties."
+    },
+    {
+     "id": "B",
+     "text": "K-7 was planted on more acres in Belvale last year than any other single corn variety."
+    },
+    {
+     "id": "C",
+     "text": "Belvale farmers planted K-7 mostly in fields where borers had done the most damage in past years."
+    },
+    {
+     "id": "D",
+     "text": "In controlled trials, K-7 yielded as much corn as ordinary varieties in fields that had no corn borers."
+    },
+    {
+     "id": "E",
+     "text": "Corn borers were less numerous in Belvale County last year than they are in most years."
+    }
+   ],
+   "answer": "C",
+   "explanation": "A borer-resistant variety should outyield ordinary corn, yet K-7 farms harvested less. The comparison may be unfair: if K-7 went into the worst-infested fields, it faced conditions the ordinary corn never did. K-7 can resist borers and still yield less than ordinary corn grown in cleaner fields."
+  },
+  {
+   "id": "LSAT-Q-2624",
+   "section": "Logical Reasoning",
+   "topic": "Strengthen and Weaken",
+   "stem": "Museum director: Attendance at the Talbridge Museum of Art has declined for three straight years. To reverse this decline, we will offer free admission every Thursday evening.\n\nEach of the following, if true, supports the prediction that the director's plan will increase the museum's total attendance EXCEPT:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Most people who would come on free Thursday evenings would otherwise visit during paid hours."
+    },
+    {
+     "id": "B",
+     "text": "Many people who work downtown near the museum are free on weekday evenings."
+    },
+    {
+     "id": "C",
+     "text": "People who first visit a museum for free often return later as paying visitors."
+    },
+    {
+     "id": "D",
+     "text": "Other museums that introduced a weekly free evening saw their total yearly attendance rise."
+    },
+    {
+     "id": "E",
+     "text": "In surveys, local residents most often name the admission price as their reason for not visiting."
+    }
+   ],
+   "answer": "A",
+   "explanation": "The question asks which choice fails to support the prediction that total attendance will rise. If the free-evening crowd would have come anyway at another time, the plan merely shifts visits from paid hours to Thursday evenings, so total attendance need not grow. Each other choice gives a reason to expect new visitors."
+  },
+  {
+   "id": "LSAT-Q-2018",
+   "section": "Logical Reasoning",
+   "topic": "Argument Structure",
+   "stem": "Engineer: Some homeowners replace their old but working refrigerators with new energy-efficient models in order to help the environment. Usually this does more harm than good. Manufacturing a new refrigerator consumes a great deal of energy and raw material, and for a typical household the electricity a newer model saves takes well over a decade to make up for that cost. Moreover, discarded refrigerators often leak harmful coolants.\n\nThe conclusion drawn in the argument is most accurately expressed by which one of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Manufacturing a new refrigerator consumes a great deal of energy and material."
+    },
+    {
+     "id": "B",
+     "text": "New energy-efficient refrigerators use no less electricity than older ones."
+    },
+    {
+     "id": "C",
+     "text": "Discarded refrigerators often leak coolants that harm the environment."
+    },
+    {
+     "id": "D",
+     "text": "Homeowners should never replace a refrigerator that still works."
+    },
+    {
+     "id": "E",
+     "text": "Replacing a working refrigerator to help the environment usually backfires."
+    }
+   ],
+   "answer": "E",
+   "explanation": "The first sentence describes a practice, and the second gives the engineer's verdict on it: usually more harm than good. Manufacturing costs, slow payback, and coolant leaks are all reasons for that verdict. Notice how 'Moreover' adds another premise rather than a conclusion."
+  },
+  {
+   "id": "LSAT-Q-2428",
+   "section": "Logical Reasoning",
+   "topic": "Assumption",
+   "stem": "Donor advisor: The Ferris Water Trust spends only 5 percent of its budget on administration, while the Halloway Fund spends 20 percent. So a donation to the Ferris Water Trust will accomplish more good than an equal donation to the Halloway Fund.\n\nWhich one of the following is an assumption required by the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Charities that spend less on administration generally attract more donations than others."
+    },
+    {
+     "id": "B",
+     "text": "Money that a charity spends on administration never contributes anything to the good it accomplishes."
+    },
+    {
+     "id": "C",
+     "text": "The Halloway Fund spends more on administration than any other charity of its size."
+    },
+    {
+     "id": "D",
+     "text": "Most donors do not know how much the charities they support spend on administration."
+    },
+    {
+     "id": "E",
+     "text": "Ferris Water Trust programs do not do far less good per dollar than Halloway Fund programs do."
+    }
+   ],
+   "answer": "E",
+   "explanation": "The advisor compares only how much money reaches programs, not how much good those programs do. If Ferris's programs were far less effective per dollar, its lower overhead could not make up the difference. Negate B: Ferris program dollars do far less good than Halloway's. Then a gift to Ferris might accomplish less, and the conclusion fails."
+  },
+  {
+   "id": "LSAT-Q-2122",
+   "section": "Logical Reasoning",
+   "topic": "Conditional Logic",
+   "stem": "Most of the hikers on Saturday's tour carried a map. Most of the hikers on Saturday's tour carried a compass.\n\nWhich one of the following must be true?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "More hikers carried maps than carried compasses."
+    },
+    {
+     "id": "B",
+     "text": "Most hikers on the tour carried both a map and a compass."
+    },
+    {
+     "id": "C",
+     "text": "At least one hiker on the tour carried both a map and a compass."
+    },
+    {
+     "id": "D",
+     "text": "Every hiker on the tour carried a map or a compass."
+    },
+    {
+     "id": "E",
+     "text": "At least one hiker on the tour carried neither a map nor a compass."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Each group is more than half of the hikers. Two groups that each exceed half of the same total must overlap, so at least one hiker carried both. Nothing guarantees that the overlap is large."
+  },
+  {
+   "id": "LSAT-Q-2534",
+   "section": "Logical Reasoning",
+   "topic": "Evaluate",
+   "stem": "Art historian: The unsigned portrait recently found in the attic of the Moravec estate is painted on a coarse linen canvas of the type the painter Elena Varga used throughout her career, and its brushwork closely resembles hers. So the portrait is very likely Varga's work.\n\nWhich one of the following would it be most useful to know in order to evaluate the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "whether Varga's work was widely admired by critics during her lifetime"
+    },
+    {
+     "id": "B",
+     "text": "whether paintings by Varga have risen sharply in value at auction in recent years"
+    },
+    {
+     "id": "C",
+     "text": "whether the portrait was damaged by moisture while it was stored in the attic"
+    },
+    {
+     "id": "D",
+     "text": "whether many other painters of Varga's time and region also used that type of linen canvas"
+    },
+    {
+     "id": "E",
+     "text": "whether coarse linen canvas lasts longer than finely woven canvas when stored in attics"
+    }
+   ],
+   "answer": "D",
+   "explanation": "The canvas counts as evidence only if it helps single Varga out. If many painters of her time and region used the same canvas, the match is nearly worthless and the argument rests on brushwork alone, which weakens it. If the canvas was rare outside Varga's studio, the match is strong evidence, which strengthens it."
+  },
+  {
+   "id": "LSAT-Q-2240",
+   "section": "Logical Reasoning",
+   "topic": "Flaw",
+   "stem": "Consultant: Companies that employ a full-time chief customer officer earn, on average, higher profits than companies of similar size that do not employ one. Hiring a chief customer officer, then, is a reliable way for a company to increase its profits.\n\nThe reasoning in the consultant's argument is questionable because it",
+   "choices": [
+    {
+     "id": "A",
+     "text": "fails to consider that high profits may lead companies to hire such officers"
+    },
+    {
+     "id": "B",
+     "text": "assumes that profit is the only goal a company should pursue"
+    },
+    {
+     "id": "C",
+     "text": "presumes that every company, whatever its size, can afford to hire a full-time chief customer officer"
+    },
+    {
+     "id": "D",
+     "text": "ignores the possibility that a chief customer officer has other duties"
+    },
+    {
+     "id": "E",
+     "text": "takes for granted that companies of similar size earn similar profits"
+    }
+   ],
+   "answer": "A",
+   "explanation": "The data show only that profitable companies tend to have chief customer officers. The consultant assumes the officer produces the profit, but the causation may run the other way: companies that are already profitable can afford to add executive roles. If so, hiring an officer would not raise profits."
+  },
+  {
+   "id": "LSAT-Q-2822",
+   "section": "Logical Reasoning",
+   "topic": "Inference",
+   "stem": "In Westmarch, a will is valid only if it was signed in the presence of two witnesses, neither of whom inherits anything under the will. Hendrik's will was signed in the presence of exactly two witnesses: his neighbor and his niece Petra. The will leaves Hendrik's house to Petra.\n\nThe statements above, if true, most strongly support which one of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Hendrik's neighbor inherits nothing under the will."
+    },
+    {
+     "id": "B",
+     "text": "Hendrik's house will pass to his neighbor instead of to Petra."
+    },
+    {
+     "id": "C",
+     "text": "Every will witnessed by a relative of the signer is invalid in Westmarch."
+    },
+    {
+     "id": "D",
+     "text": "Hendrik's will is not valid under Westmarch law."
+    },
+    {
+     "id": "E",
+     "text": "Petra will not end up owning Hendrik's house."
+    }
+   ],
+   "answer": "D",
+   "explanation": "A valid will needs two witnesses who inherit nothing under it. One of Hendrik's two witnesses, Petra, inherits the house, so the requirement is not met and the will is not valid."
+  },
+  {
+   "id": "LSAT-Q-0111",
+   "section": "Logical Reasoning",
+   "topic": "Parallel Reasoning",
+   "stem": "Music educator: A study of 1,200 teenagers found that those who had taken private music lessons for at least three years scored, on average, significantly higher on math achievement tests than those who had not. Clearly, studying music develops the kinds of reasoning skills that improve performance in mathematics, so parents who want their children to do well in math should enroll them in music lessons.\n\nThe flawed pattern of reasoning in the argument above is most similar to that in which one of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Most people who own many cookbooks eat vegetables often. Maria eats vegetables often, nearly every day of the week. So Maria probably owns many cookbooks herself."
+    },
+    {
+     "id": "B",
+     "text": "A famous chef recommends eating vegetables daily. So everyone should eat vegetables daily."
+    },
+    {
+     "id": "C",
+     "text": "Every recipe in this cookbook is healthy. So any meal made by combining several of its recipes will also be healthy."
+    },
+    {
+     "id": "D",
+     "text": "Vegetables are healthy because they are good for you, and what is good for you is healthy."
+    },
+    {
+     "id": "E",
+     "text": "Households with many cookbooks eat more vegetables, on average, than those with few. So buying more cookbooks would make a household eat more vegetables."
+    }
+   ],
+   "answer": "E",
+   "explanation": "The educator infers causation from correlation, ignoring that families who pay for years of music lessons may differ (income, parental involvement) in ways that also raise math scores. The cookbook argument commits the same error: households that buy cookbooks may already be the kind that eat vegetables."
+  },
+  {
+   "id": "LSAT-Q-2137",
+   "section": "Logical Reasoning",
+   "topic": "Point at Issue",
+   "stem": "Owusu: We should not raise our subscription price. A higher price would drive away many of our price-sensitive student users, and they are the users most likely to recommend us to others.\nVesely: Losing some student users would be a real cost. But our expenses have risen so much that without a price increase we will be operating at a loss within a year, and that is the greater danger.\n\nOwusu and Vesely agree that",
+   "choices": [
+    {
+     "id": "A",
+     "text": "a price increase would drive away many student users"
+    },
+    {
+     "id": "B",
+     "text": "without a price increase the company will soon operate at a loss"
+    },
+    {
+     "id": "C",
+     "text": "the company should raise its subscription price"
+    },
+    {
+     "id": "D",
+     "text": "student users are the company's most profitable customers"
+    },
+    {
+     "id": "E",
+     "text": "raising the price would cost the company some of its student users"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Owusu predicts that a higher price would drive students away; Vesely accepts that 'losing some student users' would be a cost of the increase. Both therefore accept that a price rise would lose some student users. They differ on how much that matters and on the size of the loss."
+  },
+  {
+   "id": "LSAT-Q-3043",
+   "section": "Logical Reasoning",
+   "topic": "Principle",
+   "stem": "Arts editor: A critic should publish a review of a performance only if the critic watched the entire performance. Moreover, a critic who reviews a performance by someone with whom the critic has a personal relationship must disclose that relationship in the review. Readers rely on reviews to decide what to see, so reviews must be both informed and candid.\n\nWhich one of the following judgments most closely conforms to the principle stated above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Ravi was wrong to publish his review of a comedy show, since he watched a full recording of it rather than seeing it in person."
+    },
+    {
+     "id": "B",
+     "text": "Felix was right to publish his review of the opera, since he watched every act and has no personal ties to any of its performers."
+    },
+    {
+     "id": "C",
+     "text": "Nadia should not have published her review of the ballet, since she left at intermission, though she disclosed that the lead dancer is her cousin."
+    },
+    {
+     "id": "D",
+     "text": "Joon should not have reviewed his brother's recital at all, though he attended the whole recital and disclosed their relationship."
+    },
+    {
+     "id": "E",
+     "text": "Ilse should have disclosed her friendship with the playwright in her review, since she reviewed the play's opening-night performance."
+    }
+   ],
+   "answer": "C",
+   "explanation": "The editor's first rule makes watching the whole performance necessary for publishing a review. Nadia left at intermission, so she failed that requirement, and her disclosure of the family tie, though it satisfies the second rule, cannot rescue the review."
+  },
+  {
+   "id": "LSAT-Q-3015",
+   "section": "Logical Reasoning",
+   "topic": "Resolve the Paradox",
+   "stem": "Garden director: For decades the Ellery Botanical Garden admitted visitors free of charge. Three years ago, facing budget shortfalls, it began charging admission, and its trustees, noting what had happened at other gardens that introduced fees, expected attendance to fall. Instead, annual attendance has risen by about 30 percent since the fee was introduced.\n\nWhich one of the following, if true, most helps to resolve the apparent discrepancy described above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Most visitors to the garden live within a short drive of it, as they always have."
+    },
+    {
+     "id": "B",
+     "text": "The new fee is lower than the admission fees charged by most gardens in the region."
+    },
+    {
+     "id": "C",
+     "text": "Members of the garden, who pay yearly dues, are admitted without paying the new fee."
+    },
+    {
+     "id": "D",
+     "text": "Attendance at other attractions in the city has declined slightly in recent years."
+    },
+    {
+     "id": "E",
+     "text": "The fee revenue has paid for evening hours and seasonal shows that draw new visitors."
+    }
+   ],
+   "answer": "E",
+   "explanation": "A new price should drive visitors away, yet attendance grew. The fee may have changed what the garden offers. If fee revenue funded evening hours and new exhibitions that attract people, the fee could deter some visitors while the improvements draw many more."
+  },
+  {
+   "id": "LSAT-Q-2626",
+   "section": "Logical Reasoning",
+   "topic": "Strengthen and Weaken",
+   "stem": "Training consultant: Children who move to a foreign country typically become fluent in the local language far faster than children who study it in classrooms at home. The reason is that immersion forces learners to use the language constantly to meet everyday needs. Therefore, our employees would learn Portuguese more quickly by working for three months in our Lisbon office than by taking classes here.\n\nWhich one of the following, if true, most strengthens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Employees in Lisbon would need Portuguese for most of their daily work and errands."
+    },
+    {
+     "id": "B",
+     "text": "Sending employees to Lisbon would cost less than hiring language instructors here."
+    },
+    {
+     "id": "C",
+     "text": "Most of the Lisbon staff speak fluent English and do business in English."
+    },
+    {
+     "id": "D",
+     "text": "Adults generally master the grammar of a new language more slowly than young children do."
+    },
+    {
+     "id": "E",
+     "text": "Three months is less time than most children spend abroad before becoming fluent."
+    }
+   ],
+   "answer": "A",
+   "explanation": "The consultant says immersion works because learners must use the language constantly to meet everyday needs. For the analogy to carry over to the firm's employees, they must face that same constant need. Showing that they would need Portuguese for most daily tasks supplies the feature that makes immersion effective."
+  },
+  {
+   "id": "LSAT-Q-2022",
+   "section": "Logical Reasoning",
+   "topic": "Argument Structure",
+   "stem": "Architect: Builders in Halvik have begun using a new insulating foam that cuts heating costs dramatically. But the foam seals walls so well that moisture produced indoors cannot escape, and in Halvik's damp climate trapped moisture leads to mold within a few years. Since mold damage costs far more to repair than the heating savings are worth, Halvik homeowners would be better off without the foam unless their homes also have mechanical ventilation.\n\nThe conclusion drawn in the argument is most accurately expressed by which one of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Builders in Halvik should stop using insulating materials in new homes."
+    },
+    {
+     "id": "B",
+     "text": "In Halvik's climate, the new foam leads to mold in homes within a few years."
+    },
+    {
+     "id": "C",
+     "text": "Mold damage costs far more to repair than the foam's heating savings are worth."
+    },
+    {
+     "id": "D",
+     "text": "Halvik homes without mechanical ventilation would be better off without the foam."
+    },
+    {
+     "id": "E",
+     "text": "Halvik homeowners whose homes have mechanical ventilation should install the new foam."
+    }
+   ],
+   "answer": "D",
+   "explanation": "The last sentence contains both a premise ('Since mold damage costs far more...') and the conclusion: homeowners would be better off without the foam unless they have mechanical ventilation. The hardest trap reverses the 'unless' condition. Saying homes without ventilation should avoid the foam does not mean homes with ventilation should use it."
+  },
+  {
+   "id": "LSAT-Q-2431",
+   "section": "Logical Reasoning",
+   "topic": "Assumption",
+   "stem": "Theater owner: Every Saturday evening performance at our theater sells out weeks in advance, and many would-be patrons are turned away. Tickets are our only source of revenue on Saturdays. If we raise Saturday evening ticket prices by 15 percent, our Saturday revenue will therefore rise.\n\nWhich one of the following is an assumption on which the argument depends?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "At the higher price, every Saturday evening performance would still sell out in advance."
+    },
+    {
+     "id": "B",
+     "text": "At the higher price, Saturday evening performances would still sell most of their seats."
+    },
+    {
+     "id": "C",
+     "text": "Patrons turned away on Saturdays would buy tickets for another evening instead."
+    },
+    {
+     "id": "D",
+     "text": "The theater's ticket prices are lower than those of other theaters in the area."
+    },
+    {
+     "id": "E",
+     "text": "Raising ticket prices on other evenings would also increase the theater's revenue."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Revenue is price times tickets sold. A 15 percent price increase raises revenue only if attendance falls by less than about 13 percent, which means the theater must still sell well over half its seats. Negate A: at the higher price, Saturday shows would sell no more than half their seats. Then revenue would drop sharply, so the argument requires A. Notice that B, every show selling out, would guarantee the result but is more than the argument needs."
+  },
+  {
+   "id": "LSAT-Q-2119",
+   "section": "Logical Reasoning",
+   "topic": "Conditional Logic",
+   "stem": "A plant is sold at the Saturday market only if it has passed inspection.\n\nWhich one of the following must be false?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The orchid was sold at the market without passing inspection."
+    },
+    {
+     "id": "B",
+     "text": "The cactus was neither inspected nor sold at the market."
+    },
+    {
+     "id": "C",
+     "text": "The ivy passed inspection and was sold at the market."
+    },
+    {
+     "id": "D",
+     "text": "Most plants that passed inspection were sold at the market."
+    },
+    {
+     "id": "E",
+     "text": "The fern passed inspection but was not sold at the Saturday market."
+    }
+   ],
+   "answer": "A",
+   "explanation": "'Sold only if inspected' means sold -> inspected. The one thing the rule forbids is a plant that was sold without being inspected, which is exactly the orchid case."
+  },
+  {
+   "id": "LSAT-Q-3202",
+   "section": "Logical Reasoning",
+   "topic": "Evaluate",
+   "stem": "Vintner: Three years ago, Casa Oyarzun switched to harvesting grapes by hand in its east vineyard while continuing to harvest its west vineyard by machine. Since the switch, wines made from east-vineyard grapes have won eight regional medals, while wines from west-vineyard grapes have won only one. Clearly, harvesting by hand produces better wine.\n\nWhich one of the following would it be most useful to know in order to evaluate the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "whether east-vineyard wines also outperformed west-vineyard wines before the switch"
+    },
+    {
+     "id": "B",
+     "text": "whether hand harvesting requires more workers per hectare than machine harvesting does"
+    },
+    {
+     "id": "C",
+     "text": "whether the regional competition gives medals to wines from vineyards of every size"
+    },
+    {
+     "id": "D",
+     "text": "whether most other wineries in the region harvest all of their grapes by machine"
+    },
+    {
+     "id": "E",
+     "text": "whether the vintner plans to begin harvesting the west vineyard by hand next year"
+    }
+   ],
+   "answer": "A",
+   "explanation": "The vintner compares the two vineyards only after the switch, so the gap in medals might have existed all along because of soil, slope or grape variety. Knowing the medal record before the switch supplies the missing baseline: if the east vineyard already outperformed the west one, hand harvesting gets little credit; if the two were even before, the case for hand harvesting gets stronger."
+  },
+  {
+   "id": "LSAT-Q-2244",
+   "section": "Logical Reasoning",
+   "topic": "Flaw",
+   "stem": "Management researcher: In a survey of 900 office workers, those who reported receiving frequent praise from their supervisors also had the highest productivity ratings. So supervisors who want more productive employees should praise them more often.\n\nThe reasoning in the argument is flawed because the argument",
+   "choices": [
+    {
+     "id": "A",
+     "text": "presumes that all supervisors praise their employees in the same way"
+    },
+    {
+     "id": "B",
+     "text": "ignores the possibility that employees are praised often because they are already productive"
+    },
+    {
+     "id": "C",
+     "text": "overlooks the possibility that some employees dislike being praised in front of their coworkers"
+    },
+    {
+     "id": "D",
+     "text": "takes for granted that productivity ratings are the only measure of an employee's worth"
+    },
+    {
+     "id": "E",
+     "text": "relies on a survey too small to represent office workers in general"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Praise and high productivity go together, but supervisors naturally praise the people who do the most work. If productivity causes praise rather than the reverse, praising less productive employees more often would not make them more productive. The argument never considers this reversed direction of causation."
+  },
+  {
+   "id": "LSAT-Q-2825",
+   "section": "Logical Reasoning",
+   "topic": "Inference",
+   "stem": "Biologists studying the Pallas newt found that larvae living in ponds that contain predatory fish develop larger tail fins than larvae living in fish-free ponds. When eggs taken from a fish-free pond were raised in water that had previously held predatory fish, but from which the fish had been removed, the larvae again developed the larger tail fins.\n\nThe statements above, if true, most strongly support which one of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Tail fin size in Pallas newts is determined entirely by inherited traits."
+    },
+    {
+     "id": "B",
+     "text": "Larger tail fins help Pallas newt larvae escape from predatory fish."
+    },
+    {
+     "id": "C",
+     "text": "Larvae need not encounter predatory fish directly to develop larger tail fins."
+    },
+    {
+     "id": "D",
+     "text": "All amphibian larvae develop larger tail fins when exposed to predatory fish."
+    },
+    {
+     "id": "E",
+     "text": "Larvae raised in fish-free ponds are less likely to survive until they reach adulthood."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Larvae raised in water that had only previously held fish still grew larger fins, even though no fish were present. So the fins can develop in response to something the fish leave behind, without the larvae ever meeting a fish. B states that, and nothing more."
+  },
+  {
+   "id": "LSAT-Q-0103",
+   "section": "Logical Reasoning",
+   "topic": "Parallel Reasoning",
+   "stem": "Zookeeper: Visitors often ask why the animals in our night house seem so lively when the rest of the zoo is quiet. The answer is simple. Every mammal housed in the zoo's night house is nocturnal; that is the rule we use to decide which animals go there. The aye-aye, the unusual primate from Madagascar that visitors love, is a mammal housed in the night house. So the aye-aye is nocturnal.\n\nWhich one of the following arguments is most similar in its pattern of reasoning to the argument above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Every recipe in this cookbook is vegetarian; that is the book's whole premise. The lentil stew is vegetarian. So the lentil stew is a recipe from this cookbook."
+    },
+    {
+     "id": "B",
+     "text": "Every recipe in this cookbook is vegetarian. The beef stew is not vegetarian. So the beef stew is not a recipe from this cookbook."
+    },
+    {
+     "id": "C",
+     "text": "Most recipes in this cookbook are vegetarian. The lentil stew is a recipe from this cookbook. So the lentil stew is vegetarian."
+    },
+    {
+     "id": "D",
+     "text": "Every recipe in this cookbook is vegetarian. The lentil stew is a recipe from this cookbook. So the lentil stew is vegetarian."
+    },
+    {
+     "id": "E",
+     "text": "Every recipe in this cookbook is vegetarian. The beef stew is not a recipe from this cookbook. So the beef stew is not vegetarian."
+    }
+   ],
+   "answer": "D",
+   "explanation": "The original is: All A are B; X is A; so X is B. The cookbook argument matches exactly: all recipes in the book are vegetarian; the stew is in the book; so the stew is vegetarian. Diagram each choice rather than matching topics."
+  },
+  {
+   "id": "LSAT-Q-2142",
+   "section": "Logical Reasoning",
+   "topic": "Point at Issue",
+   "stem": "Hamid: Schools should ban phones during the school day. Students who can check their phones in class pay less attention to lessons.\nOyelaran: Students who check phones in class are less attentive, true. But a ban would only teach them to hide their phones better. Rather than banning phones, teachers should make lessons engaging enough that students do not want to check them.\n\nHamid and Oyelaran disagree over whether",
+   "choices": [
+    {
+     "id": "A",
+     "text": "a ban would teach students to hide their phones"
+    },
+    {
+     "id": "B",
+     "text": "students who check phones in class pay less attention to lessons"
+    },
+    {
+     "id": "C",
+     "text": "engaging lessons reduce students' urge to check their phones"
+    },
+    {
+     "id": "D",
+     "text": "schools should ban phones during the school day"
+    },
+    {
+     "id": "E",
+     "text": "teachers are responsible for how attentive students are"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Hamid recommends a ban; Oyelaran says 'rather than banning phones' teachers should do something else. Both address the ban and take opposite sides. They agree that phone checking hurts attention."
+  },
+  {
+   "id": "LSAT-Q-3040",
+   "section": "Logical Reasoning",
+   "topic": "Principle",
+   "stem": "Contract law principle: A builder who finishes a job after the agreed completion date owes the client compensation for the delay, except when the delay resulted from the client's own requests for changes or from events no careful builder could have foreseen, in which case no compensation is owed. This protects clients without punishing builders for what they could not have prevented.\n\nWhich one of the following judgments most closely conforms to the principle stated above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Halloran Builders owes compensation for finishing a house late, since it scheduled too few workers and the client asked for no changes."
+    },
+    {
+     "id": "B",
+     "text": "Pell and Sons owes compensation for finishing a deck early, since the client was not at home to inspect it that day."
+    },
+    {
+     "id": "C",
+     "text": "Brisco Construction owes compensation for finishing a garage late, since a flood worse than any on record delayed it."
+    },
+    {
+     "id": "D",
+     "text": "Kamara Homes owes no compensation for finishing a kitchen late, since its chosen supplier, often late, delivered late again."
+    },
+    {
+     "id": "E",
+     "text": "Ostrander Building owes no compensation for finishing an office late, since it stayed within the client's approved budget."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Lateness triggers compensation unless the delay came from client-requested changes or from unforeseeable events. Halloran's delay came from its own understaffing, which is neither, so it owes compensation."
+  },
+  {
+   "id": "LSAT-Q-3012",
+   "section": "Logical Reasoning",
+   "topic": "Resolve the Paradox",
+   "stem": "Librarian: Fines had long been the Tarrow Public Library's main tool for encouraging prompt returns. Two years ago the library stopped charging fines for overdue books. Many staff members predicted that patrons would then grow careless about returning books. Since the change, however, the number of books that are more than six months overdue has dropped by more than half.\n\nWhich one of the following, if true, most helps to resolve the apparent discrepancy described above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Several other libraries in the region still charge fines for books that are returned late."
+    },
+    {
+     "id": "B",
+     "text": "The fines the library collected had covered only a small part of its cost of replacing lost books."
+    },
+    {
+     "id": "C",
+     "text": "Many patrons who owed fines had kept their books rather than return them and pay the charge."
+    },
+    {
+     "id": "D",
+     "text": "Patrons now borrow more books on each visit than they did when fines were charged."
+    },
+    {
+     "id": "E",
+     "text": "The number of books returned only a few days late has increased since the fines were dropped."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Removing a penalty for lateness should mean more lateness, yet long-overdue books became much rarer. If fines were actually deterring patrons who were already late from coming back at all, eliminating them removes the obstacle, and long-overdue books come home. The prediction and the result no longer conflict."
+  },
+  {
+   "id": "LSAT-Q-2623",
+   "section": "Logical Reasoning",
+   "topic": "Strengthen and Weaken",
+   "stem": "Customer service director: Our support line gets more calls than our staff can answer promptly, and wait times keep growing. To reduce call volume, we will publish a searchable online help center that answers the questions customers ask most often.\n\nWhich one of the following, if true, most strongly supports the prediction that the director's plan will reduce call volume?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Many of the company's customers rarely go online and prefer to solve problems by phone."
+    },
+    {
+     "id": "B",
+     "text": "Hiring enough staff to answer every call promptly would cost more than the help center."
+    },
+    {
+     "id": "C",
+     "text": "The company's competitors have support lines with shorter wait times."
+    },
+    {
+     "id": "D",
+     "text": "Most recent callers say they called only because they could not find answers quickly."
+    },
+    {
+     "id": "E",
+     "text": "Most calls to the support line concern billing errors that only a staff member can fix."
+    }
+   ],
+   "answer": "D",
+   "explanation": "The plan works only if callers would use self-service answers instead of phoning. If most callers phone just because they cannot find answers quickly on their own, a searchable help center addresses the very reason they call."
+  },
+  {
+   "id": "LSAT-Q-2017",
+   "section": "Logical Reasoning",
+   "topic": "Argument Structure",
+   "stem": "Coach: Our team should stop scheduling practices at 6 a.m. Players who practice that early report sleeping fewer hours, and our own records show that practice injuries are most common at the early sessions. Moving practices to the late afternoon would also let the players who commute from the far side of the county attend more regularly.\n\nWhich one of the following most accurately expresses the main conclusion of the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Players who sleep fewer hours are more likely to be injured in practice."
+    },
+    {
+     "id": "B",
+     "text": "Players who commute from far away attend practice less often than others."
+    },
+    {
+     "id": "C",
+     "text": "The team should no longer hold its practices at 6 a.m."
+    },
+    {
+     "id": "D",
+     "text": "Early practices are the main reason the team's players sleep too little."
+    },
+    {
+     "id": "E",
+     "text": "Practice injuries are most common at the early-morning sessions."
+    }
+   ],
+   "answer": "C",
+   "explanation": "The opening recommendation is supported by everything that follows: less sleep, more injuries at early sessions, and better attendance with a later time. Each later sentence is a reason to stop the 6 a.m. practices, so that recommendation is the main conclusion."
+  },
+  {
+   "id": "LSAT-Q-2426",
+   "section": "Logical Reasoning",
+   "topic": "Assumption",
+   "stem": "Newspaper editor: Since we moved our puzzle page from the weekday edition to the weekend edition, weekday sales have dropped by 6 percent. Clearly, a significant number of weekday buyers had been buying the paper for its puzzles.\n\nWhich one of the following is an assumption on which the argument depends?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Weekday sales would not have fallen by a similar amount had the puzzle page stayed where it was."
+    },
+    {
+     "id": "B",
+     "text": "Most people who buy the weekday edition regularly complete the puzzles in it."
+    },
+    {
+     "id": "C",
+     "text": "The puzzle page was the single most popular feature of the weekday edition."
+    },
+    {
+     "id": "D",
+     "text": "Weekend sales rose by roughly the same number of copies that weekday sales fell after the move."
+    },
+    {
+     "id": "E",
+     "text": "The readers who stopped buying the weekday edition were mostly older readers."
+    }
+   ],
+   "answer": "A",
+   "explanation": "The editor assumes the timing proves the cause. But weekday sales might have been falling anyway, for example as readers moved online. Negate A: sales would have fallen about 6 percent even without the move. Then the drop says nothing about why people bought the paper, and the conclusion is unsupported."
+  },
+  {
+   "id": "LSAT-Q-2123",
+   "section": "Logical Reasoning",
+   "topic": "Conditional Logic",
+   "stem": "If it is a holiday or the director is traveling, the archive is closed. The archive is open today.\n\nWhich one of the following must be true?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Today is a holiday, but the director is not traveling."
+    },
+    {
+     "id": "B",
+     "text": "The director is traveling today."
+    },
+    {
+     "id": "C",
+     "text": "The archive is open on every day that is not a public holiday."
+    },
+    {
+     "id": "D",
+     "text": "Today is not a holiday, and the director is not traveling."
+    },
+    {
+     "id": "E",
+     "text": "Today is a holiday."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Either condition is enough to close the archive. Contrapositive: open -> not a holiday AND director not traveling. Negating 'A or B' gives 'not A and not B.'"
+  },
+  {
+   "id": "LSAT-Q-2533",
+   "section": "Logical Reasoning",
+   "topic": "Evaluate",
+   "stem": "Restaurant consultant: Bistro Amaru began accepting online reservations in June, and over the summer its average number of diners per night rose 18 percent above its spring average. Clearly, offering online reservations has drawn more diners to the bistro.\n\nWhich one of the following would it be most useful to know in order to evaluate the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "whether other restaurants on the same street accept online reservations"
+    },
+    {
+     "id": "B",
+     "text": "whether diners who reserve online tend to order more expensive dishes"
+    },
+    {
+     "id": "C",
+     "text": "whether the bistro's number of diners per night has usually risen in past summers"
+    },
+    {
+     "id": "D",
+     "text": "whether the online reservation system was expensive to install"
+    },
+    {
+     "id": "E",
+     "text": "whether the bistro's menu prices are above the neighborhood average"
+    }
+   ],
+   "answer": "C",
+   "explanation": "The argument compares summer with spring, so a seasonal pattern could explain the rise. If the bistro's nightly count usually jumps by about this much every summer, the reservations deserve little credit, weakening the argument. If summers are normally flat, the rise is more plausibly due to online reservations, strengthening it."
+  },
+  {
+   "id": "LSAT-Q-2239",
+   "section": "Logical Reasoning",
+   "topic": "Flaw",
+   "stem": "Museum director: Our museum's charter requires that we display only original works, never copies or reproductions. Critics agree that the paintings of Tomas Ferreira are highly derivative, closely imitating the styles of earlier masters, so they are by no means original. Therefore, our charter forbids us from displaying Ferreira's paintings, even the ones he donated to us.\n\nThe reasoning in the argument is most vulnerable to criticism on the grounds that the argument",
+   "choices": [
+    {
+     "id": "A",
+     "text": "assumes that the requirements of the museum's charter can never be changed"
+    },
+    {
+     "id": "B",
+     "text": "shifts between 'original' meaning not a copy and 'original' meaning new or inventive"
+    },
+    {
+     "id": "C",
+     "text": "confuses a condition sufficient for display with one necessary for display"
+    },
+    {
+     "id": "D",
+     "text": "fails to consider that Ferreira's donated paintings may differ from his other work"
+    },
+    {
+     "id": "E",
+     "text": "takes the critics' opinion of Ferreira's paintings to be beyond dispute"
+    }
+   ],
+   "answer": "B",
+   "explanation": "The charter uses 'original' to mean an authentic work rather than a copy. The critics use 'original' to mean inventive or new in style. Ferreira's paintings can be authentic works in his own hand while still being stylistically unoriginal, so the charter does not forbid them. The argument equivocates on 'original.'"
+  },
+  {
+   "id": "LSAT-Q-2821",
+   "section": "Logical Reasoning",
+   "topic": "Inference",
+   "stem": "A survey of commuters in the city of Ambry found that 70 percent drive to work alone. Of those who drive alone, 40 percent said they would consider taking the train if a station were within walking distance of their homes. Currently, 10 percent of Ambry's commuters take the train to work.\n\nThe information above provides the most support for which one of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Most commuters who drive alone would switch to the train if stations were nearby."
+    },
+    {
+     "id": "B",
+     "text": "Building more stations would cut solo driving in Ambry by 40 percent."
+    },
+    {
+     "id": "C",
+     "text": "Fewer than one in four of Ambry's commuters would consider taking the train."
+    },
+    {
+     "id": "D",
+     "text": "More of Ambry's commuters would consider the train than now take it."
+    },
+    {
+     "id": "E",
+     "text": "Ambry's current train riders are dissatisfied with the train service."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Solo drivers who would consider the train make up 0.70 x 0.40 = 0.28, or 28 percent, of all commuters. That alone exceeds the 10 percent who now ride the train, so E is supported."
+  },
+  {
+   "id": "LSAT-Q-2136",
+   "section": "Logical Reasoning",
+   "topic": "Point at Issue",
+   "stem": "Archaeologist Ruiz: The stone tools found at the Kalvik site were made by its earliest inhabitants, since they lie in the deepest layer of soil, beneath the remains of the first houses.\nArchaeologist Ndlovu: Their position does not settle that. The soil at Kalvik is riddled with burrows, and burrowing animals often drag small objects downward through the layers.\n\nRuiz and Ndlovu disagree over whether",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the Kalvik site was inhabited for many centuries"
+    },
+    {
+     "id": "B",
+     "text": "the tools were found in the deepest layer of soil at the site"
+    },
+    {
+     "id": "C",
+     "text": "the tools were made after the first houses at the site were built"
+    },
+    {
+     "id": "D",
+     "text": "the tools' depth shows that the earliest inhabitants made them"
+    },
+    {
+     "id": "E",
+     "text": "burrowing animals can move small objects downward through soil"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Ruiz infers who made the tools from their depth. Ndlovu says the depth 'does not settle that,' because burrowing animals can move objects downward. The disagreement is whether the tools' position establishes Ruiz's conclusion. Ndlovu's point is that the evidence is inconclusive, not that the opposite is true."
+  },
+  {
+   "id": "LSAT-Q-3044",
+   "section": "Logical Reasoning",
+   "topic": "Principle",
+   "stem": "Community garden rule: When a garden plot becomes vacant, it should be offered to the applicant who has been on the waiting list longest, except that any applicant who lives in the garden's own neighborhood should be offered the plot before any applicant who does not, regardless of time on the list.\n\nWhich one of the following judgments most closely conforms to the principle stated above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The plot should go to Lin, who lives elsewhere, since Lin has waited longer than anyone, including two neighborhood residents."
+    },
+    {
+     "id": "B",
+     "text": "The plot should go to Bae, who, like Ortega, lives in the neighborhood but has waited longer, although Lin, from elsewhere, has waited longest."
+    },
+    {
+     "id": "C",
+     "text": "The plot should go to whichever applicant lives closest to the garden, since neighborhood residents are to be given priority."
+    },
+    {
+     "id": "D",
+     "text": "The plot should go to Ortega, a resident who joined the list last week, since Ortega gardens better than Bae, a resident who has waited a year."
+    },
+    {
+     "id": "E",
+     "text": "Since none of the applicants lives in the neighborhood, the plot should be held vacant until a neighborhood resident applies."
+    }
+   ],
+   "answer": "B",
+   "explanation": "The rule ranks applicants first by residence (neighborhood residents before everyone else) and then by time on the list. Among the residents, Bae has waited longer than Ortega, so Bae gets the plot even though Lin, a nonresident, has waited longest."
+  },
+  {
+   "id": "LSAT-Q-3016",
+   "section": "Logical Reasoning",
+   "topic": "Resolve the Paradox",
+   "stem": "Marketing analyst: Ravello olive oil has long been one of the most expensive brands on supermarket shelves. Last year its producer cut Ravello's price by a quarter, expecting sales to rise. Over the following six months, however, fewer bottles of Ravello were sold than before, though the oil and its packaging were unchanged.\n\nWhich one of the following, if true, most helps to resolve the apparent discrepancy described above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "After the price cut, Ravello was sold in more supermarkets across the country than it had been before."
+    },
+    {
+     "id": "B",
+     "text": "The producer expected that the price cut would reduce its profit on each bottle sold."
+    },
+    {
+     "id": "C",
+     "text": "Ravello's main competitors left their own prices unchanged over the same period."
+    },
+    {
+     "id": "D",
+     "text": "Sales of olive oil in general rose slightly during the same six months."
+    },
+    {
+     "id": "E",
+     "text": "Shoppers who cannot taste olive oil in the store often take a high price as a sign of quality."
+    }
+   ],
+   "answer": "E",
+   "explanation": "A lower price should raise sales, yet sales fell. If shoppers judge an oil they cannot taste by its price, the cut signaled lower quality, so some buyers who wanted a premium oil chose another brand. The cut made Ravello cheaper and less appealing at once."
+  },
+  {
+   "id": "LSAT-Q-2627",
+   "section": "Logical Reasoning",
+   "topic": "Strengthen and Weaken",
+   "stem": "Agricultural analyst: Last year the wheat harvest in the Ostra region was the smallest in a decade. This spring, however, rainfall in Ostra has been nearly double last spring's. So this year's wheat harvest in Ostra will be substantially larger than last year's.\n\nWhich one of the following, if true, most strengthens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Rainfall in Ostra varies more from year to year than in most wheat-growing regions."
+    },
+    {
+     "id": "B",
+     "text": "Ostra's farmers grow several other crops besides wheat, including barley and oats."
+    },
+    {
+     "id": "C",
+     "text": "Many Ostra farmers have switched part of their land from growing wheat to growing sunflowers this year."
+    },
+    {
+     "id": "D",
+     "text": "Heavy rain at harvest time can damage ripe wheat standing in the fields."
+    },
+    {
+     "id": "E",
+     "text": "Last year's shortfall was due mainly to lack of water, not to disease, pests, or less land planted."
+    }
+   ],
+   "answer": "E",
+   "explanation": "The analyst assumes that more rain will fix whatever made last year's harvest small. That holds only if the shortfall was caused by too little water. Ruling out disease, pests, and a smaller planted area as causes makes it much more likely that the extra rain will yield a bigger harvest."
+  },
+  {
+   "id": "LSAT-Q-2026",
+   "section": "Logical Reasoning",
+   "topic": "Argument Structure",
+   "stem": "Residents voted overwhelmingly to save the Elm Street mural. It should therefore be restored, especially since it is the city's oldest public artwork.\n\nWhat is the main conclusion?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Residents voted overwhelmingly to save the Elm Street mural."
+    },
+    {
+     "id": "B",
+     "text": "The Elm Street mural is the city's oldest public artwork."
+    },
+    {
+     "id": "C",
+     "text": "All of the city's oldest public artworks should be restored."
+    },
+    {
+     "id": "D",
+     "text": "Residents value the mural more than any other public artwork."
+    },
+    {
+     "id": "E",
+     "text": "The Elm Street mural should be restored."
+    }
+   ],
+   "answer": "E",
+   "explanation": "'Therefore' marks the middle sentence as the conclusion, and 'since' marks the age of the mural as a premise. The conclusion can sit between its premises."
+  },
+  {
+   "id": "LSAT-Q-2432",
+   "section": "Logical Reasoning",
+   "topic": "Assumption",
+   "stem": "Columnist: The city council banned fireworks within city limits on the grounds that fireworks pose a fire risk during dry summers. Yet the council has not banned outdoor charcoal grills, which also pose a fire risk. Thus the council's stated reason for the fireworks ban cannot be its real reason.\n\nWhich one of the following is an assumption required by the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The fireworks ban was supported by a majority of the residents of the city."
+    },
+    {
+     "id": "B",
+     "text": "Charcoal grills pose a greater risk of starting fires than fireworks do during dry summers."
+    },
+    {
+     "id": "C",
+     "text": "Some council members voted for the ban because they personally dislike fireworks."
+    },
+    {
+     "id": "D",
+     "text": "The fire risk posed by charcoal grills is not far smaller than that posed by fireworks."
+    },
+    {
+     "id": "E",
+     "text": "Most city residents use charcoal grills more often than they use fireworks."
+    }
+   ],
+   "answer": "D",
+   "explanation": "The columnist charges the council with inconsistency: if fire risk were the real reason, grills would be banned too. That charge holds only if grills are comparably risky. Negate C: grills pose a far smaller fire risk. Then banning fireworks but not grills is perfectly consistent with the stated reason, and the argument collapses."
+  },
+  {
+   "id": "LSAT-Q-2118",
+   "section": "Logical Reasoning",
+   "topic": "Conditional Logic",
+   "stem": "The concert will be held outdoors unless it rains. The concert was held indoors.\n\nWhich one of the following must be true?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "It rained."
+    },
+    {
+     "id": "B",
+     "text": "It rained, and the concert was held outdoors."
+    },
+    {
+     "id": "C",
+     "text": "Whenever it rains, the concert is held indoors."
+    },
+    {
+     "id": "D",
+     "text": "The concert was moved indoors because of the cold."
+    },
+    {
+     "id": "E",
+     "text": "It did not rain."
+    }
+   ],
+   "answer": "A",
+   "explanation": "'Outdoors unless it rains' means: if it does not rain, the concert is outdoors. Contrapositive: if not outdoors, it rained. The concert was indoors, so it rained."
+  },
+  {
+   "id": "LSAT-Q-3203",
+   "section": "Logical Reasoning",
+   "topic": "Evaluate",
+   "stem": "Tour operator: After every trip, Nordvik Treks e-mails its customers a short survey about their guides. Of the customers who answered last year's surveys, 92 percent rated their guides as excellent. So nearly all of our customers are highly satisfied with our guides.\n\nThe answer to which one of the following questions would be most helpful in evaluating the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Are the company's guides required to hold certification in wilderness first aid?"
+    },
+    {
+     "id": "B",
+     "text": "Did the survey ask customers about the food and lodging as well as the guides?"
+    },
+    {
+     "id": "C",
+     "text": "Did the company raise its tour prices after last year's survey results came in?"
+    },
+    {
+     "id": "D",
+     "text": "Do competing tour companies conduct post-trip surveys of their own customers?"
+    },
+    {
+     "id": "E",
+     "text": "Were customers who disliked their trips less likely to answer the survey?"
+    }
+   ],
+   "answer": "E",
+   "explanation": "The evidence comes only from customers who chose to answer, while the conclusion is about nearly all customers. That leap is safe only if the people who answered resemble the people who did not. If unhappy customers tended to skip the survey, the 92 percent figure overstates satisfaction; if response did not depend on how the trip went, the figure is a fair sample."
+  },
+  {
+   "id": "LSAT-Q-2245",
+   "section": "Logical Reasoning",
+   "topic": "Flaw",
+   "stem": "Grant writer: The Lumen Alliance, a coalition of more than two hundred environmental organizations, has an enormous combined budget and great influence over national policy. The Brightwater Society is a member of the Lumen Alliance. So the Brightwater Society surely has the money to fund its proposed river restoration project without outside grants.\n\nThe reasoning in the argument is most vulnerable to criticism on the grounds that the argument",
+   "choices": [
+    {
+     "id": "A",
+     "text": "fails to establish that the river restoration project is worth funding"
+    },
+    {
+     "id": "B",
+     "text": "assumes that influence over national policy depends on the size of a budget"
+    },
+    {
+     "id": "C",
+     "text": "takes for granted that a member of a group shares the group's collective resources"
+    },
+    {
+     "id": "D",
+     "text": "presumes that the Brightwater Society is the largest and wealthiest member of the Lumen Alliance"
+    },
+    {
+     "id": "E",
+     "text": "confuses an organization's budget with its influence over policy"
+    }
+   ],
+   "answer": "C",
+   "explanation": "The alliance's budget is the combined total of more than two hundred groups. A single member could be small and short of funds even though the coalition as a whole is rich. Moving from the wealth of the group to the wealth of one member is a whole-to-part error."
+  },
+  {
+   "id": "LSAT-Q-2826",
+   "section": "Logical Reasoning",
+   "topic": "Inference",
+   "stem": "In a study of 1,000 adults in Varnhold, 200 reported regularly taking a midday nap. Of those who napped, 30 percent reported usually sleeping fewer than six hours a night; of those who did not nap, 15 percent reported this.\n\nThe statements above, if true, most strongly support which one of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Most participants who reported short nights also reported regularly napping."
+    },
+    {
+     "id": "B",
+     "text": "More nappers than non-nappers reported sleeping fewer than six hours a night."
+    },
+    {
+     "id": "C",
+     "text": "Most participants who reported short nights did not report regularly napping."
+    },
+    {
+     "id": "D",
+     "text": "Taking a regular midday nap causes people to sleep fewer hours at night."
+    },
+    {
+     "id": "E",
+     "text": "Fewer than one in ten participants reported sleeping fewer than six hours a night."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Nappers who report short nights: 30 percent of 200 = 60. Non-nappers who report short nights: 15 percent of 800 = 120. So 180 participants report short nights, and 120 of them (two-thirds) do not nap. The higher rate among nappers is outweighed by how many more non-nappers there are."
+  },
+  {
+   "id": "LSAT-Q-2143",
+   "section": "Logical Reasoning",
+   "topic": "Point at Issue",
+   "stem": "Astronomer Quist: The faint dimming of the star Ardel every 41 days is best explained by an orbiting planet passing in front of it.\nAstronomer Bamgbose: A planet would dim the star by the same amount on every pass. But the depth of Ardel's dimming varies from one episode to the next, which fits an orbiting cloud of dust far better than a planet.\n\nQuist and Bamgbose disagree over whether",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the depth of Ardel's dimming varies from episode to episode"
+    },
+    {
+     "id": "B",
+     "text": "an orbiting planet is the best explanation of Ardel's dimming"
+    },
+    {
+     "id": "C",
+     "text": "Ardel dims at regular intervals of about 41 days"
+    },
+    {
+     "id": "D",
+     "text": "a planet would dim a star by the same amount on each pass"
+    },
+    {
+     "id": "E",
+     "text": "Ardel's dimming is caused by something outside the star itself"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Quist says a planet is the best explanation; Bamgbose argues the evidence fits a dust cloud 'far better than a planet.' The best-explanation claim is what they dispute. Note that both locate the cause in something orbiting the star."
+  },
+  {
+   "id": "LSAT-Q-3039",
+   "section": "Logical Reasoning",
+   "topic": "Principle",
+   "stem": "School policy: Fairness requires that all students be judged on the same exam under the same conditions. Consequently, a teacher should allow a student to take a makeup exam only if the student missed the original exam for a reason beyond the student's control, such as illness or a family emergency.\n\nWhich one of the following judgments most closely conforms to the principle stated above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Ms. Bell should let Omar retake an exam that he sat and failed, since he was ill on the day he took it."
+    },
+    {
+     "id": "B",
+     "text": "Ms. Dunmore should not let Theo take a makeup exam, since he missed the original to attend a concert."
+    },
+    {
+     "id": "C",
+     "text": "Mr. Rao should let Ines take a makeup exam, since she missed the original because she had the flu."
+    },
+    {
+     "id": "D",
+     "text": "Ms. Ito should let Sam take a makeup exam, since the makeup will be harder than the original exam."
+    },
+    {
+     "id": "E",
+     "text": "Mr. Adler should not let Priya take a makeup exam, since she missed it because her train was cancelled."
+    }
+   ],
+   "answer": "B",
+   "explanation": "'Only if' makes a reason beyond the student's control necessary for a makeup. Theo chose to attend a concert, which was within his control, so the necessary condition fails and the policy says he should not get a makeup."
+  },
+  {
+   "id": "LSAT-Q-3011",
+   "section": "Logical Reasoning",
+   "topic": "Resolve the Paradox",
+   "stem": "Economist: When a country's currency loses value against the currencies of its trading partners, its goods become cheaper for foreign buyers, and its exports usually increase. Last year Ostrevia's currency lost a fifth of its value against the currencies of all of its major trading partners. Nevertheless, Ostrevia's exports fell over the same period.\n\nWhich one of the following, if true, most helps to resolve the apparent discrepancy described above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Ostrevia's major trading partners fell into a severe recession and cut their foreign purchases."
+    },
+    {
+     "id": "B",
+     "text": "The fall in Ostrevia's currency made goods imported from abroad much more expensive for Ostrevians."
+    },
+    {
+     "id": "C",
+     "text": "Several countries that compete with Ostrevia in export markets kept stable currencies."
+    },
+    {
+     "id": "D",
+     "text": "Most of Ostrevia's exports are manufactured goods that are sold in many countries."
+    },
+    {
+     "id": "E",
+     "text": "Ostrevia's government had predicted at the start of last year that exports would grow."
+    }
+   ],
+   "answer": "A",
+   "explanation": "A cheaper currency should boost exports, yet exports fell. Price is only one side of trade; buyers also need the means and the desire to buy. If Ostrevia's customers sank into recession and bought much less from abroad, Ostrevia's goods could be cheaper and still sell less."
+  },
+  {
+   "id": "LSAT-Q-2621",
+   "section": "Logical Reasoning",
+   "topic": "Strengthen and Weaken",
+   "stem": "Public health official: Since our city began requiring all e-scooter riders to wear helmets, the proportion of reported e-scooter accidents involving a head injury has fallen from 31 percent to 18 percent. This shows that wearing helmets protects e-scooter riders from head injuries.\n\nWhich one of the following, if true, most strengthens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Since the rule began, head injuries have been far less common among helmeted riders in accidents than among unhelmeted ones."
+    },
+    {
+     "id": "B",
+     "text": "The total number of e-scooter accidents in the city has risen since the rule took effect."
+    },
+    {
+     "id": "C",
+     "text": "Many minor scooter accidents that once went unreported are now being reported."
+    },
+    {
+     "id": "D",
+     "text": "Riders who obey the helmet rule tend to be more cautious riders in general."
+    },
+    {
+     "id": "E",
+     "text": "Head injuries make up a much larger share of scooter-related deaths than of scooter-related injuries overall."
+    }
+   ],
+   "answer": "A",
+   "explanation": "A falling share of head injuries could reflect other changes, such as more minor accidents being reported. Comparing helmeted and unhelmeted riders within the same set of accidents directly links helmet use to fewer head injuries, which is the strongest support for the conclusion."
+  },
+  {
+   "id": "LSAT-Q-2014",
+   "section": "Logical Reasoning",
+   "topic": "Argument Structure",
+   "stem": "Ethicist: The hospital's new rule forbidding staff to accept gifts from patients' families is a good one, but the reason the hospital gives for it is not. The hospital says such gifts might lead staff to give better care to some patients than to others. Yet its own audits show that staff treat patients from generous families no differently. The real problem is that gifts make families who cannot afford them feel pressured to give, and a clear rule relieves that pressure.\n\nThe conclusion drawn in the argument is most accurately expressed by which one of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Families who cannot afford gifts feel pressured to give them to hospital staff."
+    },
+    {
+     "id": "B",
+     "text": "Gifts from patients' families do not lead staff to give some patients better care."
+    },
+    {
+     "id": "C",
+     "text": "The hospital's rule rests on a mistaken view of how its staff treat patients."
+    },
+    {
+     "id": "D",
+     "text": "The rule against gifts should be kept only if it relieves pressure on families."
+    },
+    {
+     "id": "E",
+     "text": "The rule is a good one, but not for the reason the hospital gives."
+    }
+   ],
+   "answer": "E",
+   "explanation": "The first sentence has two parts: the rule is good, and the hospital's reason is not. The audits support the second part, and the point about pressured families supports the first. The answer has to capture both parts, and the tempting wrong choices state only one of the supporting points."
+  },
+  {
+   "id": "LSAT-Q-2425",
+   "section": "Logical Reasoning",
+   "topic": "Assumption",
+   "stem": "Archaeologist: At the Varga site we found pottery shards decorated in a style characteristic of the Lessan culture, which flourished some 200 kilometers to the east. Some have concluded that Lessan people once settled at Varga. But this conclusion is unwarranted: the Varga people traded extensively with their neighbors, and pottery was among the goods most often traded in the region.\n\nWhich one of the following is an assumption that the argument requires?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The Lessan people never established any settlements outside of their own homeland."
+    },
+    {
+     "id": "B",
+     "text": "Potters in one culture never imitated the decorative styles of potters in another culture."
+    },
+    {
+     "id": "C",
+     "text": "Most of the pottery found at the Varga site is decorated in the Lessan style."
+    },
+    {
+     "id": "D",
+     "text": "The Lessan-style shards found at Varga were not made of clay that is found only near Varga."
+    },
+    {
+     "id": "E",
+     "text": "The Varga people traded directly with the Lessan people rather than only through intermediaries."
+    }
+   ],
+   "answer": "D",
+   "explanation": "The archaeologist offers trade as an alternative explanation: the pots could have been made elsewhere and carried to Varga. That alternative works only if the pots could have come from somewhere else. Negate E: the shards were made of clay found only near Varga. Then the pots were made at Varga, trade cannot explain them, and the archaeologist's objection loses its force."
+  },
+  {
+   "id": "LSAT-Q-2124",
+   "section": "Logical Reasoning",
+   "topic": "Conditional Logic",
+   "stem": "The book fair will be profitable only if ticket sales exceed 5,000. Ticket sales will exceed 5,000 only if the keynote author is confirmed. The keynote author was not confirmed.\n\nWhich one of the following must be true?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Ticket sales will exceed 5,000."
+    },
+    {
+     "id": "B",
+     "text": "The book fair will not be profitable."
+    },
+    {
+     "id": "C",
+     "text": "Ticket sales will fall short of 5,000, but the fair will still be profitable."
+    },
+    {
+     "id": "D",
+     "text": "Any book fair with ticket sales over 5,000 is profitable."
+    },
+    {
+     "id": "E",
+     "text": "The fair will lose money only because the keynote author was not confirmed."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Chain: profitable -> sales over 5,000 -> keynote confirmed. The keynote was not confirmed, so (contrapositive) sales will not exceed 5,000, and so the fair will not be profitable."
+  },
+  {
+   "id": "LSAT-Q-2532",
+   "section": "Logical Reasoning",
+   "topic": "Evaluate",
+   "stem": "School administrator: At the start of this school year, our district began requiring every ninth grader to take a semester of personal finance. On this year's end-of-year survey, ninth graders correctly answered far more questions about interest and budgeting than last year's ninth graders did on last year's survey. So the requirement has improved students' financial knowledge.\n\nWhich one of the following would it be most useful to know in order to evaluate the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "whether this year's survey questions were comparable in difficulty to last year's"
+    },
+    {
+     "id": "B",
+     "text": "whether ninth graders who did well on the survey also earned high grades in mathematics"
+    },
+    {
+     "id": "C",
+     "text": "whether students reported enjoying the personal finance course"
+    },
+    {
+     "id": "D",
+     "text": "how many teachers in the district are certified to teach personal finance"
+    },
+    {
+     "id": "E",
+     "text": "whether personal finance courses are required in neighboring school districts"
+    }
+   ],
+   "answer": "A",
+   "explanation": "The comparison only works if the two surveys measured the same thing. If this year's questions were much easier, the higher scores could reflect the test rather than the course, weakening the argument. If the questions were comparable, the improvement more plausibly reflects the new requirement, strengthening it."
+  },
+  {
+   "id": "LSAT-Q-2238",
+   "section": "Logical Reasoning",
+   "topic": "Flaw",
+   "stem": "Newspaper editor: Readers have shown enormous interest in the private family affairs of the novelist Lucia Marten; stories about her family draw more readers than anything else we publish. And a newspaper's highest duty is to serve the public interest. It follows that publishing further stories about Marten's family affairs is our newspaper's highest duty.\n\nThe editor's reasoning is flawed because it",
+   "choices": [
+    {
+     "id": "A",
+     "text": "concludes that readers care about Marten's family merely because her novels sell well"
+    },
+    {
+     "id": "B",
+     "text": "fails to consider that Marten might object to stories about her family"
+    },
+    {
+     "id": "C",
+     "text": "moves from what readers are curious about to what is good for the public"
+    },
+    {
+     "id": "D",
+     "text": "takes for granted that a newspaper has only one duty"
+    },
+    {
+     "id": "E",
+     "text": "assumes that stories about Marten's family are more popular than any other stories"
+    }
+   ],
+   "answer": "C",
+   "explanation": "'Interest' in the first sentence means curiosity: readers like these stories. 'The public interest' means the public's welfare or good. Showing that readers are curious about something does not show that publishing it serves the public good, so the argument equivocates on 'interest.'"
+  },
+  {
+   "id": "LSAT-Q-2820",
+   "section": "Logical Reasoning",
+   "topic": "Inference",
+   "stem": "Diaries kept by residents of the river town of Pelling during the 1850s describe floods in eleven different years. The town's official records for the same decade list damage claims paid for floods in only four of those years. The town paid damage claims for nearly every flood that reached the market square, and only for such floods.\n\nThe statements above, if true, most strongly support which one of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The town's official records for the 1850s are unreliable."
+    },
+    {
+     "id": "B",
+     "text": "The diarists exaggerated how often Pelling flooded during the 1850s."
+    },
+    {
+     "id": "C",
+     "text": "Some floods the diarists describe probably did not reach the market square."
+    },
+    {
+     "id": "D",
+     "text": "The town paid damage claims for every flood that reached the market square."
+    },
+    {
+     "id": "E",
+     "text": "Floods in Pelling grew more frequent over the course of the 1850s."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Claims were paid only for market-square floods, and for nearly all of them, yet claims appear in just four of the eleven flood years. So in most of the other years the water probably did not reach the square. 'Probably' fits because the town paid for nearly, not quite, every such flood."
+  },
+  {
+   "id": "LSAT-Q-2135",
+   "section": "Logical Reasoning",
+   "topic": "Point at Issue",
+   "stem": "Judge Okonkwo: A sentence should be reduced when the offender shows genuine remorse, because remorse indicates that the offender is less likely to offend again.\nProfessor Halvorsen: Remorse may well indicate that. But a sentence ought to reflect the seriousness of the offense alone, so remorse should play no part in setting it.\n\nJudge Okonkwo and Professor Halvorsen disagree over whether",
+   "choices": [
+    {
+     "id": "A",
+     "text": "offenders who express remorse are usually sincere"
+    },
+    {
+     "id": "B",
+     "text": "repeat offenders should receive longer sentences"
+    },
+    {
+     "id": "C",
+     "text": "genuine remorse should lead to a reduced sentence"
+    },
+    {
+     "id": "D",
+     "text": "the seriousness of the offense is relevant to a sentence"
+    },
+    {
+     "id": "E",
+     "text": "remorse indicates a lower likelihood of reoffending"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Okonkwo says remorse should reduce a sentence; Halvorsen says it should play no part. Halvorsen does not challenge the claim about reoffending, only its relevance to sentencing, so the disagreement is about the role of remorse itself."
+  },
+  {
+   "id": "LSAT-Q-3103",
+   "section": "Logical Reasoning",
+   "topic": "Principle",
+   "stem": "Store manager: A customer wants a refund for the blender she bought from us eleven months ago, after its motor burned out. Our posted refund policy covers only the first ninety days after purchase. But the blender is sold under our own store brand, and its box, which we designed, states that the motor 'will last for years.' Since the motor failed in less than one year, we should refund her money.\n\nWhich one of the following principles, if valid, most helps to justify the reasoning above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A seller should compensate a buyer when its product fails to meet an explicit claim the seller made about it, whatever its usual policy."
+    },
+    {
+     "id": "B",
+     "text": "A seller should honor its posted refund policy in every case, so that all of its customers are treated alike."
+    },
+    {
+     "id": "C",
+     "text": "A seller should refund the price of any product whose failure was not caused by the buyer's misuse."
+    },
+    {
+     "id": "D",
+     "text": "Claims about how long a product will last should be supported by careful testing before a seller prints them on the product's packaging or in its advertising."
+    },
+    {
+     "id": "E",
+     "text": "A product that fails within its first year should be repaired at no charge to the buyer rather than refunded."
+    }
+   ],
+   "answer": "A",
+   "explanation": "The manager concedes that the ninety-day policy does not cover this refund, so the argument rests on the store's own printed promise that the motor would last for years. Choice D says a seller should compensate a buyer when a product falls short of an explicit claim the seller made, regardless of its usual policy. The store made that claim and the motor fell short, so D licenses the refund."
+  },
+  {
+   "id": "LSAT-Q-3018",
+   "section": "Logical Reasoning",
+   "topic": "Resolve the Paradox",
+   "stem": "Theater manager: Our board was surprised by this season's results, and I can see why. This season the Brightwater Playhouse sold about 20 percent fewer tickets than it did last season, though its seating capacity did not change. Even so, the playhouse's total revenue from ticket sales was higher this season than last season.\n\nEach of the following, if true, helps to explain how both of the facts described above could be true EXCEPT:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Last season many tickets went to school groups at a deep discount, a program now ended."
+    },
+    {
+     "id": "B",
+     "text": "The playhouse raised the price of its regular tickets at the start of this season."
+    },
+    {
+     "id": "C",
+     "text": "This season the playhouse staged fewer performances than it did last season."
+    },
+    {
+     "id": "D",
+     "text": "This season a larger share of the tickets sold were premium seats, which cost more."
+    },
+    {
+     "id": "E",
+     "text": "This season the playhouse added a service fee to each ticket, counted as ticket revenue."
+    }
+   ],
+   "answer": "C",
+   "explanation": "To reconcile fewer tickets with more ticket revenue, the average revenue per ticket must have risen. Higher prices, more premium seats, fewer discounts and a new fee all raise revenue per ticket. Staging fewer performances explains why fewer tickets were sold, but does nothing to explain how revenue rose, so it is the exception."
+  },
+  {
+   "id": "LSAT-Q-2628",
+   "section": "Logical Reasoning",
+   "topic": "Strengthen and Weaken",
+   "stem": "Of the HomeFix customers who answered a mailed satisfaction survey, 90 percent said they were satisfied with the company's repair service. So nearly all HomeFix customers are satisfied with its repair service.\n\nWhich one of the following, if true, most strengthens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The survey went to randomly chosen customers, nearly all of whom answered."
+    },
+    {
+     "id": "B",
+     "text": "Satisfied customers are generally more likely than unhappy ones to answer surveys."
+    },
+    {
+     "id": "C",
+     "text": "Unhappy HomeFix customers usually complain by phone instead of by mail."
+    },
+    {
+     "id": "D",
+     "text": "HomeFix has many more customers today than it had five years ago."
+    },
+    {
+     "id": "E",
+     "text": "HomeFix's competitors report lower satisfaction among their customers."
+    }
+   ],
+   "answer": "A",
+   "explanation": "A voluntary survey can mislead if the people who chose to answer differ from those who did not. A random sample with a near-total response rate removes that worry, so the 90 percent figure likely holds for customers in general."
+  },
+  {
+   "id": "LSAT-Q-2027",
+   "section": "Logical Reasoning",
+   "topic": "Argument Structure",
+   "stem": "The new filter removes most of the soot from the factory's smoke, so the air downwind will be cleaner. Fewer residents there will therefore suffer from coughs.\n\nWhat is the main conclusion?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The air downwind of the factory will be cleaner."
+    },
+    {
+     "id": "B",
+     "text": "Soot is the main cause of coughs among residents downwind."
+    },
+    {
+     "id": "C",
+     "text": "The factory's new filter removes most soot from its smoke."
+    },
+    {
+     "id": "D",
+     "text": "Fewer residents downwind will suffer from coughs."
+    },
+    {
+     "id": "E",
+     "text": "The factory should install more filters on its smokestacks."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Filter leads to cleaner air, and cleaner air leads to fewer coughs. Cleaner air is a stepping stone (an intermediate conclusion); the last link in the chain is the main conclusion."
+  },
+  {
+   "id": "LSAT-Q-2433",
+   "section": "Logical Reasoning",
+   "topic": "Assumption",
+   "stem": "Literary scholar: The anonymous 1820 novel The Glass Orchard has sometimes been attributed to the essayist Pell Arkwright. But the novel contains dozens of words that never appear in any of Arkwright's many published essays. So Arkwright almost certainly did not write the novel.\n\nThe argument requires assuming which one of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The novel was written by someone who had read and admired Arkwright's essays."
+    },
+    {
+     "id": "B",
+     "text": "The words in question are not ones a writer would likely use in a novel but not in essays."
+    },
+    {
+     "id": "C",
+     "text": "All of Arkwright's essays were written before The Glass Orchard was published."
+    },
+    {
+     "id": "D",
+     "text": "Arkwright never wrote any works of fiction at any point during her long career."
+    },
+    {
+     "id": "E",
+     "text": "Every author uses exactly the same vocabulary in each and every one of the works that author writes."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Novels and essays call for different vocabularies: a novel might use words for clothing, furniture, or dialogue that an essayist rarely needs. Negate D: the unusual words are exactly the kind a writer would use in fiction but not in essays. Then their absence from Arkwright's essays tells us nothing, and the evidence against her authorship disappears."
+  },
+  {
+   "id": "LSAT-Q-0166",
+   "section": "Logical Reasoning",
+   "topic": "Conditional Logic",
+   "stem": "If the grant arrives, we will hire Ana. If we hire Ana, the lab will expand. The lab will not expand.\n\nWhich must be true?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "We will hire Ana."
+    },
+    {
+     "id": "B",
+     "text": "The grant will arrive late."
+    },
+    {
+     "id": "C",
+     "text": "The grant will not arrive."
+    },
+    {
+     "id": "D",
+     "text": "If the lab expands, the grant arrived."
+    },
+    {
+     "id": "E",
+     "text": "We will hire someone other than Ana."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Grant -> Ana -> expand. Not expand -> not Ana -> not grant."
+  },
+  {
+   "id": "LSAT-Q-3204",
+   "section": "Logical Reasoning",
+   "topic": "Evaluate",
+   "stem": "Marine biologist: In the lagoon of Isla Teru, coral colonies that cleaner wrasses visit daily have markedly lower rates of disease than colonies that the wrasses seldom visit. Cleaner wrasses eat parasites and dead tissue, so they evidently help protect the colonies they visit from disease.\n\nWhich one of the following would it be most useful to know in order to evaluate the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "whether cleaner wrasses also remove parasites from the fish that live in the lagoon"
+    },
+    {
+     "id": "B",
+     "text": "whether cleaner wrasses tend to avoid coral colonies that are already diseased"
+    },
+    {
+     "id": "C",
+     "text": "whether the lagoon holds more coral colonies than any other site near Isla Teru"
+    },
+    {
+     "id": "D",
+     "text": "whether rates of coral disease in the lagoon have changed over the past decade"
+    },
+    {
+     "id": "E",
+     "text": "whether some species of coral in the lagoon resist disease better than others"
+    }
+   ],
+   "answer": "B",
+   "explanation": "The argument moves from a correlation (frequent visits go with less disease) to a cause (visits prevent disease). The causation could run the other way: wrasses might simply stay away from colonies that are already sick, so healthy colonies get the visits. If wrasses do avoid diseased colonies, the correlation is explained without any protective effect; if they do not, the biologist's reading gains support."
+  },
+  {
+   "id": "LSAT-Q-2246",
+   "section": "Logical Reasoning",
+   "topic": "Flaw",
+   "stem": "Basketball coach: Over the past three seasons, the players on our team who averaged the most minutes per game also scored the most points per minute played. Since playing time evidently sharpens a player's scoring, I plan to give our weakest scorers more minutes next season so that their scoring efficiency will improve.\n\nThe coach's reasoning is most vulnerable to criticism on the grounds that it",
+   "choices": [
+    {
+     "id": "A",
+     "text": "overlooks the possibility that efficient scoring is the reason some players get more minutes"
+    },
+    {
+     "id": "B",
+     "text": "assumes that the team's weakest scorers would like to receive more playing time"
+    },
+    {
+     "id": "C",
+     "text": "draws a conclusion from too few seasons to establish a stable pattern"
+    },
+    {
+     "id": "D",
+     "text": "fails to consider that scoring is only one of several skills that make a basketball player valuable to a team"
+    },
+    {
+     "id": "E",
+     "text": "measures scoring in points per minute rather than in total points scored per game"
+    }
+   ],
+   "answer": "A",
+   "explanation": "The data show that minutes and efficient scoring go together. The coach assumes minutes cause efficiency, but coaches usually give more minutes to players who already score well. If the causal arrow runs from efficiency to minutes, giving weak scorers more time will not make them more efficient."
+  },
+  {
+   "id": "LSAT-Q-2827",
+   "section": "Logical Reasoning",
+   "topic": "Inference",
+   "stem": "Each of the 50 songs on the Valtrin Records anthology album was recorded either before 1980 or in 1980 or later. The songs recorded before 1980 average 4 minutes in length, and those recorded in 1980 or later average 6 minutes. Taken together, the album's 50 songs average 5.2 minutes.\n\nThe statements above, if true, most strongly support which one of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "No song on the album that was recorded before 1980 is longer than 5 minutes."
+    },
+    {
+     "id": "B",
+     "text": "Songs recorded before 1980 fill about half of the album's running time."
+    },
+    {
+     "id": "C",
+     "text": "Songs recorded in 1980 or later make up more than two-thirds of the album."
+    },
+    {
+     "id": "D",
+     "text": "The album has more songs recorded in 1980 or later than before 1980."
+    },
+    {
+     "id": "E",
+     "text": "The longest song on the album was one recorded in 1980 or later."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Total running time is 50 x 5.2 = 260 minutes. If x songs are from before 1980, then 4x + 6(50-x) = 260, so x = 20. That leaves 30 later songs, more than the 20 earlier ones. Equivalently, the overall average (5.2) sits closer to 6 than to 4, so the later group is larger."
+  },
+  {
+   "id": "LSAT-Q-2144",
+   "section": "Logical Reasoning",
+   "topic": "Point at Issue",
+   "stem": "Dr. Varga: Hospitals should forbid drug company representatives from buying doctors meals. Even small gifts create a sense of obligation, and studies show that doctors who accept such meals prescribe the giver's drugs more often.\nDr. Iyer: Doctors who accept those meals do prescribe the giver's drugs more often. But a ban is the wrong response. Hospitals should instead require that every such gift be publicly disclosed, so patients can judge for themselves.\n\nDr. Varga and Dr. Iyer agree that",
+   "choices": [
+    {
+     "id": "A",
+     "text": "doctors who accept such meals prescribe the giver's drugs more often"
+    },
+    {
+     "id": "B",
+     "text": "patients are able to judge disclosed gifts for themselves"
+    },
+    {
+     "id": "C",
+     "text": "even small gifts create a sense of obligation"
+    },
+    {
+     "id": "D",
+     "text": "hospitals should forbid representatives from buying doctors meals"
+    },
+    {
+     "id": "E",
+     "text": "public disclosure would fully protect patients"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Varga cites studies showing that doctors who accept meals prescribe the giver's drugs more often; Iyer opens by affirming exactly that. They agree on this pattern and differ on the right policy response."
+  },
+  {
+   "id": "LSAT-Q-3038",
+   "section": "Logical Reasoning",
+   "topic": "Principle",
+   "stem": "City preservation guideline: Older buildings give a city its character, but preserving them can be costly. Buildings less than a century old are governed by other rules. A building that is more than a century old should be preserved unless repairing it would cost more than replacing it and no private group has offered to pay for its repair.\n\nWhich one of the following judgments most closely conforms to the principle stated above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The Crane Building, built 110 years ago, should be torn down, since repair would cost more than replacement and no one has offered to pay."
+    },
+    {
+     "id": "B",
+     "text": "The Lorne Theater, built 80 years ago, should be preserved, since repairing it would cost less than replacing it."
+    },
+    {
+     "id": "C",
+     "text": "The Stamm House, built 120 years ago, should be preserved, since it is the oldest building still standing on its street."
+    },
+    {
+     "id": "D",
+     "text": "The Pryor Bank, built 150 years ago, should be torn down, though a private group will pay for repairs costing less than replacement."
+    },
+    {
+     "id": "E",
+     "text": "The Haverly Mill, built 130 years ago, should be preserved, since a local society will pay for repairs that cost more than replacement."
+    }
+   ],
+   "answer": "E",
+   "explanation": "For a building over a century old, preservation is required unless both of two things hold: repair costs more than replacement, and no private group will pay. The Haverly Mill is 130 years old, and although repair costs more, a society has offered to pay, so the exception does not apply and the mill should be preserved."
+  },
+  {
+   "id": "LSAT-Q-3010",
+   "section": "Logical Reasoning",
+   "topic": "Resolve the Paradox",
+   "stem": "Retail consultant: When a second bookstore opened on Halden Street, directly across from Marlow Books, Marlow's owner expected to lose customers. Since the two stores carry many of the same titles at similar prices, that expectation seemed reasonable. Yet in the year after the second store opened, Marlow's sales rose by 18 percent.\n\nWhich one of the following, if true, most helps to resolve the apparent discrepancy described above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Book sales nationwide were about the same that year as they had been the year before."
+    },
+    {
+     "id": "B",
+     "text": "With two bookstores, Halden Street began to draw book buyers from distant neighborhoods."
+    },
+    {
+     "id": "C",
+     "text": "Marlow Books shortened its hours slightly in the year after the second store opened."
+    },
+    {
+     "id": "D",
+     "text": "Many of the second store's customers had shopped at Marlow Books before it opened."
+    },
+    {
+     "id": "E",
+     "text": "The second bookstore's sales in its first year were lower than its owners had projected."
+    }
+   ],
+   "answer": "B",
+   "explanation": "A direct competitor should take sales from Marlow, yet Marlow's sales rose. If two stores together made the street a destination, the pool of shoppers grew. Marlow could lose some customers to the newcomer and still gain more from the new visitors."
+  },
+  {
+   "id": "LSAT-Q-2620",
+   "section": "Logical Reasoning",
+   "topic": "Strengthen and Weaken",
+   "stem": "Biologist: For fifteen years, volunteers have counted the frogs in twenty ponds beside roads in the Kesh Valley, since these ponds are easy to reach. Over that period, the number of frogs counted has fallen by nearly half. So the frog population of the Kesh Valley as a whole has declined substantially.\n\nWhich one of the following, if true, most strengthens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Road traffic in the valley has grown greatly, and frogs crossing roads are often killed."
+    },
+    {
+     "id": "B",
+     "text": "Conditions affecting frogs changed in the same ways at remote ponds as at roadside ponds."
+    },
+    {
+     "id": "C",
+     "text": "Most of the volunteers who count the frogs live in towns near the roadside ponds."
+    },
+    {
+     "id": "D",
+     "text": "Frogs are easier to count in small ponds than in large ones."
+    },
+    {
+     "id": "E",
+     "text": "Several other amphibian species in the Kesh Valley have grown more numerous."
+    }
+   ],
+   "answer": "B",
+   "explanation": "The biologist generalizes from twenty roadside ponds, chosen for convenience, to the whole valley. That inference holds only if roadside ponds are typical. Showing that the conditions affecting frogs changed in the same ways at remote ponds supports treating the roadside sample as representative."
+  },
+  {
+   "id": "LSAT-Q-2012",
+   "section": "Logical Reasoning",
+   "topic": "Argument Structure",
+   "stem": "Editor: Several readers have written to complain that our newspaper's new crossword is harder than the old one. Some have even suggested that we lowered our standards by hiring an inexperienced constructor. But the complaints themselves tell against that suggestion. An inexperienced constructor typically produces puzzles that are too easy, relying on familiar words and obvious clues; difficulty of the kind readers describe takes considerable skill to achieve.\n\nWhich one of the following most accurately expresses the main conclusion of the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The newspaper's new crossword puzzle is harder than the old one was."
+    },
+    {
+     "id": "B",
+     "text": "The newspaper did not lower its standards in any way when it changed its crossword puzzle."
+    },
+    {
+     "id": "C",
+     "text": "Readers who complain about a puzzle's difficulty are usually poor solvers."
+    },
+    {
+     "id": "D",
+     "text": "The complaints are evidence against the suggestion that the constructor is inexperienced."
+    },
+    {
+     "id": "E",
+     "text": "Inexperienced crossword constructors typically produce puzzles that are too easy."
+    }
+   ],
+   "answer": "D",
+   "explanation": "The conclusion is 'the complaints themselves tell against that suggestion,' where 'that suggestion' is the idea that the paper hired an inexperienced constructor. The last sentence supports it: beginners make puzzles too easy, and real difficulty takes skill. The trap is a broader claim about standards in general, which the editor never argues for."
+  },
+  {
+   "id": "LSAT-Q-2423",
+   "section": "Logical Reasoning",
+   "topic": "Assumption",
+   "stem": "Software executive: Users of our photo-editing app who upgraded to the premium version last year rate their satisfaction with the app at 9 out of 10 on average, compared with 6 out of 10 for users of the free version. So upgrading to the premium version makes users more satisfied with the app.\n\nThe argument requires assuming which one of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Those who upgraded were not already far more satisfied with the app before they upgraded."
+    },
+    {
+     "id": "B",
+     "text": "Most users of the free version would upgrade if the price of the premium version were reduced."
+    },
+    {
+     "id": "C",
+     "text": "Satisfaction ratings are the most reliable way of measuring the quality of an app."
+    },
+    {
+     "id": "D",
+     "text": "The premium version is priced lower than the premium versions of competing apps."
+    },
+    {
+     "id": "E",
+     "text": "Every user of the premium version rated the app at least 9 out of 10 for satisfaction."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Happy users are the ones most likely to pay for an upgrade, so the satisfaction gap might have existed before anyone upgraded. Negate C: the upgraders were already far more satisfied beforehand. Then the gap reflects who chose to upgrade, not anything the upgrade did, and the causal conclusion fails."
+  },
+  {
+   "id": "LSAT-Q-2125",
+   "section": "Logical Reasoning",
+   "topic": "Conditional Logic",
+   "stem": "The museum will extend its hours unless its funding is cut. Its funding will be cut only if the council rejects the budget. The museum did not extend its hours.\n\nWhich one of the following must be true?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The museum's funding was not cut."
+    },
+    {
+     "id": "B",
+     "text": "Whenever the council rejects a budget, the museum's funding is cut."
+    },
+    {
+     "id": "C",
+     "text": "The council approved the budget, and the funding was cut."
+    },
+    {
+     "id": "D",
+     "text": "The council rejected the budget."
+    },
+    {
+     "id": "E",
+     "text": "The museum will extend its hours next year."
+    }
+   ],
+   "answer": "D",
+   "explanation": "'Extend unless cut' means: not cut -> extend; contrapositive: not extend -> cut. 'Cut only if rejected' means cut -> rejected. The museum did not extend, so funding was cut, so the council rejected the budget."
+  },
+  {
+   "id": "LSAT-Q-2531",
+   "section": "Logical Reasoning",
+   "topic": "Evaluate",
+   "stem": "Agronomist: Last season, the fields in the Pradera district that were treated with the new fungicide Verdex yielded 20 percent more wheat per hectare than the district's untreated fields. Verdex, therefore, increases wheat yields.\n\nWhich one of the following would it be most useful to know in order to evaluate the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "whether the treated fields had out-yielded the untreated ones in earlier seasons"
+    },
+    {
+     "id": "B",
+     "text": "whether Verdex costs more per hectare than the other fungicides now on the market"
+    },
+    {
+     "id": "C",
+     "text": "whether farmers in other districts have begun to use Verdex this season"
+    },
+    {
+     "id": "D",
+     "text": "whether Verdex is also effective against the fungi that attack corn"
+    },
+    {
+     "id": "E",
+     "text": "whether wheat prices in the Pradera district rose during the last season"
+    }
+   ],
+   "answer": "A",
+   "explanation": "The argument assumes the treated and untreated fields were otherwise comparable. If the treated fields already out-yielded the others before Verdex (better soil, better-equipped farmers), the 20 percent gap may have nothing to do with Verdex, weakening the argument. If the two groups had similar yields before, the gap more plausibly reflects Verdex, strengthening it."
+  },
+  {
+   "id": "LSAT-Q-2237",
+   "section": "Logical Reasoning",
+   "topic": "Flaw",
+   "stem": "Architect: People often complain that today's buildings are poorly made, and they have a point. A survey of every building in our city that was built before 1900 found that nearly all of them remain structurally sound, whereas a substantial fraction of the city's buildings put up in the past thirty years already need major structural repairs. Our city's nineteenth-century builders, evidently, built more durable structures than its builders do today.\n\nWhich one of the following most accurately describes a flaw in the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "It fails to explain why today's builders would use inferior methods."
+    },
+    {
+     "id": "B",
+     "text": "It takes for granted that people who complain about modern buildings are experts on construction."
+    },
+    {
+     "id": "C",
+     "text": "It ignores the likelihood that many poorly built older buildings are no longer standing."
+    },
+    {
+     "id": "D",
+     "text": "It treats structural soundness as the only measure of a building's quality."
+    },
+    {
+     "id": "E",
+     "text": "It relies on a survey limited to buildings in a single city."
+    }
+   ],
+   "answer": "C",
+   "explanation": "The pre-1900 buildings in the survey are the survivors. Poorly built nineteenth-century structures were more likely to collapse or be torn down long ago, so they never entered the sample. Comparing survivors with all recent buildings tilts the comparison in favor of the old builders."
+  },
+  {
+   "id": "LSAT-Q-2819",
+   "section": "Logical Reasoning",
+   "topic": "Inference",
+   "stem": "Divers recovered 120 pieces of pottery from a shipwreck off Cape Ardo. Nearly all were made of a clay found only in the hills around the ancient city of Myra. Several of the pieces bear inscriptions in a script that did not come into use anywhere until about 400 BCE.\n\nThe statements above, if true, most strongly support which one of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Every piece of pottery made in Myra after 400 BCE bore an inscription."
+    },
+    {
+     "id": "B",
+     "text": "No pottery from Myra was traded overseas before 400 BCE."
+    },
+    {
+     "id": "C",
+     "text": "The ship was built in the shipyards of Myra."
+    },
+    {
+     "id": "D",
+     "text": "The ship's crew came from the region around Myra."
+    },
+    {
+     "id": "E",
+     "text": "The ship sank no earlier than about 400 BCE."
+    }
+   ],
+   "answer": "E",
+   "explanation": "Some pieces carry a script that did not exist before about 400 BCE, so those pieces were made no earlier than then. A ship carrying them could not have sunk before they were made, so E is strongly supported."
+  },
+  {
+   "id": "LSAT-Q-2134",
+   "section": "Logical Reasoning",
+   "topic": "Point at Issue",
+   "stem": "Lucia: The orchestra's decision to play only twentieth-century works this season was a mistake. Ticket sales have fallen by a quarter, and many longtime subscribers have cancelled.\nDev: Ticket sales did fall, but a season should not be judged by sales alone. This season introduced audiences to composers they would never otherwise have heard, and that is part of an orchestra's mission.\n\nLucia and Dev agree that",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the season's all-twentieth-century program was a mistake"
+    },
+    {
+     "id": "B",
+     "text": "the orchestra's ticket sales declined this season"
+    },
+    {
+     "id": "C",
+     "text": "ticket sales fell by about a quarter this season"
+    },
+    {
+     "id": "D",
+     "text": "introducing unfamiliar composers is part of an orchestra's mission"
+    },
+    {
+     "id": "E",
+     "text": "many longtime subscribers cancelled this season"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Lucia reports that sales fell by a quarter; Dev says 'Ticket sales did fall.' The fact of a decline is the only claim both clearly affirm. Watch the strength: Dev does not commit to the one-quarter figure."
+  },
+  {
+   "id": "LSAT-Q-3104",
+   "section": "Logical Reasoning",
+   "topic": "Principle",
+   "stem": "Grant officer: Dr. Okonkwo's proposal to study coastal erosion received a lower score for scientific merit than Dr. Lindqvist's proposal to study deep-sea sediments, although both scored well above our foundation's minimum standard. But Okonkwo's study would gather data that the region's coastal planners have told us they urgently need, and Lindqvist's would not. So we should fund Okonkwo's proposal rather than Lindqvist's.\n\nWhich one of the following principles, if valid, most helps to justify the reasoning above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Among proposals that meet a foundation's minimum standard of merit, it should favor one whose results are urgently needed over one whose results are not."
+    },
+    {
+     "id": "B",
+     "text": "A foundation should always fund whichever proposal receives the highest score for scientific merit."
+    },
+    {
+     "id": "C",
+     "text": "A foundation should fund as many of the proposals it receives as its budget allows, regardless of their scores."
+    },
+    {
+     "id": "D",
+     "text": "Research that serves the needs of local planners should be paid for by local governments rather than by private foundations."
+    },
+    {
+     "id": "E",
+     "text": "A proposal that fails to meet a foundation's minimum standard of scientific merit should never be funded, however useful its results might turn out to be."
+    }
+   ],
+   "answer": "A",
+   "explanation": "The officer grants that Lindqvist's proposal scored higher on merit but points out that both cleared the minimum and only Okonkwo's meets an urgent need. Choice B turns this into a rule: once the minimum is met, urgent need outweighs a difference in merit. Applied to the facts, it selects Okonkwo's proposal."
+  },
+  {
+   "id": "LSAT-Q-3019",
+   "section": "Logical Reasoning",
+   "topic": "Resolve the Paradox",
+   "stem": "Fisheries ecologist: For eighty years the Corran Dam kept salmon from reaching their upstream spawning grounds, and it was removed so that the river's salmon could recover. Since its removal, salmon have again been seen spawning above the old dam site. Yet in each of the three years since removal, fewer young salmon have hatched in the river than in any of the ten years before it.\n\nWhich one of the following, if true, most helps to resolve the apparent discrepancy described above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Some adult salmon have traveled even farther upstream than the old dam site."
+    },
+    {
+     "id": "B",
+     "text": "Salmon numbers in nearby rivers that have never been dammed have been stable over the past three years."
+    },
+    {
+     "id": "C",
+     "text": "Removal released silt trapped for decades, burying the gravel beds where most salmon spawned."
+    },
+    {
+     "id": "D",
+     "text": "Young salmon hatched upstream must pass the old dam site on their way to the ocean."
+    },
+    {
+     "id": "E",
+     "text": "The dam was taken down in stages over several months rather than all at once."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Opening new spawning grounds should mean more young salmon, but hatching fell. The removal may have had a second effect: decades of trapped silt washed downstream and smothered the gravel beds where most fish had been spawning. New upstream habitat opened while the main spawning habitat was damaged, so both facts hold."
+  },
+  {
+   "id": "LSAT-Q-2629",
+   "section": "Logical Reasoning",
+   "topic": "Strengthen and Weaken",
+   "stem": "Transit planner: We surveyed passengers on our buses during the morning rush hour, and 70 percent said they would use a proposed express route between the northern suburbs and downtown. Although the survey left out riders at other times of day, we can be confident that the express route will draw heavy ridership.\n\nWhich one of the following, if true, most strengthens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The survey was carried out by the transit agency's own staff, not by an outside firm."
+    },
+    {
+     "id": "B",
+     "text": "People often say in surveys that they would use a new service much more than they actually go on to do."
+    },
+    {
+     "id": "C",
+     "text": "Passengers who ride at midday are generally less hurried than rush-hour passengers."
+    },
+    {
+     "id": "D",
+     "text": "The route would run only at rush hour, when most trips between the suburbs and downtown occur."
+    },
+    {
+     "id": "E",
+     "text": "Most passengers surveyed live in neighborhoods that the express route would not serve."
+    }
+   ],
+   "answer": "D",
+   "explanation": "The survey left out riders at other times of day, so it may not represent all bus riders. But if the route runs only at rush hour, the riders who matter are exactly those the survey reached, which makes the omitted riders irrelevant and the survey a fair basis for the prediction."
+  },
+  {
+   "id": "LSAT-Q-2028",
+   "section": "Logical Reasoning",
+   "topic": "Argument Structure",
+   "stem": "Some say the town's chess club is too small to survive. But its membership has doubled in a year, so the club is likely to last.\n\nWhat is the main conclusion?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The chess club is likely to survive."
+    },
+    {
+     "id": "B",
+     "text": "The chess club is too small to survive."
+    },
+    {
+     "id": "C",
+     "text": "The chess club's membership has doubled in a year."
+    },
+    {
+     "id": "D",
+     "text": "Clubs whose membership is growing always survive."
+    },
+    {
+     "id": "E",
+     "text": "The chess club will soon be the town's largest club."
+    }
+   ],
+   "answer": "A",
+   "explanation": "The speaker states a view held by others, then answers it: membership doubled, so the club is likely to last. Do not mistake the opposing view in the first sentence for the speaker's conclusion."
+  },
+  {
+   "id": "LSAT-Q-2434",
+   "section": "Logical Reasoning",
+   "topic": "Assumption",
+   "stem": "Traffic engineer: The intersection of Lark Avenue and Pine Street has the highest accident rate in the city. Installing a traffic signal there, which drivers have long requested, will reduce the total number of traffic accidents in the city.\n\nThe argument depends on assuming which one of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The city has enough money in its budget to install a signal at the intersection this year."
+    },
+    {
+     "id": "B",
+     "text": "Traffic signals reduce the number of accidents at every intersection where they are installed."
+    },
+    {
+     "id": "C",
+     "text": "A signal at the intersection will not lead to an equal or greater rise in accidents elsewhere."
+    },
+    {
+     "id": "D",
+     "text": "Accidents at the intersection are more severe than those at other intersections in the city."
+    },
+    {
+     "id": "E",
+     "text": "Most accidents at the intersection of Lark Avenue and Pine Street involve speeding drivers."
+    }
+   ],
+   "answer": "C",
+   "explanation": "The conclusion is about accidents citywide, not just at one corner. A signal might send impatient drivers onto side streets where they crash instead. Negate E: the signal causes an equal or larger increase in accidents elsewhere. Then the city's total does not fall, and the conclusion fails."
+  },
+  {
+   "id": "LSAT-Q-0164",
+   "section": "Logical Reasoning",
+   "topic": "Conditional Logic",
+   "stem": "No reptile at the zoo is warm-blooded. Every animal in the zoo's tropical house is a reptile.\n\nWhich must be true?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "No animal in the tropical house is warm-blooded."
+    },
+    {
+     "id": "B",
+     "text": "Every reptile at the zoo lives in the tropical house."
+    },
+    {
+     "id": "C",
+     "text": "Some warm-blooded animals live in the tropical house."
+    },
+    {
+     "id": "D",
+     "text": "Every cold-blooded animal at the zoo is a reptile."
+    },
+    {
+     "id": "E",
+     "text": "No reptile lives outside the tropical house."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Tropical house -> reptile -> not warm-blooded. Chain the two to get the answer."
+  },
+  {
+   "id": "LSAT-Q-3205",
+   "section": "Logical Reasoning",
+   "topic": "Evaluate",
+   "stem": "Art historian: The carved north door of the chapel of San Teodoro has long been credited to an unknown master. But a ledger of the Weavers' Guild, which paid for much of the chapel's construction, records a payment in 1488 to the woodcarver Lucca Brandi \"for the north door.\" So Brandi carved the chapel's north door.\n\nWhich one of the following would it be most useful to know in order to evaluate the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "whether the ledger records any other payments that the guild made to Brandi"
+    },
+    {
+     "id": "B",
+     "text": "whether the north door is more elaborately carved than the chapel's other doors"
+    },
+    {
+     "id": "C",
+     "text": "whether the Weavers' Guild was the largest contributor to the chapel's construction"
+    },
+    {
+     "id": "D",
+     "text": "whether the guild funded any other building with a north door at that time"
+    },
+    {
+     "id": "E",
+     "text": "whether the chapel of San Teodoro is still used for regular religious services"
+    }
+   ],
+   "answer": "D",
+   "explanation": "The ledger entry says only \"for the north door,\" and the argument assumes that this door is the chapel's. If the guild was also paying for work on its own hall or some other building with a north door around 1488, the payment could refer to that door instead. If the chapel was the only such project, the entry points to the chapel door and the attribution is much stronger."
+  },
+  {
+   "id": "LSAT-Q-2301",
+   "section": "Logical Reasoning",
+   "topic": "Flaw",
+   "stem": "Horticulturist: A cutting from a fig tree will take root only if it is kept in soil that stays moist for at least three weeks. Tomasz kept his fig cutting in a covered tray whose soil remained moist for a full month. Therefore, his cutting will take root, and by spring he will be able to move it into the garden.\n\nThe reasoning in the horticulturist's argument is flawed because the argument",
+   "choices": [
+    {
+     "id": "A",
+     "text": "treats a condition required for a cutting to take root as enough to guarantee that it will"
+    },
+    {
+     "id": "B",
+     "text": "presumes that what holds for fig cuttings also holds for cuttings from other kinds of trees"
+    },
+    {
+     "id": "C",
+     "text": "treats the fact that a cutting has taken root as proof that its soil stayed moist long enough"
+    },
+    {
+     "id": "D",
+     "text": "relies on the experience of a single gardener to support a general claim about fig cuttings"
+    },
+    {
+     "id": "E",
+     "text": "assumes that soil kept moist for more than three weeks makes rooting more likely than usual"
+    }
+   ],
+   "answer": "A",
+   "explanation": "The premise gives a necessary condition: rooting requires three weeks of moist soil. Tomasz met that condition, but meeting a requirement does not guarantee the result; the cutting might still fail for other reasons. The argument treats a necessary condition as a sufficient one, which is exactly what (A) says."
+  },
+  {
+   "id": "LSAT-Q-2828",
+   "section": "Logical Reasoning",
+   "topic": "Inference",
+   "stem": "Most members of the Tarn Valley Hiking Club are retirees. Most members of the Tarn Valley Hiking Club also belong to the Tarn Valley Birding Society.\n\nThe statements above, if true, most strongly support which one of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Most members of the Tarn Valley Birding Society are retirees."
+    },
+    {
+     "id": "B",
+     "text": "Some retirees belong to the Tarn Valley Birding Society."
+    },
+    {
+     "id": "C",
+     "text": "Most hiking club members who are retirees belong to the birding society."
+    },
+    {
+     "id": "D",
+     "text": "Some members of the birding society are not retirees."
+    },
+    {
+     "id": "E",
+     "text": "Most retirees in Tarn Valley belong to the hiking club."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Two groups that each make up more than half of the hiking club must overlap. So at least one hiking club member is both a retiree and a birding society member, which means some retirees belong to the birding society."
+  },
+  {
+   "id": "LSAT-Q-2145",
+   "section": "Logical Reasoning",
+   "topic": "Point at Issue",
+   "stem": "Esperanza: The organizers were right to disqualify Kellan Moor from the marathon. Moor cut through a park for part of the race, and any runner who leaves the marked course should be disqualified.\nThandiwe: The organizers were right, but not for that reason. Runners sometimes leave the marked course by accident, through no fault of their own, and they should not be punished for it. Moor left the course on purpose, to gain time.\n\nEsperanza and Thandiwe disagree over whether",
+   "choices": [
+    {
+     "id": "A",
+     "text": "runners who stray from a course by accident usually lose time"
+    },
+    {
+     "id": "B",
+     "text": "the organizers were right to disqualify Moor"
+    },
+    {
+     "id": "C",
+     "text": "Moor cut through a park during the race"
+    },
+    {
+     "id": "D",
+     "text": "Moor left the course deliberately"
+    },
+    {
+     "id": "E",
+     "text": "every runner who leaves the marked course should be disqualified"
+    }
+   ],
+   "answer": "E",
+   "explanation": "The two agree on the verdict but not on the rule behind it. Esperanza's principle is that any runner who leaves the course should be disqualified; Thandiwe rejects that principle for runners who stray by accident. The general rule is the point at issue."
+  },
+  {
+   "id": "LSAT-Q-3037",
+   "section": "Logical Reasoning",
+   "topic": "Principle",
+   "stem": "Consumer advocate: A manufacturer that learns that one of its products can cause serious injury during normal use should recall that product, even if such injuries are rare. A manufacturer need not, however, recall a product whose only risk of serious injury comes from uses that the product's label clearly warns against.\n\nWhich one of the following judgments most closely conforms to the principle stated above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Cardo should recall its toy, since the company has not yet determined whether the toy can cause serious injury."
+    },
+    {
+     "id": "B",
+     "text": "Brightwell should recall its space heater, which it has learned can cause minor burns during normal use."
+    },
+    {
+     "id": "C",
+     "text": "Velmont should recall its pressure cooker, which can explode only if the lid is forced open, as the label warns against."
+    },
+    {
+     "id": "D",
+     "text": "Teague should recall its blender, having learned its blade can detach in normal use, though this has happened twice."
+    },
+    {
+     "id": "E",
+     "text": "Orlan need not recall its ladder, since serious injuries from normal use of the ladder have been very rare."
+    }
+   ],
+   "answer": "D",
+   "explanation": "The first rule requires a recall when the maker learns a product can cause serious injury in normal use, however rare. A detaching blade during normal use is a serious-injury risk Teague knows about, and rarity does not matter, so a recall is called for."
+  },
+  {
+   "id": "LSAT-Q-3009",
+   "section": "Logical Reasoning",
+   "topic": "Resolve the Paradox",
+   "stem": "Director of a language school: Our optional evening workshop gives students extra speaking practice, and every study we know of finds that extra speaking practice improves performance on oral exams. Yet on last term's final oral exam, the students who attended the workshop scored lower, on average, than the students who did not.\n\nWhich one of the following, if true, most helps to resolve the apparent discrepancy described above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The workshop is taught by the same instructors who teach the school's regular classes."
+    },
+    {
+     "id": "B",
+     "text": "Some students who skipped the workshop practiced speaking with friends outside class."
+    },
+    {
+     "id": "C",
+     "text": "Students who attended the workshop reported feeling much more confident speaking."
+    },
+    {
+     "id": "D",
+     "text": "Instructors urge the workshop mainly on students who did poorly on the placement exam."
+    },
+    {
+     "id": "E",
+     "text": "The final exam is graded by instructors who do not know which students attended."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Practice helps, yet those who practiced more scored lower. The groups may have started at different levels. If the workshop mostly draws the weakest students, it can help them and they can still score below the stronger students who skipped it."
+  },
+  {
+   "id": "LSAT-Q-2619",
+   "section": "Logical Reasoning",
+   "topic": "Strengthen and Weaken",
+   "stem": "After the Mirela Cafe moved its lentil soup from the bottom of its menu to the top, orders of the soup doubled. The manager concluded that the soup's new menu position caused the increase.\n\nWhich one of the following, if true, most strengthens the manager's reasoning?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The menu change came at the start of autumn, when demand for hot soup usually rises."
+    },
+    {
+     "id": "B",
+     "text": "Many of the cafe's customers order soup along with a sandwich."
+    },
+    {
+     "id": "C",
+     "text": "The cafe's two other soups both sell less well than the lentil soup."
+    },
+    {
+     "id": "D",
+     "text": "The cafe prints new menus at the start of each season."
+    },
+    {
+     "id": "E",
+     "text": "The soup's price, recipe, and portion size did not change during that time."
+    }
+   ],
+   "answer": "E",
+   "explanation": "Before-and-after reasoning works only if nothing else important changed. Confirming that price, recipe, and portion stayed the same rules out several obvious alternative explanations, making the menu position a more likely cause."
+  },
+  {
+   "id": "LSAT-Q-2011",
+   "section": "Logical Reasoning",
+   "topic": "Argument Structure",
+   "stem": "Biologist: The claim that dolphins never sleep is mistaken, though understandably so. Dolphins never close both eyes at once and never stop surfacing to breathe, so observers concluded that they stay awake. But recordings of dolphins' brain activity show that each half of the brain alternately enters a state matching the deep sleep of land mammals while the other half remains alert. Sleep, after all, is defined by brain activity, not by closed eyes.\n\nThe conclusion drawn in the argument is most accurately expressed by which one of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Sleep should be defined in terms of eye movement rather than brain activity."
+    },
+    {
+     "id": "B",
+     "text": "Each half of a dolphin's brain alternately enters a state like deep sleep."
+    },
+    {
+     "id": "C",
+     "text": "Dolphins sleep less deeply than land mammals do."
+    },
+    {
+     "id": "D",
+     "text": "Observers had understandable reasons for concluding that dolphins stay awake."
+    },
+    {
+     "id": "E",
+     "text": "Contrary to a common claim, dolphins do sleep."
+    }
+   ],
+   "answer": "E",
+   "explanation": "The opening sentence rejects the claim that dolphins never sleep, which amounts to saying that dolphins do sleep. The brain recordings and the definition of sleep support that. The phrase 'though understandably so' adds a side remark about why observers got it wrong, which the second sentence explains, but the argument as a whole is built to show that dolphins sleep."
+  },
+  {
+   "id": "LSAT-Q-2422",
+   "section": "Logical Reasoning",
+   "topic": "Assumption",
+   "stem": "Legal theorist: A law that cannot be applied consistently undermines respect for the legal system. The new statute against excessive noise in residential neighborhoods gives no standard for what counts as excessive, so different officers will inevitably apply it differently. The statute should therefore be repealed.\n\nWhich one of the following is an assumption required by the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Most people who live in residential neighborhoods are opposed to the new noise statute."
+    },
+    {
+     "id": "B",
+     "text": "Police officers apply most laws much less consistently than judges apply the same laws."
+    },
+    {
+     "id": "C",
+     "text": "Any law that undermines respect for the legal system should be repealed, no matter what good it does."
+    },
+    {
+     "id": "D",
+     "text": "The good the noise statute does is not great enough to outweigh the harm it does to respect for law."
+    },
+    {
+     "id": "E",
+     "text": "Excessive noise in residential neighborhoods is not a serious problem in most communities."
+    }
+   ],
+   "answer": "D",
+   "explanation": "The theorist moves from a harm (undermining respect for law) to a recommendation (repeal). A recommendation based on one harm requires that the harm not be outweighed. Negate B: the statute's benefits outweigh the damage to respect for law. Then the theorist's evidence no longer supports repeal."
+  },
+  {
+   "id": "LSAT-Q-2126",
+   "section": "Logical Reasoning",
+   "topic": "Conditional Logic",
+   "stem": "No replica in the Halden collection is older than 1900. Some of the collection's items on display are older than 1900.\n\nWhich one of the following must be true?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Every item in the collection older than 1900 is on display."
+    },
+    {
+     "id": "B",
+     "text": "Some of the collection's items on display are not replicas."
+    },
+    {
+     "id": "C",
+     "text": "None of the collection's items on display is a replica."
+    },
+    {
+     "id": "D",
+     "text": "Some replicas in the collection are older than 1900."
+    },
+    {
+     "id": "E",
+     "text": "Some replicas in the collection are on display."
+    }
+   ],
+   "answer": "B",
+   "explanation": "The items on display that are older than 1900 cannot be replicas, because no replica is that old. So some displayed items are not replicas."
+  },
+  {
+   "id": "LSAT-Q-2530",
+   "section": "Logical Reasoning",
+   "topic": "Evaluate",
+   "stem": "Historian: The diary of Captain Ruiz, a merchant captain, describes a series of severe storms that battered the port of Valdera throughout the spring of 1702. Harbor records show that no ships departed from Valdera that spring. Evidently, the storms kept ships in port.\n\nWhich one of the following would it be most useful to know in order to evaluate the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "whether the diary of Captain Ruiz has been translated into other languages"
+    },
+    {
+     "id": "B",
+     "text": "whether ships usually departed from Valdera in spring in years without severe storms"
+    },
+    {
+     "id": "C",
+     "text": "how many ships were built in Valdera's shipyards during 1702"
+    },
+    {
+     "id": "D",
+     "text": "whether Captain Ruiz's own ship was among the largest ships in the port"
+    },
+    {
+     "id": "E",
+     "text": "whether severe storms were more frequent at Valdera than at other ports of the period"
+    }
+   ],
+   "answer": "B",
+   "explanation": "The argument assumes ships would normally have left Valdera in spring. If ships routinely sailed in spring in calm years, the empty departure record that stormy spring points to the storms, strengthening the argument. If ships rarely left in spring anyway, say because trade ran on a different season, the record would have been empty without any storms, weakening it."
+  },
+  {
+   "id": "LSAT-Q-2236",
+   "section": "Logical Reasoning",
+   "topic": "Flaw",
+   "stem": "Skeptic: No study has ever shown that the herb kalamint, which is widely sold as a supplement, improves memory. Therefore, kalamint does not improve memory.\n\nThe skeptic's reasoning is flawed because it",
+   "choices": [
+    {
+     "id": "A",
+     "text": "treats a lack of evidence for a claim as proof that it is false"
+    },
+    {
+     "id": "B",
+     "text": "assumes that kalamint has no other health benefits"
+    },
+    {
+     "id": "C",
+     "text": "draws a conclusion about all herbs from evidence about a single herb"
+    },
+    {
+     "id": "D",
+     "text": "treats a study's failure to prove a claim as evidence for it"
+    },
+    {
+     "id": "E",
+     "text": "relies on studies funded by companies that sell the herb"
+    }
+   ],
+   "answer": "A",
+   "explanation": "That no study has shown an effect may mean only that no one has studied the question carefully. Absence of evidence that kalamint helps memory is not evidence that it does not, so the conclusion goes too far."
+  },
+  {
+   "id": "LSAT-Q-2818",
+   "section": "Logical Reasoning",
+   "topic": "Inference",
+   "stem": "In Dalmar, the price of a standard loaf of bread rose by 40 percent over a five-year period. Over the same period, the average hourly wage in Dalmar rose by 25 percent.\n\nThe statements above, if true, most strongly support which one of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The average hourly wage in Dalmar buys fewer loaves than it did five years earlier."
+    },
+    {
+     "id": "B",
+     "text": "Bakeries in Dalmar earned higher profits at the end of the period than at the start."
+    },
+    {
+     "id": "C",
+     "text": "The average hourly wage in Dalmar buys about 15 percent fewer loaves than five years earlier."
+    },
+    {
+     "id": "D",
+     "text": "The average hourly wage in Dalmar fell over the five-year period."
+    },
+    {
+     "id": "E",
+     "text": "People in Dalmar bought less bread at the end of the period than at the start."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Wages rose by a factor of 1.25 while bread prices rose by 1.40, so an hour's wage now buys 1.25/1.40, about 0.89, as many loaves as before. That is fewer loaves (about 11 percent fewer), so D holds."
+  },
+  {
+   "id": "LSAT-Q-2133",
+   "section": "Logical Reasoning",
+   "topic": "Point at Issue",
+   "stem": "Dr. Sato: The sharp drop in trout numbers in the lower Ember River this year was caused by the warm water released by the new dam. Trout numbers fell most steeply in the stretch just below the dam, where the water is now warmest.\nDr. Achebe: That same stretch is also where pike, which eat young trout, were first found last year. Pike alone could produce such a drop. Until we separate the two factors, we cannot say the dam's warm water was responsible.\n\nDr. Sato and Dr. Achebe disagree over whether",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the dam should be modified to release cooler water"
+    },
+    {
+     "id": "B",
+     "text": "trout numbers fell most steeply in the stretch just below the dam"
+    },
+    {
+     "id": "C",
+     "text": "the pattern of losses shows that the dam's warm water caused the drop"
+    },
+    {
+     "id": "D",
+     "text": "pike, which eat young trout, were first found near the dam last year"
+    },
+    {
+     "id": "E",
+     "text": "the dam's warm water played no part at all in the drop in trout numbers"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Sato concludes from where the losses occurred that warm water caused them. Achebe offers a second factor in the same place and says the cause cannot yet be identified. They agree on the facts and disagree about whether those facts establish the warm-water explanation. Achebe does not go so far as to deny that warm water played a role."
+  },
+  {
+   "id": "LSAT-Q-3105",
+   "section": "Logical Reasoning",
+   "topic": "Principle",
+   "stem": "Editor: The essay Su-jin Rhee submitted to our magazine is well written, and its arguments are sound. However, it is nearly identical to an essay she published two years ago in another journal, and she did not mention that earlier publication when she submitted it to us. We should therefore decline to publish it.\n\nWhich one of the following principles, if valid, most helps to justify the reasoning above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A magazine should not publish work whose author has failed to disclose that it was essentially published before."
+    },
+    {
+     "id": "B",
+     "text": "A magazine should decline any submission whose central arguments have already been publicly criticized by other writers in the field."
+    },
+    {
+     "id": "C",
+     "text": "A magazine should publish any submission that is both well written and soundly argued."
+    },
+    {
+     "id": "D",
+     "text": "Authors who wish to republish their work should first obtain permission from the original publisher."
+    },
+    {
+     "id": "E",
+     "text": "A magazine should publish only essays on topics that its own readers have never seen discussed before."
+    }
+   ],
+   "answer": "A",
+   "explanation": "The editor grants the essay's quality, so the reason for declining must be the undisclosed prior publication. Choice E says a magazine should not publish work when the author failed to disclose that it had essentially been published before. Rhee did exactly that, so E licenses declining the essay despite its merits."
+  },
+  {
+   "id": "LSAT-Q-3020",
+   "section": "Logical Reasoning",
+   "topic": "Resolve the Paradox",
+   "stem": "Building inspector: Building codes in Ferrisport have grown steadily stricter over the past century, and today's codes require far more earthquake-resistant construction than earlier codes did. Yet in last year's earthquake, the city's buildings that were more than a hundred years old suffered, on average, less damage than its buildings constructed in the past thirty years.\n\nWhich one of the following, if true, most helps to resolve the apparent discrepancy described above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Most poorly built century-old buildings were destroyed in earlier earthquakes or torn down long ago."
+    },
+    {
+     "id": "B",
+     "text": "Last year's earthquake was the strongest to strike Ferrisport in more than a century."
+    },
+    {
+     "id": "C",
+     "text": "Repairing earthquake damage costs more in century-old buildings than in newer ones."
+    },
+    {
+     "id": "D",
+     "text": "Inspectors assessed damage to the old and the new buildings using the same criteria."
+    },
+    {
+     "id": "E",
+     "text": "Some buildings constructed in the past thirty years were built to standards stricter than required."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Stricter codes should make newer buildings sturdier, yet the old ones held up better. The old buildings still standing are not a random sample of what was built a century ago: the weak ones are already gone. Only the strongest old buildings survived to be tested, so they can outperform the average new building even though old codes were weaker."
+  },
+  {
+   "id": "LSAT-Q-2630",
+   "section": "Logical Reasoning",
+   "topic": "Strengthen and Weaken",
+   "stem": "Office manager: At our company, employees whose desks are next to windows take, on average, 20 percent fewer sick days each year than employees whose desks are in interior areas. Exposure to natural light must therefore improve employees' health.\n\nWhich one of the following, if true, most strengthens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Interior desks tend to be near shared kitchens and printers, where employees mingle."
+    },
+    {
+     "id": "B",
+     "text": "Employees with window desks report being more satisfied with their workspaces."
+    },
+    {
+     "id": "C",
+     "text": "Among window-desk employees, those whose windows get the most daylight take the fewest sick days."
+    },
+    {
+     "id": "D",
+     "text": "The company's sick-leave policy is more generous than those of most similar firms."
+    },
+    {
+     "id": "E",
+     "text": "Window desks usually go to senior staff, who may work from home when mildly ill rather than take a sick day."
+    }
+   ],
+   "answer": "C",
+   "explanation": "The argument infers from a correlation that natural light improves health, but window desks may differ from interior ones in many ways. A dose-response pattern, in which more daylight goes with even fewer sick days among window-desk employees, ties the effect to the light itself rather than to other features of having a window desk."
+  },
+  {
+   "id": "LSAT-Q-2029",
+   "section": "Logical Reasoning",
+   "topic": "Argument Structure",
+   "stem": "Despite its reputation, ostrel root extract does not cure colds. In three careful trials, people who took it recovered no faster than people who took a sugar pill.\n\nWhat is the main conclusion?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Trial participants given the extract recovered no faster than others."
+    },
+    {
+     "id": "B",
+     "text": "Ostrel root extract does not cure colds."
+    },
+    {
+     "id": "C",
+     "text": "Ostrel root extract has harmful side effects."
+    },
+    {
+     "id": "D",
+     "text": "Ostrel root extract has a reputation for curing colds."
+    },
+    {
+     "id": "E",
+     "text": "Sugar pills work as well as most cold remedies do."
+    }
+   ],
+   "answer": "B",
+   "explanation": "The first sentence rejects a popular belief, and the trial results are the reason. A conclusion can come first, before its evidence."
+  },
+  {
+   "id": "LSAT-Q-2435",
+   "section": "Logical Reasoning",
+   "topic": "Assumption",
+   "stem": "Botanist: The orchid Selenia pallida can be pollinated only by moths of the genus Ardo, and no Ardo moths live on the island of Tessaly. Therefore, any Selenia pallida plants on Tessaly must have been brought there or propagated by people.\n\nWhich one of the following is an assumption that the argument requires?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Ardo moths would be unable to survive in Tessaly's climate if they were introduced there."
+    },
+    {
+     "id": "B",
+     "text": "People on Tessaly grow orchids commercially for sale to buyers on the mainland."
+    },
+    {
+     "id": "C",
+     "text": "No orchid species on the island of Tessaly is pollinated by moths of any kind."
+    },
+    {
+     "id": "D",
+     "text": "Some Selenia pallida plants are currently growing wild in at least one place on Tessaly."
+    },
+    {
+     "id": "E",
+     "text": "Selenia pallida has not reached Tessaly by natural means from places where Ardo moths live."
+    }
+   ],
+   "answer": "E",
+   "explanation": "The botanist shows that the orchid cannot be pollinated on Tessaly, but a plant could be pollinated elsewhere and its seeds could arrive by wind, water, or birds. Negate B: the orchid has reached Tessaly naturally from places with Ardo moths. Then wild plants there need not involve people at all, and the conclusion fails."
+  },
+  {
+   "id": "LSAT-Q-0163",
+   "section": "Logical Reasoning",
+   "topic": "Conditional Logic",
+   "stem": "If the lab is open, Dr. Ito is there. Dr. Ito is there.\n\nWhich must be true?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The lab is open."
+    },
+    {
+     "id": "B",
+     "text": "The lab is closed."
+    },
+    {
+     "id": "C",
+     "text": "Dr. Ito is always at the lab."
+    },
+    {
+     "id": "D",
+     "text": "Nothing follows about whether the lab is open."
+    },
+    {
+     "id": "E",
+     "text": "Dr. Ito is the only person in the lab."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Open -> Ito there. Knowing the result (Ito there) does not establish the condition. The only safe answer is that nothing follows."
+  },
+  {
+   "id": "LSAT-Q-3206",
+   "section": "Logical Reasoning",
+   "topic": "Evaluate",
+   "stem": "Ornithologist: Over the past year, volunteers collected 140 dead migratory birds beneath the glass walls of the Halvard Tower, and 70 percent of them were thrushes. Thrushes, then, must be much more prone than other migratory birds to fly into glass.\n\nThe answer to which one of the following questions would be most helpful in evaluating the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "What proportion of the migratory birds that fly past the tower are thrushes?"
+    },
+    {
+     "id": "B",
+     "text": "Are the glass walls of the tower more reflective than those of nearby buildings?"
+    },
+    {
+     "id": "C",
+     "text": "Has the number of birds killed at the tower risen over the past several years?"
+    },
+    {
+     "id": "D",
+     "text": "Are thrushes among the most common birds that nest in the city all year round?"
+    },
+    {
+     "id": "E",
+     "text": "Have other tall buildings in the city installed glass that birds can see easily?"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Seventy percent of the victims being thrushes shows that thrushes are more prone to collisions only if thrushes make up much less than 70 percent of the migrants passing the tower. If thrushes are about 70 percent of the passing migrants, they are dying in simple proportion to their numbers and are no more collision-prone than other birds. The missing piece is the base rate for the relevant population."
+  },
+  {
+   "id": "LSAT-Q-2302",
+   "section": "Logical Reasoning",
+   "topic": "Flaw",
+   "stem": "Admissions officer: Any applicant to the Velasquez Conservatory who scores in the top tier at the audition is automatically offered a place. Imani's audition score fell just short of the top tier. So Imani will not be offered a place at the conservatory this year, and she would be wise to apply to other programs as well.\n\nWhich one of the following most accurately describes a flaw in the officer's reasoning?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "It relies on a single audition to draw a conclusion about an applicant's overall musical talent."
+    },
+    {
+     "id": "B",
+     "text": "It presumes that every applicant who is offered a place at the conservatory will accept it."
+    },
+    {
+     "id": "C",
+     "text": "It ignores the possibility that a place can be offered for reasons other than a top-tier score."
+    },
+    {
+     "id": "D",
+     "text": "It assumes that the conservatory's audition standards will not change from one year to the next."
+    },
+    {
+     "id": "E",
+     "text": "It confuses an applicant's score at an audition with that applicant's eventual success as a musician."
+    }
+   ],
+   "answer": "C",
+   "explanation": "A top-tier score is sufficient for an offer ('automatically offered'), but nothing says it is necessary. Falling short of the top tier therefore does not rule out an offer; applicants might be admitted on other grounds. The officer treats a sufficient condition as if it were a necessary one, which (C) describes."
+  },
+  {
+   "id": "LSAT-Q-2829",
+   "section": "Logical Reasoning",
+   "topic": "Inference",
+   "stem": "Archivist: Any letter in the Revel collection that is written in iron-gall ink was written before 1880, since that ink had fallen out of use in the region by then. Every letter in the collection that bears a postage stamp was written after 1870. Some letters in the collection both bear a postage stamp and are written in iron-gall ink.\n\nThe statements above, if true, most strongly support which one of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Some letters in the Revel collection were written between 1870 and 1880."
+    },
+    {
+     "id": "B",
+     "text": "No letter in the collection written before 1870 is in iron-gall ink."
+    },
+    {
+     "id": "C",
+     "text": "Every letter in the collection written between 1870 and 1880 bears a postage stamp."
+    },
+    {
+     "id": "D",
+     "text": "Postage stamps first came into use in the region in the year 1870."
+    },
+    {
+     "id": "E",
+     "text": "Every letter in the collection that bears a postage stamp was written before 1880."
+    }
+   ],
+   "answer": "A",
+   "explanation": "A letter with a stamp was written after 1870, and a letter in iron-gall ink was written before 1880. Some letters have both features, so those letters were written between 1870 and 1880."
+  }
+ ]
+}

@@ -1,0 +1,3608 @@
+{
+ "exam": "gmat",
+ "source": "studiup-app supabase/seed/gmat.json (read-only export)",
+ "exported_at": "2026-12-05",
+ "filter": "single choice, no passage or figure, difficulty 2-4, short stems",
+ "items": [
+  {
+   "id": "GMAT-Q-2148",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "In a sequence, a_1 = 3 and a_n = 2a_(n - 1) - 1 for every integer n > 1. What is the value of a_6 ?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "33"
+    },
+    {
+     "id": "B",
+     "text": "63"
+    },
+    {
+     "id": "C",
+     "text": "65"
+    },
+    {
+     "id": "D",
+     "text": "96"
+    },
+    {
+     "id": "E",
+     "text": "129"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Apply the rule one step at a time: a_1 = 3, a_2 = 5, a_3 = 9, a_4 = 17, a_5 = 33, a_6 = 65. Each term is one more than a power of 2 (a_n = 2^n + 1), which is a good check. Keep a careful count of steps with recursive sequences."
+  },
+  {
+   "id": "GMAT-Q-2116",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "What is the value of (5^12 - 5^10)/(5^11 + 5^10) ?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "10/3"
+    },
+    {
+     "id": "B",
+     "text": "4"
+    },
+    {
+     "id": "C",
+     "text": "5"
+    },
+    {
+     "id": "D",
+     "text": "24"
+    },
+    {
+     "id": "E",
+     "text": "25"
+    }
+   ],
+   "answer": "B",
+   "explanation": "You cannot subtract exponents across a sum or difference, so factor out the smallest power: the numerator is 5^10(5^2 - 1) = 5^10 x 24 and the denominator is 5^10(5 + 1) = 5^10 x 6. The 5^10 cancels, leaving 24/6 = 4. Factoring the common power is the standard move whenever powers are added or subtracted."
+  },
+  {
+   "id": "GMAT-Q-2520",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "Officials at the Pemba Hills Wildlife Reserve argue that the reserve no longer needs its nightly anti-poaching patrols, because rangers on those patrols have not encountered a single poacher in the past two years.\n\nWhich of the following, if true, most seriously weakens the officials' argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The vehicles used for the night patrols are expensive to fuel and maintain."
+    },
+    {
+     "id": "B",
+     "text": "Elephant and rhinoceros numbers in the reserve have grown steadily over the past two years."
+    },
+    {
+     "id": "C",
+     "text": "Poaching remains common in some reserves in the region that have similar patrols."
+    },
+    {
+     "id": "D",
+     "text": "Rangers on daytime patrols in the reserve have also not found poachers recently."
+    },
+    {
+     "id": "E",
+     "text": "When a neighboring reserve ended its night patrols, poachers began entering it within months."
+    }
+   ],
+   "answer": "E",
+   "explanation": "Finding no poachers on patrol is exactly what we would expect if the patrols deter them. Evidence that poachers returned quickly to a nearby reserve once its patrols stopped suggests the patrols are the reason poachers stay away, so ending them would likely bring poaching back."
+  },
+  {
+   "id": "GMAT-Q-2149",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "Two inlet pipes can fill an empty cistern in 6 hours and 9 hours, respectively, working alone, and a drain can empty a full cistern in 12 hours. If the cistern starts empty and both pipes and the drain are open, how many hours does it take to fill the cistern?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "18/5"
+    },
+    {
+     "id": "B",
+     "text": "36/7"
+    },
+    {
+     "id": "C",
+     "text": "36/5"
+    },
+    {
+     "id": "D",
+     "text": "9"
+    },
+    {
+     "id": "E",
+     "text": "27"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Add rates, not times. Per hour the pipes fill 1/6 + 1/9 of the cistern and the drain removes 1/12: 1/6 + 1/9 - 1/12 = 6/36 + 4/36 - 3/36 = 7/36. At 7/36 of the cistern per hour, filling takes 36/7 hours, a little over 5. A drain works like a negative rate."
+  },
+  {
+   "id": "GMAT-Q-2117",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "How many digits does the integer 4^9 x 5^20 have?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "18"
+    },
+    {
+     "id": "B",
+     "text": "19"
+    },
+    {
+     "id": "C",
+     "text": "20"
+    },
+    {
+     "id": "D",
+     "text": "21"
+    },
+    {
+     "id": "E",
+     "text": "38"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Rewrite with prime bases: 4^9 = 2^18, so the product is 2^18 x 5^20 = (2 x 5)^18 x 5^2 = 25 x 10^18. That is 25 followed by 18 zeros, which has 2 + 18 = 20 digits. Pair 2s with 5s to make powers of 10, then count what is left over."
+  },
+  {
+   "id": "GMAT-Q-2521",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "Stellan Sporting Goods found that online shoe buyers who chose to use its virtual fitting tool returned their shoes 30 percent less often than buyers who did not. The company therefore plans to require all online shoe buyers to use the tool, expecting the share of online shoe purchases that are returned to fall.\n\nWhich of the following, if true, most seriously weakens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Returned shoes cost the company more to process and restock than any other type of returned product."
+    },
+    {
+     "id": "B",
+     "text": "Requiring the tool will cause some shoppers to abandon their purchases before checking out."
+    },
+    {
+     "id": "C",
+     "text": "Return rates for shoes bought online are higher than return rates for shoes bought in stores."
+    },
+    {
+     "id": "D",
+     "text": "Buyers who chose to use the tool were mostly repeat customers who already knew the brand's sizing."
+    },
+    {
+     "id": "E",
+     "text": "Using the tool takes most shoppers about two minutes from start to finish."
+    }
+   ],
+   "answer": "D",
+   "explanation": "The lower return rate was observed among buyers who chose to use the tool. If those buyers were mostly repeat customers who already knew which size to order, their low return rate reflects their experience, not the tool. Forcing first-time buyers to use the tool may then do little to cut returns."
+  },
+  {
+   "id": "GMAT-Q-2147",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "If 3^x = 7, what is the value of 9^(x + 1) ?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "49"
+    },
+    {
+     "id": "B",
+     "text": "58"
+    },
+    {
+     "id": "C",
+     "text": "63"
+    },
+    {
+     "id": "D",
+     "text": "147"
+    },
+    {
+     "id": "E",
+     "text": "441"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Split the exponent: 9^(x + 1) = 9 x 9^x. Since 9 = 3^2, 9^x = (3^x)^2 = 7^2 = 49. So 9^(x + 1) = 9 x 49 = 441. You never need the value of x itself."
+  },
+  {
+   "id": "GMAT-Q-2115",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "If 4^(n + 1) = 8^(n - 1), what is the value of n?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "-5"
+    },
+    {
+     "id": "B",
+     "text": "-1"
+    },
+    {
+     "id": "C",
+     "text": "2"
+    },
+    {
+     "id": "D",
+     "text": "3"
+    },
+    {
+     "id": "E",
+     "text": "5"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Write both sides as powers of 2: 4^(n + 1) = 2^(2n + 2) and 8^(n - 1) = 2^(3n - 3). Equal powers of the same base have equal exponents, so 2n + 2 = 3n - 3 and n = 5. Always rewrite with a common base before comparing exponents."
+  },
+  {
+   "id": "GMAT-Q-2519",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "In the city of Ostrel, districts with more independent coffee shops also have more newly founded technology companies. Citing this pattern, a city council member proposes subsidizing new coffee shops in districts with few startups, arguing that the shops will attract technology entrepreneurs to those districts.\n\nWhich of the following, if true, most seriously weakens the council member's argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Many technology entrepreneurs in Ostrel say they hold informal meetings in coffee shops."
+    },
+    {
+     "id": "B",
+     "text": "Coffee shop owners tend to open shops in districts where young professionals are already moving in."
+    },
+    {
+     "id": "C",
+     "text": "The proposed subsidy would cover only a small fraction of the cost of opening a coffee shop."
+    },
+    {
+     "id": "D",
+     "text": "Some of the districts with few startups already have one or two independent coffee shops."
+    },
+    {
+     "id": "E",
+     "text": "Office rents are considerably higher in districts with many startups than in other districts of Ostrel."
+    }
+   ],
+   "answer": "B",
+   "explanation": "The council member treats coffee shops as a cause of startups. If shops open where young professionals, the likely founders of startups, are already arriving, then the shops follow the same trend that brings startups, rather than causing it. Subsidizing shops elsewhere would not create that underlying trend."
+  },
+  {
+   "id": "GMAT-Q-2150",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "Kofi deposits $5,000 for one year at an annual interest rate of 8 percent compounded semiannually. How much more interest does he earn than he would at 8 percent simple annual interest for the same year?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$8.00"
+    },
+    {
+     "id": "B",
+     "text": "$12.16"
+    },
+    {
+     "id": "C",
+     "text": "$16.00"
+    },
+    {
+     "id": "D",
+     "text": "$400.00"
+    },
+    {
+     "id": "E",
+     "text": "$408.00"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Semiannual compounding pays 4 percent twice. After 6 months, interest is 4 percent of $5,000 = $200; for the second half-year the balance is $5,200, and 4 percent of that is $208. Total interest is $408 versus $400 simple, a difference of $8. The extra is just interest on the first $200 of interest."
+  },
+  {
+   "id": "GMAT-Q-2118",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "What is the greatest integer k such that 6^k is a divisor of 20! (the product of the integers from 1 through 20)?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2"
+    },
+    {
+     "id": "B",
+     "text": "3"
+    },
+    {
+     "id": "C",
+     "text": "6"
+    },
+    {
+     "id": "D",
+     "text": "7"
+    },
+    {
+     "id": "E",
+     "text": "8"
+    }
+   ],
+   "answer": "E",
+   "explanation": "6^k = 2^k x 3^k, so k is limited by the scarcer prime, 3. Count factors of 3 in 20!: the multiples of 3 give floor(20/3) = 6, and the multiples of 9 (9 and 18) give one more each, floor(20/9) = 2, for 8 in total. There are far more factors of 2 (18 of them), so k = 8."
+  },
+  {
+   "id": "GMAT-Q-2522",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "At Kovalenko Logistics, employees who commute by bicycle take fewer sick days than those who drive. The HR director concludes that cycling improves health and proposes subsidizing bicycles.\n\nWhich of the following, if true, most seriously weakens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Employees with chronic health problems are less likely to choose to cycle."
+    },
+    {
+     "id": "B",
+     "text": "The subsidy would cost less than the wages lost to sick days each year."
+    },
+    {
+     "id": "C",
+     "text": "Several employees who cycle to work took many sick days last year."
+    },
+    {
+     "id": "D",
+     "text": "The city plans to build more bike lanes near the company."
+    },
+    {
+     "id": "E",
+     "text": "Cycling to work has grown more popular in the city lately."
+    }
+   ],
+   "answer": "A",
+   "explanation": "The argument reads a correlation as cycling causing better health. If people who are already in poor health avoid cycling, the causation could run the other way: health determines who cycles. That explains the gap in sick days without cycling improving anyone's health."
+  },
+  {
+   "id": "GMAT-Q-2146",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "For a certain linear function f, f(2) = 11 and f(5) = 20. What is the value of f(f(1)) ?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "8"
+    },
+    {
+     "id": "B",
+     "text": "16"
+    },
+    {
+     "id": "C",
+     "text": "24"
+    },
+    {
+     "id": "D",
+     "text": "29"
+    },
+    {
+     "id": "E",
+     "text": "64"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Write f(x) = mx + c. The slope is m = (20 - 11)/(5 - 2) = 3, and 11 = 3(2) + c gives c = 5, so f(x) = 3x + 5. Then f(1) = 8 and f(8) = 24 + 5 = 29. Find the rule from two points first, then compose."
+  },
+  {
+   "id": "GMAT-Q-2114",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "What is the value of (2^5 x 5^3)/10^2 ?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "4"
+    },
+    {
+     "id": "B",
+     "text": "10"
+    },
+    {
+     "id": "C",
+     "text": "20"
+    },
+    {
+     "id": "D",
+     "text": "40"
+    },
+    {
+     "id": "E",
+     "text": "400"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Pair each 5 with a 2 to make 10s: 2^5 x 5^3 = 2^2 x (2 x 5)^3 = 4 x 1,000 = 4,000. Then 4,000/100 = 40. Grouping 2s with 5s turns messy powers into powers of 10."
+  },
+  {
+   "id": "GMAT-Q-2517",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "To reduce rush-hour congestion on the Morvanne Bridge, city planners will raise the bridge's rush-hour toll from $2 to $5 while leaving the off-peak toll at $2. The planners predict that many drivers will shift their trips to off-peak hours, easing rush-hour traffic.\n\nWhich of the following, if true, most seriously undermines the planners' prediction?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Revenue from the higher toll will be set aside to repair roads leading to and from the bridge."
+    },
+    {
+     "id": "B",
+     "text": "A second bridge, about 20 kilometers upstream, charges no toll at any hour of the day."
+    },
+    {
+     "id": "C",
+     "text": "Traffic on the bridge during off-peak hours is already moderately heavy on most weekdays."
+    },
+    {
+     "id": "D",
+     "text": "The bridge's toll has not been raised in more than ten years, despite rising maintenance costs."
+    },
+    {
+     "id": "E",
+     "text": "Most rush-hour drivers on the bridge are commuters whose employers set fixed starting times."
+    }
+   ],
+   "answer": "E",
+   "explanation": "The plan works only if drivers can change when they travel. If most rush-hour drivers are commuters locked into fixed starting times, they cannot easily move to off-peak hours, so the higher toll is unlikely to shift many trips and congestion may stay about the same."
+  },
+  {
+   "id": "GMAT-Q-2151",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "A theater sold 120 tickets to a show, priced at $8 for students and $14 for adults. If ticket revenue was at least $1,350, what is the least possible number of adult tickets sold?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "55"
+    },
+    {
+     "id": "B",
+     "text": "60"
+    },
+    {
+     "id": "C",
+     "text": "64"
+    },
+    {
+     "id": "D",
+     "text": "65"
+    },
+    {
+     "id": "E",
+     "text": "97"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Let a be the number of adult tickets, so 120 - a are student tickets. Revenue is 8(120 - a) + 14a = 960 + 6a >= 1,350, so 6a >= 390 and a >= 65. Check: 65 adult and 55 student tickets bring in 910 + 440 = $1,350. Each switch from student to adult adds $6."
+  },
+  {
+   "id": "GMAT-Q-2120",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "What is the value of sqrt(36 + 64) - sqrt(36) - sqrt(64) ?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "-4"
+    },
+    {
+     "id": "B",
+     "text": "0"
+    },
+    {
+     "id": "C",
+     "text": "2"
+    },
+    {
+     "id": "D",
+     "text": "4"
+    },
+    {
+     "id": "E",
+     "text": "10"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Add under the radical first: sqrt(36 + 64) = sqrt(100) = 10. Then 10 - 6 - 8 = -4. The square root of a sum is not the sum of the square roots, which is exactly the trap this item tests."
+  },
+  {
+   "id": "GMAT-Q-2524",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "Our factory's new cutting machine makes twice as many parts per hour as the old one, so replacing the old machine will double the factory's output.\n\nThe argument assumes that",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the new machine will cost less to run than the old one"
+    },
+    {
+     "id": "B",
+     "text": "no other step in production limits the factory's output"
+    },
+    {
+     "id": "C",
+     "text": "workers will need little training to use the new machine"
+    },
+    {
+     "id": "D",
+     "text": "the new machine's parts will be of higher quality"
+    },
+    {
+     "id": "E",
+     "text": "demand for the factory's products will keep growing"
+    }
+   ],
+   "answer": "B",
+   "explanation": "A faster cutting machine raises total output only if cutting is what holds output back. If another step, such as assembly or packing, is the bottleneck, doubling the cutting speed will not double output."
+  },
+  {
+   "id": "GMAT-Q-2145",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "If g(x) = (x + 2)/(x - 1) for all x not equal to 1, what is the value of g(g(3)) ?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "7/4"
+    },
+    {
+     "id": "B",
+     "text": "5/2"
+    },
+    {
+     "id": "C",
+     "text": "3"
+    },
+    {
+     "id": "D",
+     "text": "25/4"
+    },
+    {
+     "id": "E",
+     "text": "27/4"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Work from the inside out. g(3) = 5/2. Then g(5/2) = (5/2 + 2)/(5/2 - 1) = (9/2)/(3/2) = 3. A composite function means the output of the inner function becomes the whole input of the outer one."
+  },
+  {
+   "id": "GMAT-Q-2112",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "When the positive integer x is divided by the positive integer y, the quotient is 6 and the remainder is 3. If x/y = 6.15, what is the value of y?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "3"
+    },
+    {
+     "id": "B",
+     "text": "6"
+    },
+    {
+     "id": "C",
+     "text": "15"
+    },
+    {
+     "id": "D",
+     "text": "18"
+    },
+    {
+     "id": "E",
+     "text": "20"
+    }
+   ],
+   "answer": "E",
+   "explanation": "x/y = quotient + remainder/y, so 6.15 = 6 + 3/y. The decimal part gives 3/y = 0.15, so y = 3/0.15 = 20. Check: x = 6(20) + 3 = 123, and 123/20 = 6.15. The decimal part of a quotient always equals remainder over divisor."
+  },
+  {
+   "id": "GMAT-Q-2516",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "After Halvorsen Shipyards required every crew to attend a short safety briefing at the start of each shift, the number of injuries reported at the yard fell from 140 one year to 98 the next. The safety director concludes that the briefings made work at the yard safer.\n\nWhich of the following, if true, most seriously weakens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The briefings are given in the three languages most commonly spoken by workers at the yard."
+    },
+    {
+     "id": "B",
+     "text": "Most workers who were surveyed said that the briefings took up too much of their shift."
+    },
+    {
+     "id": "C",
+     "text": "Most of the injuries reported at the yard in both years were minor cuts, bruises, sprains, and strains."
+    },
+    {
+     "id": "D",
+     "text": "Over the same period, the shipyard cut its workforce by about 35 percent as several contracts ended."
+    },
+    {
+     "id": "E",
+     "text": "The safety director designed the briefings after studying programs at shipyards in other countries."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Injuries fell by 30 percent (from 140 to 98), but if the workforce shrank by about 35 percent, there were fewer people to get hurt. Per worker, injuries actually rose: 140 per 100 workers versus 98 per 65 workers, or about 1.40 versus 1.51. A raw count cannot show safety improved when the number of workers changed this much."
+  },
+  {
+   "id": "GMAT-Q-2152",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "If |x| = 7 and |y| = 3, what is the greatest possible value of x - y ?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "-10"
+    },
+    {
+     "id": "B",
+     "text": "-4"
+    },
+    {
+     "id": "C",
+     "text": "4"
+    },
+    {
+     "id": "D",
+     "text": "10"
+    },
+    {
+     "id": "E",
+     "text": "21"
+    }
+   ],
+   "answer": "D",
+   "explanation": "x can be 7 or -7 and y can be 3 or -3. To make x - y as large as possible, take the largest x (7) and the smallest y (-3): 7 - (-3) = 10. Subtracting a negative number adds."
+  },
+  {
+   "id": "GMAT-Q-2121",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "Which of the following is equal to 1/(sqrt(7) - sqrt(5)) ?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "(sqrt(7) + sqrt(5))/2"
+    },
+    {
+     "id": "B",
+     "text": "(sqrt(7) - sqrt(5))/2"
+    },
+    {
+     "id": "C",
+     "text": "(sqrt(7) + sqrt(5))/12"
+    },
+    {
+     "id": "D",
+     "text": "(sqrt(7) + sqrt(5))/sqrt(2)"
+    },
+    {
+     "id": "E",
+     "text": "sqrt(7) + sqrt(5)"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Multiply the top and bottom by the conjugate sqrt(7) + sqrt(5). The denominator becomes (sqrt(7))^2 - (sqrt(5))^2 = 7 - 5 = 2, so the expression equals (sqrt(7) + sqrt(5))/2. Conjugates clear radicals because (a - b)(a + b) = a^2 - b^2."
+  },
+  {
+   "id": "GMAT-Q-2525",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "After Delacroix University dropped its application fee, applications rose 20 percent. So the fee had been discouraging qualified students from applying.\n\nThe argument assumes that",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the university will admit more students than it did before"
+    },
+    {
+     "id": "B",
+     "text": "other universities still charge an application fee"
+    },
+    {
+     "id": "C",
+     "text": "at least some of the additional applicants were qualified"
+    },
+    {
+     "id": "D",
+     "text": "most applicants had found the fee hard to afford"
+    },
+    {
+     "id": "E",
+     "text": "the university lost money by dropping the fee"
+    }
+   ],
+   "answer": "C",
+   "explanation": "The conclusion is specifically about qualified students. If none of the extra applicants were qualified, the fee was discouraging only unqualified students, and the conclusion would fail. So the argument needs at least some of the new applicants to be qualified."
+  },
+  {
+   "id": "GMAT-Q-2144",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "If (a + b)^2 = 81 and (a - b)^2 = 25, what is the value of ab?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "4"
+    },
+    {
+     "id": "B",
+     "text": "14"
+    },
+    {
+     "id": "C",
+     "text": "28"
+    },
+    {
+     "id": "D",
+     "text": "53"
+    },
+    {
+     "id": "E",
+     "text": "56"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Expand: (a + b)^2 = a^2 + 2ab + b^2 and (a - b)^2 = a^2 - 2ab + b^2. Subtracting gives 4ab = 81 - 25 = 56, so ab = 14. These two identities let you find ab or a^2 + b^2 without solving for a and b."
+  },
+  {
+   "id": "GMAT-Q-2111",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "How many integers between 100 and 300 leave a remainder of 3 when divided by 7 and a remainder of 2 when divided by 5?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "5"
+    },
+    {
+     "id": "B",
+     "text": "6"
+    },
+    {
+     "id": "C",
+     "text": "7"
+    },
+    {
+     "id": "D",
+     "text": "29"
+    },
+    {
+     "id": "E",
+     "text": "40"
+    }
+   ],
+   "answer": "B",
+   "explanation": "List numbers that leave 2 when divided by 5 (2, 7, 12, 17, ...) and find the first that leaves 3 when divided by 7: 17 = 14 + 3. Both conditions then repeat every LCM(7, 5) = 35, so the numbers are 17 + 35k. Between 100 and 300 these are 122, 157, 192, 227, 262 and 297, which is 6 integers. Find the smallest solution, then step by the LCM."
+  },
+  {
+   "id": "GMAT-Q-2515",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "A study of 600 small manufacturers in the province of Tarsk found that firms that publish detailed annual sustainability reports have profit margins about 4 percentage points higher than firms that do not. The consultant Liesl Brandt concludes that publishing such reports improves a firm's profitability by enhancing its reputation.\n\nWhich of the following, if true, most seriously weakens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Investors in Tarsk say they consider sustainability reports when deciding which firms to finance."
+    },
+    {
+     "id": "B",
+     "text": "Producing a detailed sustainability report costs more than most small firms with thin margins can afford."
+    },
+    {
+     "id": "C",
+     "text": "Some firms that publish detailed sustainability reports have profit margins below the provincial average."
+    },
+    {
+     "id": "D",
+     "text": "Next year, the province will begin requiring sustainability reports from its largest manufacturers."
+    },
+    {
+     "id": "E",
+     "text": "The sustainability reports in the study ranged in length from about 10 pages to more than 80 pages."
+    }
+   ],
+   "answer": "B",
+   "explanation": "The argument assumes that reporting leads to profit. If detailed reports are expensive and mainly firms that are already profitable can afford them, the causation may run the other way: high margins lead to reporting. That reverse explanation accounts for the correlation without any reputation effect."
+  },
+  {
+   "id": "GMAT-Q-2228",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "A hiker walks 6 kilometers uphill at 3 kilometers per hour and then 9 kilometers downhill at 6 kilometers per hour. What is the hiker's average speed, in kilometers per hour, for the entire 15 kilometers?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "4"
+    },
+    {
+     "id": "B",
+     "text": "30/7"
+    },
+    {
+     "id": "C",
+     "text": "9/2"
+    },
+    {
+     "id": "D",
+     "text": "24/5"
+    },
+    {
+     "id": "E",
+     "text": "5"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Average speed is total distance over total time, never the average of the speeds. Uphill takes 6/3 = 2 hours and downhill 9/6 = 1.5 hours, so 15 km in 3.5 hours gives 15 / 3.5 = 30/7 km/h (about 4.3)."
+  },
+  {
+   "id": "GMAT-Q-2122",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "Which of the following is equal to sqrt(12 + 2 sqrt(35)) ?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1 + sqrt(11)"
+    },
+    {
+     "id": "B",
+     "text": "sqrt(2) + sqrt(10)"
+    },
+    {
+     "id": "C",
+     "text": "2 sqrt(6)"
+    },
+    {
+     "id": "D",
+     "text": "sqrt(12) + sqrt(35)"
+    },
+    {
+     "id": "E",
+     "text": "sqrt(5) + sqrt(7)"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Look for a and b with (sqrt(a) + sqrt(b))^2 = a + b + 2 sqrt(ab) = 12 + 2 sqrt(35). That requires a + b = 12 and ab = 35, so a and b are 5 and 7. Hence sqrt(12 + 2 sqrt(35)) = sqrt(5) + sqrt(7). Matching both the sum and the product is what eliminates the look-alike choices."
+  },
+  {
+   "id": "GMAT-Q-2527",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "The Kahale Resort plans to replace the printed room-service menus in its guest rooms with a code that guests scan to view the menu on their phones. Management argues that this change will eliminate the cost of reprinting menus without reducing the number of room-service orders.\n\nThe argument depends on which of the following assumptions?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Reprinting the menus has become more expensive each year because menu prices change often."
+    },
+    {
+     "id": "B",
+     "text": "A menu viewed on a phone can be updated far more quickly than a printed menu can."
+    },
+    {
+     "id": "C",
+     "text": "Most guests who stay at the resort would rather view a menu on their phones than on paper."
+    },
+    {
+     "id": "D",
+     "text": "Several other resorts in the region have already replaced their printed room-service menus with scan codes."
+    },
+    {
+     "id": "E",
+     "text": "Few guests who now order room service would be unable or unwilling to view the menu on a phone."
+    }
+   ],
+   "answer": "E",
+   "explanation": "The plan's second claim is that orders will not fall. That requires that the guests who currently order would still be able and willing to see the menu. If many of them could not or would not use a phone menu, orders would drop. Negating this choice destroys the conclusion, which marks it as the assumption."
+  },
+  {
+   "id": "GMAT-Q-2143",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "If x - y = 6 and x^2 - y^2 = 84, what is the value of x?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "4"
+    },
+    {
+     "id": "B",
+     "text": "7"
+    },
+    {
+     "id": "C",
+     "text": "10"
+    },
+    {
+     "id": "D",
+     "text": "14"
+    },
+    {
+     "id": "E",
+     "text": "20"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Factor the difference of squares: (x - y)(x + y) = 84, so 6(x + y) = 84 and x + y = 14. Adding x + y = 14 and x - y = 6 gives 2x = 20, so x = 10. Spotting x^2 - y^2 = (x - y)(x + y) avoids solving a quadratic."
+  },
+  {
+   "id": "GMAT-Q-2110",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "Ines has a stack of n coins. Sorting them into piles of 8 leaves 5 coins over. If she doubles the stack and then adds 7 more coins, how many coins are left over when she sorts the new stack into piles of 8?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1"
+    },
+    {
+     "id": "B",
+     "text": "2"
+    },
+    {
+     "id": "C",
+     "text": "4"
+    },
+    {
+     "id": "D",
+     "text": "5"
+    },
+    {
+     "id": "E",
+     "text": "7"
+    }
+   ],
+   "answer": "A",
+   "explanation": "The new stack has 2n + 7 coins. Replace n by its remainder: 2(5) + 7 = 17, and 17 leaves 1 over when split into 8s. Test a real value to confirm: n = 13 gives 2(13) + 7 = 33 = 4 x 8 + 1. Remainders can be added and multiplied, then reduced at the end."
+  },
+  {
+   "id": "GMAT-Q-2514",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "Qadir Couriers will equip its delivery vans with an app that shows, in real time, which curbside parking spaces are open. Since drivers now spend a good deal of time circling in search of parking, the company predicts that the app will cut its average delivery time by about 10 percent.\n\nWhich of the following, if true, most seriously calls the company's prediction into question?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The app covers only streets with sensor-equipped meters, and most deliveries go to areas without them."
+    },
+    {
+     "id": "B",
+     "text": "The app requires a monthly subscription for each van, which will raise the company's costs."
+    },
+    {
+     "id": "C",
+     "text": "Drivers at a courier firm in another city who used a similar app said they found it quick and easy to learn."
+    },
+    {
+     "id": "D",
+     "text": "Qadir's drivers sometimes receive parking tickets when they cannot find a legal space."
+    },
+    {
+     "id": "E",
+     "text": "The number of packages the company delivers is expected to grow over the next two years."
+    }
+   ],
+   "answer": "A",
+   "explanation": "The prediction depends on the app actually helping drivers find parking where they deliver. If the app shows spaces only on metered streets and most deliveries are elsewhere, drivers will still circle for parking on most stops, and the expected time savings will not materialize."
+  },
+  {
+   "id": "GMAT-Q-2229",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "A bus leaves a depot at 9:00 a.m. and travels at a constant 48 kilometers per hour. A car leaves the same depot at 9:45 a.m. and follows the same route at a constant 64 kilometers per hour. At what time does the car catch up with the bus?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "10:30 a.m."
+    },
+    {
+     "id": "B",
+     "text": "11:15 a.m."
+    },
+    {
+     "id": "C",
+     "text": "12:00 noon"
+    },
+    {
+     "id": "D",
+     "text": "12:45 p.m."
+    },
+    {
+     "id": "E",
+     "text": "1:45 p.m."
+    }
+   ],
+   "answer": "C",
+   "explanation": "By 9:45 the bus is 48 x 0.75 = 36 km ahead. The car gains 64 - 48 = 16 km each hour, so it needs 36 / 16 = 2.25 hours, or 2 hours 15 minutes after 9:45: 12:00 noon. Catch-up problems run on head start divided by the difference in speeds."
+  },
+  {
+   "id": "GMAT-Q-2125",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "If x is a positive integer and the least common multiple of x and 12 is 60, how many different values of x are possible?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1"
+    },
+    {
+     "id": "B",
+     "text": "2"
+    },
+    {
+     "id": "C",
+     "text": "3"
+    },
+    {
+     "id": "D",
+     "text": "6"
+    },
+    {
+     "id": "E",
+     "text": "12"
+    }
+   ],
+   "answer": "D",
+   "explanation": "60 = 2^2 x 3 x 5 and 12 = 2^2 x 3. The LCM takes the highest power of each prime, so x must divide 60 and must contain the factor 5 (12 has none), while its powers of 2 and 3 can be anything up to those in 60. That gives 3 choices for the power of 2 (2^0, 2^1, 2^2) and 2 for the power of 3, so 3 x 2 = 6 values: 5, 10, 15, 20, 30, 60."
+  },
+  {
+   "id": "GMAT-Q-2528",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "Economist: Last year, the average price of a new home in the region of Lavarra rose by 12 percent, while average household income there rose by only 3 percent. Thus, buying a new home became less affordable last year for the region's households.\n\nThe economist's argument assumes which of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Prices of existing homes in Lavarra rose by less than 12 percent last year."
+    },
+    {
+     "id": "B",
+     "text": "Most households in Lavarra already own the homes in which they currently live."
+    },
+    {
+     "id": "C",
+     "text": "Household income in Lavarra will rise faster than new home prices next year."
+    },
+    {
+     "id": "D",
+     "text": "New home prices rose more in Lavarra last year than in any neighboring region."
+    },
+    {
+     "id": "E",
+     "text": "Changes in financing costs did not offset the gap between price and income growth."
+    }
+   ],
+   "answer": "E",
+   "explanation": "Affordability depends on what buyers actually pay over time, and most buyers finance a home. If mortgage rates fell sharply, monthly payments could shrink even as prices rose faster than incomes. The argument therefore needs financing costs not to have offset the gap. Negate that, and the conclusion no longer follows."
+  },
+  {
+   "id": "GMAT-Q-2142",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "If x^2 + 6x - 27 = 0 and x < 0, what is the value of x?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "-9"
+    },
+    {
+     "id": "B",
+     "text": "-6"
+    },
+    {
+     "id": "C",
+     "text": "-3"
+    },
+    {
+     "id": "D",
+     "text": "3"
+    },
+    {
+     "id": "E",
+     "text": "9"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Find two numbers that multiply to -27 and add to 6: 9 and -3. So x^2 + 6x - 27 = (x + 9)(x - 3), and the roots are -9 and 3. Since x < 0, x = -9. Check: 81 - 54 - 27 = 0."
+  },
+  {
+   "id": "GMAT-Q-2108",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "If n is an integer greater than 1, which of the following must be a divisor of n^3 - n?\nI. 3\nII. 4\nIII. 6",
+   "choices": [
+    {
+     "id": "A",
+     "text": "I only"
+    },
+    {
+     "id": "B",
+     "text": "II only"
+    },
+    {
+     "id": "C",
+     "text": "I and II only"
+    },
+    {
+     "id": "D",
+     "text": "I and III only"
+    },
+    {
+     "id": "E",
+     "text": "I, II, and III"
+    }
+   ],
+   "answer": "D",
+   "explanation": "n^3 - n = (n - 1)n(n + 1), the product of three consecutive integers. Among any three consecutive integers one is a multiple of 3 and at least one is even, so the product is always divisible by 3 and by 6. Divisibility by 4 fails for n = 2, because 1 x 2 x 3 = 6. Factoring a polynomial into consecutive integers is a frequent GMAT unlock."
+  },
+  {
+   "id": "GMAT-Q-2513",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "Okafor Orchards stopped spraying chemical pesticides and instead released ladybugs, which eat aphids. This year the share of its apples damaged by aphids fell from 18 percent to 7 percent. The orchard's manager, Chidi Okafor, concludes that ladybugs control aphids more effectively than spraying does.\n\nWhich of the following, if true, most seriously weakens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Aphid numbers throughout the region were unusually low this year after a cold, late spring."
+    },
+    {
+     "id": "B",
+     "text": "Some of the released ladybugs flew off to neighboring farms within a few weeks."
+    },
+    {
+     "id": "C",
+     "text": "Nearby orchards that kept spraying still lost about 18 percent of their apples to aphids."
+    },
+    {
+     "id": "D",
+     "text": "Ladybugs cost the orchard less per hectare than the pesticides it used to buy."
+    },
+    {
+     "id": "E",
+     "text": "Many of the orchard's customers say they prefer to buy apples grown without chemical pesticides."
+    }
+   ],
+   "answer": "A",
+   "explanation": "The argument compares this year's result with ladybugs to past years with spraying. If aphids were scarce everywhere this year because of the weather, damage would have fallen no matter how the orchard controlled them, so the drop is weak evidence that ladybugs beat spraying."
+  },
+  {
+   "id": "GMAT-Q-2230",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "A boat travels 36 kilometers downstream in 2 hours and returns the same 36 kilometers upstream in 3 hours. If the boat's speed in still water and the speed of the current are both constant, what is the speed of the current, in kilometers per hour?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "3"
+    },
+    {
+     "id": "B",
+     "text": "6"
+    },
+    {
+     "id": "C",
+     "text": "12"
+    },
+    {
+     "id": "D",
+     "text": "15"
+    },
+    {
+     "id": "E",
+     "text": "18"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Downstream speed = 36/2 = 18 = b + c, and upstream speed = 36/3 = 12 = b - c. Subtracting gives 2c = 6, so c = 3 km/h (and the boat's still-water speed is 15)."
+  },
+  {
+   "id": "GMAT-Q-2126",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "Which of the following fractions is equal to a terminating decimal?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "9/42"
+    },
+    {
+     "id": "B",
+     "text": "27/120"
+    },
+    {
+     "id": "C",
+     "text": "11/36"
+    },
+    {
+     "id": "D",
+     "text": "14/45"
+    },
+    {
+     "id": "E",
+     "text": "5/12"
+    }
+   ],
+   "answer": "B",
+   "explanation": "A fraction in lowest terms gives a terminating decimal exactly when its denominator has no prime factors other than 2 and 5. 27/120 looks risky because 120 contains 3, but it reduces to 9/40, and 40 = 2^3 x 5, so it equals 0.225. Always reduce before checking the denominator."
+  },
+  {
+   "id": "GMAT-Q-2529",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "Conservation biologist: After a highway was built along the shore of Lake Temuera, the lake's population of marsh frogs fell by 60 percent. A tunnel under the highway would let frogs reach their breeding pools on the other side without crossing the road surface. Building the tunnel, then, should allow the frog population to recover.\n\nThe biologist's argument requires assuming which of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Deaths and blocked journeys at the road, not other effects of the highway, account for much of the decline."
+    },
+    {
+     "id": "B",
+     "text": "Building the tunnel would cost substantially less than moving the highway away from the shore of the lake."
+    },
+    {
+     "id": "C",
+     "text": "Frogs would use the tunnel rather than the road surface even at times when traffic on the highway is light."
+    },
+    {
+     "id": "D",
+     "text": "Frog populations at other lakes have recovered after tunnels were built under nearby roads."
+    },
+    {
+     "id": "E",
+     "text": "No other species of frog or toad at Lake Temuera declined after the highway was built."
+    }
+   ],
+   "answer": "A",
+   "explanation": "A tunnel fixes only one problem: frogs being killed or blocked when they cross. If the decline came mainly from something else the highway brought, such as polluted runoff or noise, the tunnel would not help. So the argument depends on road crossings accounting for a substantial part of the decline."
+  },
+  {
+   "id": "GMAT-Q-2140",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "If -4 <= a <= 2 and -3 <= b <= 5, what is the greatest possible value of a^2 - b ?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "-1"
+    },
+    {
+     "id": "B",
+     "text": "7"
+    },
+    {
+     "id": "C",
+     "text": "13"
+    },
+    {
+     "id": "D",
+     "text": "16"
+    },
+    {
+     "id": "E",
+     "text": "19"
+    }
+   ],
+   "answer": "E",
+   "explanation": "To make a^2 - b large, make a^2 as large as possible and b as small as possible. a^2 is largest at a = -4 (16), not at a = 2 (4), and the smallest b is -3. So the greatest value is 16 - (-3) = 19. With squares, the extreme comes from the endpoint farthest from zero."
+  },
+  {
+   "id": "GMAT-Q-2107",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "If p and q are prime numbers, p > q, and p^2 - q^2 = 72, what is the greatest possible value of p?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "7"
+    },
+    {
+     "id": "B",
+     "text": "11"
+    },
+    {
+     "id": "C",
+     "text": "13"
+    },
+    {
+     "id": "D",
+     "text": "17"
+    },
+    {
+     "id": "E",
+     "text": "19"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Factor the difference of squares: (p - q)(p + q) = 72. If q = 2, p^2 = 76, which is not a square, so both primes are odd and both factors are even. The even factor pairs of 72 with p - q < p + q are (2, 36), (4, 18) and (6, 12), giving (p, q) = (19, 17), (11, 7) and (9, 3); 9 is not prime. The valid values of p are 19 and 11, so the greatest is 19."
+  },
+  {
+   "id": "GMAT-Q-2510",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "The Lindqvist Museum began offering free admission on the first Sunday of every month. Since then, attendance on those Sundays has averaged 2,400 visitors, compared with 900 on other Sundays. The museum's director concludes that the admission fee keeps many potential visitors away.\n\nWhich of the following, if true, most strengthens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Most visitors on free Sundays spent money in the museum's shop or cafe before they left."
+    },
+    {
+     "id": "B",
+     "text": "The museum usually opens its new special exhibitions to the public on the first Sunday of the month."
+    },
+    {
+     "id": "C",
+     "text": "The museum's regular admission fee is lower than the fees charged by most museums nearby."
+    },
+    {
+     "id": "D",
+     "text": "Before free admission began, attendance on first Sundays was about the same as on other Sundays."
+    },
+    {
+     "id": "E",
+     "text": "Some visitors on free Sundays were members, who never pay admission on any day."
+    }
+   ],
+   "answer": "D",
+   "explanation": "The comparison is between first Sundays and other Sundays, so the director must rule out that first Sundays draw bigger crowds for some other reason. If first Sundays were ordinary before the fee was dropped, the jump in attendance is best explained by the free admission."
+  },
+  {
+   "id": "GMAT-Q-2231",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "Two trains start at the same time from stations 450 kilometers apart and travel toward each other on parallel tracks. One train is 20 kilometers per hour faster than the other, and they pass each other after 3 hours. What is the speed of the faster train, in kilometers per hour?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "55"
+    },
+    {
+     "id": "B",
+     "text": "65"
+    },
+    {
+     "id": "C",
+     "text": "75"
+    },
+    {
+     "id": "D",
+     "text": "85"
+    },
+    {
+     "id": "E",
+     "text": "95"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Moving toward each other, the trains close the gap at the sum of their speeds: 450 / 3 = 150 km/h. If the slower train goes v, then v + (v + 20) = 150, so v = 65 and the faster train goes 85 km/h."
+  },
+  {
+   "id": "GMAT-Q-2202",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "The 24 members of a bowling league had an average (arithmetic mean) score of 178 in a tournament. When a late entrant's score was included, the average score of all 25 bowlers rose to 180. What was the late entrant's score?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "182"
+    },
+    {
+     "id": "B",
+     "text": "204"
+    },
+    {
+     "id": "C",
+     "text": "226"
+    },
+    {
+     "id": "D",
+     "text": "228"
+    },
+    {
+     "id": "E",
+     "text": "230"
+    }
+   ],
+   "answer": "D",
+   "explanation": "New total minus old total: 25 x 180 - 24 x 178 = 4,500 - 4,272 = 228. Another view: the newcomer must equal the new average (180) plus enough extra to lift each of the 24 original bowlers by 2 points, so 180 + 48 = 228."
+  },
+  {
+   "id": "GMAT-Q-2531",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "City planner: After fares on the Quorra light-rail line rose last year, ridership fell by 15 percent. If we return fares to their former level, ridership will recover.\n\nThe planner's argument depends on assuming that",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the fare increase last year was larger, in percentage terms, than 15 percent"
+    },
+    {
+     "id": "B",
+     "text": "lowering fares will not reduce the total fare revenue the line collects"
+    },
+    {
+     "id": "C",
+     "text": "most riders on the Quorra line use it to commute to and from work"
+    },
+    {
+     "id": "D",
+     "text": "riders who left have not since bought cars or made other lasting changes"
+    },
+    {
+     "id": "E",
+     "text": "bus ridership in the city rose when the light-rail fares went up"
+    }
+   ],
+   "answer": "D",
+   "explanation": "The planner treats the drop as reversible: lower the fare and riders return. But if the riders who left have since made lasting changes, such as buying cars or moving closer to work, cutting fares may not bring them back. The argument needs such lasting changes not to have taken place on a large scale."
+  },
+  {
+   "id": "GMAT-Q-2139",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "Which of the following describes all real values of x for which 1/x > x ?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "x < -1 or 0 < x < 1"
+    },
+    {
+     "id": "B",
+     "text": "0 < x < 1 only"
+    },
+    {
+     "id": "C",
+     "text": "x < 1"
+    },
+    {
+     "id": "D",
+     "text": "-1 < x < 1"
+    },
+    {
+     "id": "E",
+     "text": "-1 < x < 0 or x > 1"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Do not multiply by x, since its sign is unknown. Instead write 1/x - x > 0 as (1 - x^2)/x > 0, that is (1 - x)(1 + x)/x > 0. The critical points are -1, 0 and 1; testing each region shows the expression is positive for x < -1 and for 0 < x < 1. Sign charts are safer than multiplying by a variable."
+  },
+  {
+   "id": "GMAT-Q-2106",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "How many positive integers less than 100 have exactly three positive divisors?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "3"
+    },
+    {
+     "id": "B",
+     "text": "4"
+    },
+    {
+     "id": "C",
+     "text": "5"
+    },
+    {
+     "id": "D",
+     "text": "8"
+    },
+    {
+     "id": "E",
+     "text": "9"
+    }
+   ],
+   "answer": "B",
+   "explanation": "A number with exactly three divisors must be the square of a prime: if n = p^2, its divisors are 1, p and p^2. (Divisor count (a + 1)(b + 1)... equals 3 only when there is one prime with exponent 2.) The prime squares below 100 are 4, 9, 25 and 49, so there are 4."
+  },
+  {
+   "id": "GMAT-Q-2509",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "Nakamura Mutual offered its home-insurance customers free sensors that detect water leaks. Among customers who installed the sensors, water-damage claims per policy fell by 45 percent the following year, while among customers who did not, such claims fell by only 5 percent. The company concludes that the sensors prevented water damage.\n\nWhich of the following, if true, most strengthens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Customers who installed the sensors were disproportionately owners of recently built homes with modern, well-maintained plumbing."
+    },
+    {
+     "id": "B",
+     "text": "Customers who installed the sensors received a small discount on their premiums for doing so."
+    },
+    {
+     "id": "C",
+     "text": "The total amount that Nakamura Mutual paid out on all types of claims declined slightly last year."
+    },
+    {
+     "id": "D",
+     "text": "Nearly all of the decline among sensor users was in claims for slow, hidden leaks, while storm-flood claims held steady."
+    },
+    {
+     "id": "E",
+     "text": "Many customers who were offered the sensors chose not to install them in their homes."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Leak sensors can prevent damage only from leaks they can detect, such as slow leaks behind walls, and not from storm flooding. If the decline was concentrated in exactly the kind of damage sensors are designed to catch, while other water damage was unchanged, the pattern matches the proposed mechanism and is hard to explain by a general difference between the two groups."
+  },
+  {
+   "id": "GMAT-Q-2232",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "Dario drove 240 kilometers at a constant speed. If he had driven 12 kilometers per hour faster, the trip would have taken 1 hour less. What was Dario's actual speed, in kilometers per hour?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "48"
+    },
+    {
+     "id": "B",
+     "text": "60"
+    },
+    {
+     "id": "C",
+     "text": "72"
+    },
+    {
+     "id": "D",
+     "text": "80"
+    },
+    {
+     "id": "E",
+     "text": "120"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Set the times apart by 1 hour: 240/v - 240/(v + 12) = 1. Clearing denominators, 240(v + 12) - 240v = v(v + 12), so v^2 + 12v - 2,880 = 0, and (v - 48)(v + 60) = 0 gives v = 48. Check: 5 hours at 48 versus 4 hours at 60."
+  },
+  {
+   "id": "GMAT-Q-2203",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "The average (arithmetic mean) of the n numbers in a list is 40. When the number 70 is added to the list, the average of the new list is 42. What is the value of n?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "14"
+    },
+    {
+     "id": "B",
+     "text": "15"
+    },
+    {
+     "id": "C",
+     "text": "28"
+    },
+    {
+     "id": "D",
+     "text": "30"
+    },
+    {
+     "id": "E",
+     "text": "35"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Set up totals: 40n + 70 = 42(n + 1), so 40n + 70 = 42n + 42 and 2n = 28, giving n = 14. Intuition: the 70 is 28 above the new average 42, and that surplus raises each of the n original numbers by 2, so n = 28 / 2 = 14."
+  },
+  {
+   "id": "GMAT-Q-2532",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "Editor: Articles in our magazine that run longer than 3,000 words draw, on average, twice as many reader comments as shorter articles. So, to increase reader engagement, we should publish more long articles.\n\nThe argument depends on which of the following assumptions?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Readers of the magazine generally prefer long articles to short ones on any given topic."
+    },
+    {
+     "id": "B",
+     "text": "Long articles cost the magazine no more to produce, per word, than short articles do."
+    },
+    {
+     "id": "C",
+     "text": "Most of the reader comments on the magazine's long articles express approval of them."
+    },
+    {
+     "id": "D",
+     "text": "Long articles do not draw more comments merely because we give more space to hot topics."
+    },
+    {
+     "id": "E",
+     "text": "Rival magazines that publish many long articles have more engaged readers than ours."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Long articles might draw more comments simply because editors save the most space for the most debated topics. In that case, length is not what drives comments, and publishing more long articles on ordinary topics would not raise engagement. The argument needs to rule out that explanation."
+  },
+  {
+   "id": "GMAT-Q-2138",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "How many integers x satisfy x^2 - 2x - 15 < 0 ?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "6"
+    },
+    {
+     "id": "B",
+     "text": "7"
+    },
+    {
+     "id": "C",
+     "text": "8"
+    },
+    {
+     "id": "D",
+     "text": "9"
+    },
+    {
+     "id": "E",
+     "text": "infinitely many"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Factor: x^2 - 2x - 15 = (x - 5)(x + 3). The product is negative only between the roots, so -3 < x < 5. The integers are -2, -1, 0, 1, 2, 3 and 4, which is 7. An upward parabola is below zero between its roots."
+  },
+  {
+   "id": "GMAT-Q-2105",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "Which of the following integers is divisible by 36?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "3,654"
+    },
+    {
+     "id": "B",
+     "text": "5,124"
+    },
+    {
+     "id": "C",
+     "text": "5,418"
+    },
+    {
+     "id": "D",
+     "text": "6,124"
+    },
+    {
+     "id": "E",
+     "text": "7,452"
+    }
+   ],
+   "answer": "E",
+   "explanation": "36 = 4 x 9 with 4 and 9 sharing no factor, so a number is divisible by 36 exactly when it passes both tests: last two digits divisible by 4, and digit sum divisible by 9. For 7,452, 52 = 4 x 13 and 7 + 4 + 5 + 2 = 18. Testing 3 and 12 instead would not work, because those factors overlap."
+  },
+  {
+   "id": "GMAT-Q-2508",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "Gray-crested finches living in cities begin their dawn song about 40 minutes earlier than finches of the same species living in the countryside. Ornithologists hypothesize that urban finches sing earlier to avoid being drowned out by morning traffic noise, not because streetlights make them sense dawn sooner.\n\nWhich of the following, if true, most strongly supports the ornithologists' hypothesis?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Urban finches sing at a noticeably higher pitch than rural finches, a pitch that carries better over low traffic rumble."
+    },
+    {
+     "id": "B",
+     "text": "In the cities studied, streetlights are left on throughout the night and are brightest in the hours before dawn."
+    },
+    {
+     "id": "C",
+     "text": "Urban finches begin singing even earlier than usual on nights when the moon is full and the sky is clear."
+    },
+    {
+     "id": "D",
+     "text": "Traffic noise in the cities studied is lower on weekend mornings than on weekday mornings."
+    },
+    {
+     "id": "E",
+     "text": "In city parks closed to traffic for weeks each summer, with streetlights still on, finches then sing at rural times."
+    }
+   ],
+   "answer": "E",
+   "explanation": "The hypothesis pits noise against light as the cause. The park closures act as a natural experiment: noise is removed while the lights stay on. If the finches then shift back to rural timing, noise rather than light is controlling when they sing."
+  },
+  {
+   "id": "GMAT-Q-2233",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "Car A leaves a town at noon. At 12:40 p.m., car B leaves the same town and follows the same road, traveling 25 percent faster than car A. If car B catches up with car A 150 kilometers from the town, what is car A's speed, in kilometers per hour?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "30"
+    },
+    {
+     "id": "B",
+     "text": "36"
+    },
+    {
+     "id": "C",
+     "text": "37.5"
+    },
+    {
+     "id": "D",
+     "text": "40"
+    },
+    {
+     "id": "E",
+     "text": "45"
+    }
+   ],
+   "answer": "E",
+   "explanation": "If A's speed is v, A needs 150/v hours to reach the meeting point and B needs 150/(1.25v) = 120/v hours. B started 2/3 hour later, so 150/v - 120/v = 30/v = 2/3, giving v = 45 km/h. Check: A takes 10/3 hours (3 h 20 min) and B takes 8/3 hours (2 h 40 min), 40 minutes apart."
+  },
+  {
+   "id": "GMAT-Q-2204",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "Five different positive integers have an average (arithmetic mean) of 12 and a median of 9. What is the greatest possible value of the largest of the five integers?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "36"
+    },
+    {
+     "id": "B",
+     "text": "38"
+    },
+    {
+     "id": "C",
+     "text": "39"
+    },
+    {
+     "id": "D",
+     "text": "40"
+    },
+    {
+     "id": "E",
+     "text": "51"
+    }
+   ],
+   "answer": "B",
+   "explanation": "The total is 5 x 12 = 60. To make the largest number as big as possible, make the other four as small as the rules allow: the two below the median must be different positive integers less than 9 (1 and 2), the median is 9, and the fourth number must exceed 9 and differ from it (10). The largest is 60 - 1 - 2 - 9 - 10 = 38."
+  },
+  {
+   "id": "GMAT-Q-2534",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "To cut costs, the Meridia Hotel will switch to bed linens that cost 50 percent more per set but last twice as long as its current linens.\n\nWhich would be most useful to know in evaluating whether the switch will cut costs?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Whether guests can tell the new linens from the old"
+    },
+    {
+     "id": "B",
+     "text": "How many guest rooms the hotel has"
+    },
+    {
+     "id": "C",
+     "text": "Whether the new linens cost more to launder"
+    },
+    {
+     "id": "D",
+     "text": "Whether the old linens come in more colors"
+    },
+    {
+     "id": "E",
+     "text": "How long the hotel has used its current linens"
+    }
+   ],
+   "answer": "C",
+   "explanation": "On purchase price alone, the new linens are cheaper per year: 1.5 times the cost for twice the life. The comparison could flip only if some other cost of the new linens is higher. Laundering is a large recurring linen cost, so knowing whether the new linens cost more to wash bears directly on whether total costs fall."
+  },
+  {
+   "id": "GMAT-Q-2137",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "How many real numbers x satisfy |3x - 6| = x - 10 ?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "0"
+    },
+    {
+     "id": "B",
+     "text": "1"
+    },
+    {
+     "id": "C",
+     "text": "2"
+    },
+    {
+     "id": "D",
+     "text": "3"
+    },
+    {
+     "id": "E",
+     "text": "4"
+    }
+   ],
+   "answer": "A",
+   "explanation": "The right side must be nonnegative, so any solution needs x >= 10. The two cases give 3x - 6 = x - 10, so x = -2, and 3x - 6 = -(x - 10), so x = 4. Neither is at least 10 (they make the right side -12 and -6), so there are no solutions. Always check absolute value solutions against the sign of the other side."
+  },
+  {
+   "id": "GMAT-Q-2104",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "Two shuttle routes leave the Maple Street depot at 6:00 a.m. Route K departs every 14 minutes and Route L departs every 21 minutes. Counting the 6:00 a.m. departure, how many times from 6:00 a.m. through 10:00 a.m. do both routes depart at the same moment?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "6"
+    },
+    {
+     "id": "B",
+     "text": "7"
+    },
+    {
+     "id": "C",
+     "text": "11"
+    },
+    {
+     "id": "D",
+     "text": "12"
+    },
+    {
+     "id": "E",
+     "text": "18"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Both routes leave together every LCM(14, 21) minutes. 14 = 2 x 7 and 21 = 3 x 7, so the LCM is 2 x 3 x 7 = 42. In the 240 minutes from 6:00 to 10:00 the joint departures are at 0, 42, 84, 126, 168 and 210 minutes, which is 6 times. Use the LCM, not the product 294, and remember to count the starting time."
+  },
+  {
+   "id": "GMAT-Q-2507",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "Tovarek Pharmacies currently orders its slow-selling medications once a month. To reduce losses from medications that expire before they are sold, the chain will order those items weekly in smaller amounts. Management concludes that the change will lower the chain's total costs for slow-selling medications.\n\nWhich of the following, if true, most strengthens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Most of the chain's competitors also order their slow-selling medications only once a month."
+    },
+    {
+     "id": "B",
+     "text": "Many slow-selling medications carried by the chain have shelf lives of several years."
+    },
+    {
+     "id": "C",
+     "text": "The chain's supplier charges the same unit prices and no delivery fee for small weekly orders."
+    },
+    {
+     "id": "D",
+     "text": "Weekly ordering would require pharmacists to spend more of their time counting stock on shelves."
+    },
+    {
+     "id": "E",
+     "text": "Expired medications must be disposed of under strict rules that the chain has always followed."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Smaller, more frequent orders should mean less stock expiring, but they could raise other costs, such as higher prices for small orders or extra delivery charges. If the supplier's prices and fees do not penalize weekly orders, the main cost that could offset the savings is ruled out, which supports the claim about total costs."
+  },
+  {
+   "id": "GMAT-Q-2234",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "Leah is cycling a 90-kilometer route. She rides the first 1/3 of the route at an average speed of 15 kilometers per hour. At what average speed must she ride the rest of the route to average 20 kilometers per hour for the entire route?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "20"
+    },
+    {
+     "id": "B",
+     "text": "21"
+    },
+    {
+     "id": "C",
+     "text": "22.5"
+    },
+    {
+     "id": "D",
+     "text": "24"
+    },
+    {
+     "id": "E",
+     "text": "25"
+    }
+   ],
+   "answer": "D",
+   "explanation": "To average 20 km/h over 90 km she needs 90/20 = 4.5 hours in total. The first 30 km at 15 km/h used 2 hours, leaving 2.5 hours for 60 km: 60 / 2.5 = 24 km/h."
+  },
+  {
+   "id": "GMAT-Q-2206",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "In a running club, the average (arithmetic mean) age of members who joined before 2020 is 46, and the average age of all other members is 31. If the average age of all members is 37, what fraction of the members joined before 2020?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1/4"
+    },
+    {
+     "id": "B",
+     "text": "1/3"
+    },
+    {
+     "id": "C",
+     "text": "2/5"
+    },
+    {
+     "id": "D",
+     "text": "1/2"
+    },
+    {
+     "id": "E",
+     "text": "2/3"
+    }
+   ],
+   "answer": "C",
+   "explanation": "The overall average sits 37 - 31 = 6 years above the younger group's average, out of a total gap of 46 - 31 = 15 years. So the older group's share is 6/15 = 2/5. Check: 31 + (2/5)(15) = 37."
+  },
+  {
+   "id": "GMAT-Q-2535",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "School officials in the district of Arunvale argue that giving each secondary student a tablet loaded with digital textbooks will cost less over the next five years than continuing to buy printed textbooks.\n\nWhich of the following would be most useful to know in evaluating the officials' argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "How often tablets would need to be repaired or replaced during the five years"
+    },
+    {
+     "id": "B",
+     "text": "Whether students in the district would rather read from tablets than from printed books"
+    },
+    {
+     "id": "C",
+     "text": "Whether the digital textbooks include videos and practice exercises"
+    },
+    {
+     "id": "D",
+     "text": "Whether neighboring districts have already switched their students to tablets"
+    },
+    {
+     "id": "E",
+     "text": "Whether printed textbooks weigh more than the tablets that would replace them"
+    }
+   ],
+   "answer": "A",
+   "explanation": "The claim is purely about five-year cost. Tablets break, get lost, and wear out, and repair or replacement could add a large cost that printed books do not have. Knowing how often that would happen could make the plan look cheaper or more expensive, so it is the key unknown."
+  },
+  {
+   "id": "GMAT-Q-2135",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "How many integers x satisfy |x + 3| + |x - 3| = 6 ?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "0"
+    },
+    {
+     "id": "B",
+     "text": "2"
+    },
+    {
+     "id": "C",
+     "text": "6"
+    },
+    {
+     "id": "D",
+     "text": "7"
+    },
+    {
+     "id": "E",
+     "text": "infinitely many"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Think of |x + 3| + |x - 3| as the distance from x to -3 plus the distance from x to 3. For any x between -3 and 3 inclusive, those distances add to exactly 6; outside that interval the sum is larger. So the integer solutions are -3 through 3, which is 7 integers."
+  },
+  {
+   "id": "GMAT-Q-2103",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "If p and q are integers and p^2 + 3q is odd, which of the following must be true?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "p is odd"
+    },
+    {
+     "id": "B",
+     "text": "q is odd"
+    },
+    {
+     "id": "C",
+     "text": "p + q is even"
+    },
+    {
+     "id": "D",
+     "text": "p^2 + q is even"
+    },
+    {
+     "id": "E",
+     "text": "pq is even"
+    }
+   ],
+   "answer": "E",
+   "explanation": "p^2 has the same parity as p, and 3q has the same parity as q, so p^2 + 3q is odd exactly when one of p and q is odd and the other is even. A product with at least one even factor is even, so pq must be even. Replacing powers and odd multipliers by the base variable is the fastest parity tool."
+  },
+  {
+   "id": "GMAT-Q-2506",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "Over the past decade, the share of the country of Belmora's electricity that comes from wind turbines rose from 8 percent to 22 percent, and total emissions from Belmora's power plants fell by 30 percent. An energy analyst concludes that the growth of wind power, rather than a decline in the amount of electricity Belmorans use, accounts for most of the fall in emissions.\n\nWhich of the following, if true, most strengthens the analyst's conclusion?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Wind turbines produce no emissions while running, although some emissions result from manufacturing and installing them."
+    },
+    {
+     "id": "B",
+     "text": "Total electricity generated in Belmora was about the same in the last year of the decade as in the first year."
+    },
+    {
+     "id": "C",
+     "text": "Several countries that border Belmora also expanded their use of wind power during the same decade."
+    },
+    {
+     "id": "D",
+     "text": "Electricity prices in Belmora rose sharply over the decade, leading many households and factories to use less power."
+    },
+    {
+     "id": "E",
+     "text": "Most of the wind turbines built in Belmora during the decade were installed in its final three years."
+    }
+   ],
+   "answer": "B",
+   "explanation": "The analyst must rule out the rival explanation that emissions fell because less electricity was produced. If total generation stayed level, the drop cannot be explained by lower demand, so the shift in the mix toward wind becomes the best explanation."
+  },
+  {
+   "id": "GMAT-Q-2236",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "A 300-meter train traveling at a constant speed takes 40 seconds to pass completely through a 500-meter station, from the moment its front enters until its rear leaves. How many seconds will it take the train to pass a jogger running toward it at 5 meters per second?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "12"
+    },
+    {
+     "id": "B",
+     "text": "15"
+    },
+    {
+     "id": "C",
+     "text": "20"
+    },
+    {
+     "id": "D",
+     "text": "25"
+    },
+    {
+     "id": "E",
+     "text": "32"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Passing through the station, the front of the train travels 500 + 300 = 800 m in 40 s, so the train moves at 20 m/s. A jogger moving toward the train closes at 20 + 5 = 25 m/s, and the train's full 300-m length must go by: 300 / 25 = 12 seconds."
+  },
+  {
+   "id": "GMAT-Q-2207",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "A list of nine different integers has a median of 20. If each of the four largest integers is increased by 8 and the smallest integer is decreased by 5, what is the median of the new list?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "15"
+    },
+    {
+     "id": "B",
+     "text": "20"
+    },
+    {
+     "id": "C",
+     "text": "23"
+    },
+    {
+     "id": "D",
+     "text": "25"
+    },
+    {
+     "id": "E",
+     "text": "28"
+    }
+   ],
+   "answer": "B",
+   "explanation": "With nine values in order, the median is the 5th value. The four largest (6th to 9th) only get larger and the smallest only gets smaller, so the 5th value, 20, is untouched and still sits in the middle. The mean would rise by (32 - 5)/9 = 3, but the median does not move."
+  },
+  {
+   "id": "GMAT-Q-2536",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "Ferreira Savings Bank began paying tellers a monthly bonus tied to their branch's average customer-satisfaction score, which is based on surveys given to customers after their visits. Over the following year, the average score rose by 12 percent. Bank executives conclude that the bonuses led tellers to give customers better service.\n\nWhich of the following would be most useful to establish in order to evaluate the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Whether the bonuses were larger than the bonuses that rival banks pay their tellers"
+    },
+    {
+     "id": "B",
+     "text": "Whether tellers had any say over which customers were invited to complete surveys"
+    },
+    {
+     "id": "C",
+     "text": "Whether the survey asks customers about the branch's hours as well as its staff"
+    },
+    {
+     "id": "D",
+     "text": "Whether tellers who received bonuses said they were satisfied with the program"
+    },
+    {
+     "id": "E",
+     "text": "Whether the bank's total spending on bonuses was larger than it had projected"
+    }
+   ],
+   "answer": "B",
+   "explanation": "A higher score could mean better service, or it could mean tellers found a way to raise the score without improving service, for example by inviting only happy customers to fill out surveys. Knowing whether tellers controlled who got surveyed tells us whether that alternative is possible, so the answer could either support or undercut the conclusion."
+  },
+  {
+   "id": "GMAT-Q-2134",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "If |5 - x| = x - 5, which of the following must be true?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "x < 5"
+    },
+    {
+     "id": "B",
+     "text": "x <= 5"
+    },
+    {
+     "id": "C",
+     "text": "x = 5"
+    },
+    {
+     "id": "D",
+     "text": "x >= 5"
+    },
+    {
+     "id": "E",
+     "text": "x > 5"
+    }
+   ],
+   "answer": "D",
+   "explanation": "|a| = -a exactly when a <= 0. Here x - 5 = -(5 - x), so the equation says |5 - x| = -(5 - x), which holds exactly when 5 - x <= 0, that is x >= 5. Check x = 8: |5 - 8| = 3 = 8 - 5."
+  },
+  {
+   "id": "GMAT-Q-2026",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "The decimal form of 1/7 is 0.142857142857..., in which the block of digits 142857 repeats forever. What is the 100th digit to the right of the decimal point?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1"
+    },
+    {
+     "id": "B",
+     "text": "4"
+    },
+    {
+     "id": "C",
+     "text": "5"
+    },
+    {
+     "id": "D",
+     "text": "7"
+    },
+    {
+     "id": "E",
+     "text": "8"
+    }
+   ],
+   "answer": "E",
+   "explanation": "The block 142857 has 6 digits, so digit positions repeat every 6. Since 100 = 6 x 16 + 4, the 100th digit is the 4th digit of the block, which is 8. For repeating patterns, divide by the cycle length and use the remainder."
+  },
+  {
+   "id": "GMAT-Q-2505",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "A twelve-year study of 4,000 adults in the city of Nueva Calenda found that those who sang regularly in community choirs reported less loneliness at the end of the study than those who did not. The researchers concluded that taking part in a choir reduces loneliness.\n\nWhich of the following, if true, most strengthens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Choir members reported spending more evenings with friends outside of choir activities than other participants did."
+    },
+    {
+     "id": "B",
+     "text": "Some participants who joined choirs during the study stopped attending within the first year."
+    },
+    {
+     "id": "C",
+     "text": "Participation in choirs was more common among retired participants than among employed participants."
+    },
+    {
+     "id": "D",
+     "text": "Many participants who joined choirs said they had done so at the urging of a close friend or relative."
+    },
+    {
+     "id": "E",
+     "text": "At the start of the study, those who later joined choirs reported about as much loneliness as those who never did."
+    }
+   ],
+   "answer": "E",
+   "explanation": "A correlation between choir singing and low loneliness could arise because people who are already less lonely are the ones who join choirs. If future choir members started out just as lonely as everyone else, that reverse explanation loses force, and the later difference is more plausibly an effect of choir participation."
+  },
+  {
+   "id": "GMAT-Q-2238",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "Working alone at constant rates, Rafa can sort a shipment in 4 hours, Sun-hee in 6 hours, and Tomas in 12 hours. How many hours will the three take to sort the shipment working together?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1/2"
+    },
+    {
+     "id": "B",
+     "text": "2"
+    },
+    {
+     "id": "C",
+     "text": "3"
+    },
+    {
+     "id": "D",
+     "text": "22/3"
+    },
+    {
+     "id": "E",
+     "text": "22"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Add rates, not times: 1/4 + 1/6 + 1/12 = 3/12 + 2/12 + 1/12 = 6/12 = 1/2 shipment per hour. At half a shipment per hour, the whole job takes 2 hours."
+  },
+  {
+   "id": "GMAT-Q-2208",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "In a survey of 40 households, 6 reported owning 0 cars, 15 reported 1 car, 11 reported 2 cars, and 8 reported 3 cars. The mean number of cars per household is how much greater than the median number?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "-0.475"
+    },
+    {
+     "id": "B",
+     "text": "0.025"
+    },
+    {
+     "id": "C",
+     "text": "0.5"
+    },
+    {
+     "id": "D",
+     "text": "0.525"
+    },
+    {
+     "id": "E",
+     "text": "1.025"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Mean: (0 x 6 + 1 x 15 + 2 x 11 + 3 x 8) / 40 = 61 / 40 = 1.525. Median: with 40 values, average the 20th and 21st; the first 6 are 0s and the next 15 (positions 7 to 21) are 1s, so both are 1 and the median is 1. The difference is 0.525."
+  },
+  {
+   "id": "GMAT-Q-2537",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "Biologist: In the Altavera Mountains, hummingbirds visit red flowers far more often than yellow flowers. So the hummingbirds there must have an inborn preference for the color red.\n\nWhich of the following would be most useful to establish in order to evaluate the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Whether the Altavera Mountains also have many white flowers"
+    },
+    {
+     "id": "B",
+     "text": "Whether the hummingbirds there also eat small insects"
+    },
+    {
+     "id": "C",
+     "text": "Whether red flowers there hold more nectar than yellow ones"
+    },
+    {
+     "id": "D",
+     "text": "How far the hummingbirds there migrate each winter"
+    },
+    {
+     "id": "E",
+     "text": "Whether bees in the area also visit the red flowers"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Birds might visit red flowers more because they have learned that red flowers pay off, not because of an inborn preference. If the red flowers hold more nectar, that learned explanation becomes likely; if they do not, the inborn explanation gains ground. Either answer bears on the conclusion."
+  },
+  {
+   "id": "GMAT-Q-2133",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "If 0 < x < 1, which of the following lists the numbers in increasing order?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1/x, sqrt(x), x, x^2, x^3"
+    },
+    {
+     "id": "B",
+     "text": "x, x^2, x^3, sqrt(x), 1/x"
+    },
+    {
+     "id": "C",
+     "text": "sqrt(x), x, x^2, x^3, 1/x"
+    },
+    {
+     "id": "D",
+     "text": "x^3, x^2, sqrt(x), x, 1/x"
+    },
+    {
+     "id": "E",
+     "text": "x^3, x^2, x, sqrt(x), 1/x"
+    }
+   ],
+   "answer": "E",
+   "explanation": "For a fraction between 0 and 1, multiplying by itself shrinks it, so x^3 < x^2 < x. Taking a square root moves it toward 1, so sqrt(x) > x, and 1/x > 1. Try x = 1/4: x^3 = 1/64, x^2 = 1/16, x = 1/4, sqrt(x) = 1/2, 1/x = 4."
+  },
+  {
+   "id": "GMAT-Q-2025",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "Which of the following is equal to 0.0375 ?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "3/80"
+    },
+    {
+     "id": "B",
+     "text": "1/25"
+    },
+    {
+     "id": "C",
+     "text": "3/40"
+    },
+    {
+     "id": "D",
+     "text": "3/8"
+    },
+    {
+     "id": "E",
+     "text": "3/4"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Write 0.0375 as 375/10,000 and reduce: dividing top and bottom by 125 gives 3/80. Check: 3/8 = 0.375, and dividing by 10 gives 3/80 = 0.0375."
+  },
+  {
+   "id": "GMAT-Q-2504",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "In a survey sponsored by the Harrowgate Cycling Federation, 72 percent of respondents said they favor converting one downtown car lane into a protected bike lane. On the basis of this survey, the city's transportation planner, Dmitri Volkov, concludes that most adult residents of Harrowgate favor the conversion.\n\nWhich of the following, if true, most strengthens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The share of respondents who cycle regularly closely matched the share of all adult residents who do."
+    },
+    {
+     "id": "B",
+     "text": "Residents who cycle regularly were more likely than other residents to respond to the survey."
+    },
+    {
+     "id": "C",
+     "text": "The Cycling Federation now has more members than at any time since it was founded."
+    },
+    {
+     "id": "D",
+     "text": "Similar lane conversions in other cities have reduced the number of cars entering downtown areas."
+    },
+    {
+     "id": "E",
+     "text": "Most respondents who favored the conversion said they would cycle downtown more often if it were made."
+    }
+   ],
+   "answer": "A",
+   "explanation": "The conclusion generalizes from survey respondents to all adult residents, and a survey sponsored by a cycling group might overrepresent cyclists, who are likely to favor bike lanes. If cyclists made up the same share of respondents as of the population, that bias is ruled out and the 72 percent figure becomes a better guide to residents' views."
+  },
+  {
+   "id": "GMAT-Q-2239",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "An inlet pipe can fill an empty irrigation reservoir in 8 hours. Because of a leak, it actually takes 10 hours to fill the reservoir with the inlet open. Working alone, how many hours would the leak take to empty a full reservoir?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2"
+    },
+    {
+     "id": "B",
+     "text": "9"
+    },
+    {
+     "id": "C",
+     "text": "18"
+    },
+    {
+     "id": "D",
+     "text": "20"
+    },
+    {
+     "id": "E",
+     "text": "40"
+    }
+   ],
+   "answer": "E",
+   "explanation": "The net rate is the inlet rate minus the leak rate: 1/10 = 1/8 - L, so L = 1/8 - 1/10 = 5/40 - 4/40 = 1/40 reservoir per hour. The leak alone would take 40 hours to drain a full reservoir."
+  },
+  {
+   "id": "GMAT-Q-2209",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "Which of the following changes to the list 10, 14, 18, 22, 26 would leave its standard deviation unchanged?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Adding the value 18 to the list"
+    },
+    {
+     "id": "B",
+     "text": "Removing the value 18 from the list"
+    },
+    {
+     "id": "C",
+     "text": "Multiplying every value by 2"
+    },
+    {
+     "id": "D",
+     "text": "Replacing the value 26 with 30"
+    },
+    {
+     "id": "E",
+     "text": "Subtracting 6 from every value"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Standard deviation measures spread around the mean. Subtracting 6 from every value shifts the whole list (and its mean) by the same amount, so every distance from the mean is unchanged. Changes that alter those distances, or how many values sit near the mean, change the standard deviation."
+  },
+  {
+   "id": "GMAT-Q-2538",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "Since the port city of Kaldera began requiring cargo ships to burn low-sulfur fuel within 20 kilometers of its shore, hospital admissions for asthma among the city's residents have fallen by 18 percent. City health officials credit the fuel rule for the decline.\n\nWhich of the following would be most useful to establish in order to evaluate the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Whether low-sulfur fuel costs shipping companies more than the fuel they burned before"
+    },
+    {
+     "id": "B",
+     "text": "Whether shipping companies serving Kaldera publicly opposed the rule when it was proposed"
+    },
+    {
+     "id": "C",
+     "text": "Whether asthma is diagnosed more often among children in Kaldera than among adults"
+    },
+    {
+     "id": "D",
+     "text": "Whether low-sulfur fuel lowers the top speed of the cargo ships that burn it"
+    },
+    {
+     "id": "E",
+     "text": "Whether asthma admissions also fell in similar inland cities over the same period"
+    }
+   ],
+   "answer": "E",
+   "explanation": "The officials credit the rule, but asthma admissions might have fallen anyway because of new treatments, a mild season, or changes in hospital practice. Comparable inland cities, where ship fuel has no effect, act as a control. A similar drop there would undercut the officials' explanation; no drop there would support it."
+  },
+  {
+   "id": "GMAT-Q-2132",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "If x < y < 0, which of the following must be true?\nI. x^2 > y^2\nII. xy > y^2\nIII. x/y < 1",
+   "choices": [
+    {
+     "id": "A",
+     "text": "I only"
+    },
+    {
+     "id": "B",
+     "text": "II only"
+    },
+    {
+     "id": "C",
+     "text": "III only"
+    },
+    {
+     "id": "D",
+     "text": "I and II only"
+    },
+    {
+     "id": "E",
+     "text": "I, II, and III"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Since both are negative and x < y, x is farther from zero: |x| > |y|. So x^2 > y^2 (I is true). For II, xy - y^2 = y(x - y), with y < 0 and x - y < 0, so the product is positive (II is true). For III, x/y = |x|/|y| > 1, so III is false. Test with numbers like x = -4, y = -2 to confirm."
+  },
+  {
+   "id": "GMAT-Q-2023",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "If 5/8 of a number is 45, what is 3/4 of the same number?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "33.75"
+    },
+    {
+     "id": "B",
+     "text": "54"
+    },
+    {
+     "id": "C",
+     "text": "60"
+    },
+    {
+     "id": "D",
+     "text": "72"
+    },
+    {
+     "id": "E",
+     "text": "96"
+    }
+   ],
+   "answer": "B",
+   "explanation": "The number is 45 / (5/8) = 45 x 8/5 = 72, and 3/4 of 72 is 54. A shortcut: 1/8 of the number is 9, so 3/4 = 6/8 is 6 x 9 = 54."
+  },
+  {
+   "id": "GMAT-Q-2503",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "Selvara Transit plans to increase ridership on its late-night bus routes by cutting fares on those routes in half. Critics object that the plan will fail because most current late-night riders already pay a reduced fare and say they would ride regardless of price.\n\nWhich of the following, if true, most strongly supports the prediction that the plan will increase late-night ridership?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "In a survey of residents who travel late at night by car or taxi, the most common reason for not taking the bus was the fare."
+    },
+    {
+     "id": "B",
+     "text": "Most current late-night riders say they would keep riding the late-night buses even if their fares were raised somewhat."
+    },
+    {
+     "id": "C",
+     "text": "Late-night routes cost Selvara Transit more to operate per passenger than any of its daytime routes do."
+    },
+    {
+     "id": "D",
+     "text": "When a nearby city cut its late-night bus fares several years ago, ridership on its daytime routes rose."
+    },
+    {
+     "id": "E",
+     "text": "Many late-night bus stops are poorly lit, and residents report that they feel unsafe waiting at them."
+    }
+   ],
+   "answer": "A",
+   "explanation": "The critics talk only about current riders, but new ridership has to come from people who do not ride now. Evidence that cost is the main thing keeping late-night car and taxi users off the buses shows that a fare cut targets the real obstacle for the people the plan needs to attract."
+  },
+  {
+   "id": "GMAT-Q-2240",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "A crew of 12 workers can resurface a section of road in 15 days. After the crew has worked for 5 days, 4 more workers join, and all workers keep the same constant rate. How many more days will it take to finish the job?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "7.5"
+    },
+    {
+     "id": "B",
+     "text": "8"
+    },
+    {
+     "id": "C",
+     "text": "10"
+    },
+    {
+     "id": "D",
+     "text": "11.25"
+    },
+    {
+     "id": "E",
+     "text": "12.5"
+    }
+   ],
+   "answer": "A",
+   "explanation": "The job is 12 x 15 = 180 worker-days. After 5 days, 60 worker-days are done and 120 remain. With 16 workers, 120 / 16 = 7.5 more days."
+  },
+  {
+   "id": "GMAT-Q-2210",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "Data set Q consists of 9 numbers, not all equal, with mean m and standard deviation s. Which of the following changes to Q would decrease its standard deviation?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Adding two new values, m + s and m - s"
+    },
+    {
+     "id": "B",
+     "text": "Adding 10 to every value in Q"
+    },
+    {
+     "id": "C",
+     "text": "Multiplying every value in Q by -1"
+    },
+    {
+     "id": "D",
+     "text": "Adding two new values, each equal to m"
+    },
+    {
+     "id": "E",
+     "text": "Replacing each value x in Q with 2x - m"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Adding two copies of the mean keeps the mean at m and adds zero to the sum of squared deviations while increasing the count from 9 to 11, so the variance falls from 9s^2/9 to 9s^2/11. Values sitting exactly at the mean always tighten a data set."
+  },
+  {
+   "id": "GMAT-Q-2539",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "Columnist: During last spring's three-week transit strike in the country of Ferrand, online grocery orders tripled, and they have stayed far above their pre-strike level ever since. Clearly, the strike permanently changed the way Ferrandians shop for groceries.\n\nWhich of the following would it be most useful to know in order to evaluate the columnist's argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Whether online grocers raised their delivery fees after the strike ended"
+    },
+    {
+     "id": "B",
+     "text": "Whether online grocery orders had been rising rapidly in the years before the strike"
+    },
+    {
+     "id": "C",
+     "text": "Whether most Ferrandians supported the striking transit workers' demands"
+    },
+    {
+     "id": "D",
+     "text": "Whether online grocery customers spend more per order than customers who shop in stores"
+    },
+    {
+     "id": "E",
+     "text": "Whether the strike disrupted bus service as well as train service in Ferrand"
+    }
+   ],
+   "answer": "B",
+   "explanation": "High online ordering after the strike shows a change only if orders would not have reached that level anyway. If orders were already climbing fast before the strike, today's level might simply continue that trend, and the strike may have had little lasting effect. If orders had been flat, the strike looks more like the cause."
+  },
+  {
+   "id": "GMAT-Q-2131",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "A caterer charges a flat fee of $180 plus $22 per guest. Ilse wants at least 40 guests and will spend no more than $1,500 in total. How many different numbers of guests are possible?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "21"
+    },
+    {
+     "id": "B",
+     "text": "60"
+    },
+    {
+     "id": "C",
+     "text": "61"
+    },
+    {
+     "id": "D",
+     "text": "68"
+    },
+    {
+     "id": "E",
+     "text": "76"
+    }
+   ],
+   "answer": "A",
+   "explanation": "The budget gives 180 + 22g <= 1,500, so 22g <= 1,320 and g <= 60. Combined with g >= 40, the possible guest counts are 40 through 60, which is 60 - 40 + 1 = 21 values. Remember the +1 when counting an inclusive range."
+  },
+  {
+   "id": "GMAT-Q-2021",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "When 3 is added to both the numerator and the denominator of a certain fraction, the result equals 2/3. When 1 is subtracted from both the numerator and the denominator of the original fraction, the result equals 1/2. What is the original fraction?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1/2"
+    },
+    {
+     "id": "B",
+     "text": "5/9"
+    },
+    {
+     "id": "C",
+     "text": "4/7"
+    },
+    {
+     "id": "D",
+     "text": "7/12"
+    },
+    {
+     "id": "E",
+     "text": "2/3"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Let the fraction be n/d. From (n + 3)/(d + 3) = 2/3, 3n + 9 = 2d + 6. From (n - 1)/(d - 1) = 1/2, d = 2n - 1. Substituting, 3n + 9 = 4n - 2 + 6, so n = 5 and d = 9. Check: 8/12 = 2/3 and 4/8 = 1/2. A choice must satisfy both conditions, not just one."
+  },
+  {
+   "id": "GMAT-Q-2502",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "Agronomists in the Marunda basin found that rice farms using alternate wetting and drying, a method in which fields are periodically allowed to dry out, used 20 percent less irrigation water than farms that kept their fields continuously flooded, with no loss of yield. The agronomists conclude that the irrigation method itself, rather than other differences between the farms, accounts for the water savings.\n\nWhich of the following, if true, most strengthens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Farms that adopted the new method were, on average, larger than other farms and had newer irrigation pumps."
+    },
+    {
+     "id": "B",
+     "text": "Rice grown on continuously flooded fields sells for a slightly higher price than rice grown with the new method."
+    },
+    {
+     "id": "C",
+     "text": "The new method was promoted in the basin by a government extension service that offered free training."
+    },
+    {
+     "id": "D",
+     "text": "Among farms using the new method, those that let their fields dry for longer intervals saved more water."
+    },
+    {
+     "id": "E",
+     "text": "Farms that adopted the new method were mostly in districts that received above-average rainfall during the study."
+    }
+   ],
+   "answer": "D",
+   "explanation": "When a cause is real, more of the cause usually produces more of the effect. If farms that applied the method more intensively (longer drying intervals) saved more water, that dose-response pattern is hard to explain by some fixed difference between adopting and non-adopting farms. It therefore supports the claim that the method itself produced the savings."
+  },
+  {
+   "id": "GMAT-Q-2241",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "Ines and Jun each index catalog records at a constant rate. A batch can be completed if Ines works for 4 hours and then Jun works for 12 hours, or if Ines works for 6 hours and then Jun works for 9 hours. How many hours would Ines take to complete the batch working alone?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "9"
+    },
+    {
+     "id": "B",
+     "text": "12"
+    },
+    {
+     "id": "C",
+     "text": "15"
+    },
+    {
+     "id": "D",
+     "text": "18"
+    },
+    {
+     "id": "E",
+     "text": "24"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Let i and j be the hourly fractions of the batch. Then 4i + 12j = 1 and 6i + 9j = 1. Comparing: 2 more hours of Ines replace 3 hours of Jun, so 2i = 3j. Substituting j = 2i/3 into the first equation gives 4i + 8i = 1, so i = 1/12 and Ines alone needs 12 hours (Jun needs 18)."
+  },
+  {
+   "id": "GMAT-Q-2212",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "Of the 60 adult learners at a language institute in Montevideo, 35 study Portuguese, 30 study Mandarin, and 12 study both languages. How many of the learners study neither language?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "0"
+    },
+    {
+     "id": "B",
+     "text": "7"
+    },
+    {
+     "id": "C",
+     "text": "12"
+    },
+    {
+     "id": "D",
+     "text": "19"
+    },
+    {
+     "id": "E",
+     "text": "25"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Those studying at least one language: 35 + 30 - 12 = 53, because the 12 who study both are counted in each group and must be subtracted once. Neither = 60 - 53 = 7."
+  },
+  {
+   "id": "GMAT-Q-2541",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "In a trial on 40 maize farms, each farm's fields were randomly divided into plots, half treated with Verdant Agro's new nitrogen fertilizer and half with a standard fertilizer. Plots treated with the new fertilizer produced 14 percent more maize per hectare. Verdant concludes that farmers who switch to its new product will earn more from their maize crops.\n\nWhich of the following would be most useful to establish in order to evaluate the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Whether the plots given the new fertilizer had richer soil than the other plots"
+    },
+    {
+     "id": "B",
+     "text": "Whether the new fertilizer was developed entirely by Verdant's own scientists"
+    },
+    {
+     "id": "C",
+     "text": "How many farms in the region grow maize as their principal crop"
+    },
+    {
+     "id": "D",
+     "text": "Whether the new fertilizer is sold in bags of several different sizes"
+    },
+    {
+     "id": "E",
+     "text": "How the cost per hectare of the new fertilizer compares with that of the old"
+    }
+   ],
+   "answer": "E",
+   "explanation": "The trial design settles whether the new product raises yields. Earning more, however, depends on whether the extra maize is worth more than any extra cost. If the new fertilizer costs much more per hectare, the higher yield might not pay for it, so the price comparison is what remains to be established."
+  },
+  {
+   "id": "GMAT-Q-2130",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "How many integers x satisfy both |x - 5| <= 3 and |x + 1| < 4 ?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "0"
+    },
+    {
+     "id": "B",
+     "text": "1"
+    },
+    {
+     "id": "C",
+     "text": "2"
+    },
+    {
+     "id": "D",
+     "text": "3"
+    },
+    {
+     "id": "E",
+     "text": "7"
+    }
+   ],
+   "answer": "B",
+   "explanation": "|x - 5| <= 3 means x is within 3 of 5: 2 <= x <= 8. |x + 1| < 4 means x is within 4 of -1: -5 < x < 3. The overlap is 2 <= x < 3, so the only integer is 2. Reading |x - a| as distance from a makes these quick."
+  },
+  {
+   "id": "GMAT-Q-2020",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "Which of the following fractions is between 3/7 and 4/9 ?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1/3"
+    },
+    {
+     "id": "B",
+     "text": "2/5"
+    },
+    {
+     "id": "C",
+     "text": "5/12"
+    },
+    {
+     "id": "D",
+     "text": "3/7"
+    },
+    {
+     "id": "E",
+     "text": "7/16"
+    }
+   ],
+   "answer": "E",
+   "explanation": "3/7 is about 0.4286 and 4/9 is about 0.4444. Among the choices, only 7/16 = 0.4375 falls in that narrow window. To compare without decimals, cross-multiply: 3 x 16 = 48 < 49 = 7 x 7, so 3/7 < 7/16, and 7 x 9 = 63 < 64 = 4 x 16, so 7/16 < 4/9."
+  },
+  {
+   "id": "GMAT-Q-2501",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "Fishers in the Ardenne Cooperative replaced their old nets with nets that have a larger mesh. Over the next season, the share of juvenile fish in the cooperative's catch fell from 30 percent to 12 percent. The cooperative's chair, Ines Duarte, concludes that the larger mesh allowed many juvenile fish to escape.\n\nWhich of the following, if true, most strengthens the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Surveys of the cooperative's fishing grounds found juvenile fish about as plentiful this season as in earlier seasons."
+    },
+    {
+     "id": "B",
+     "text": "Neighboring cooperatives that kept their old nets saw the share of juvenile fish in their own catches fall by a similar amount."
+    },
+    {
+     "id": "C",
+     "text": "The new nets cost considerably more to buy than the old nets but are expected to last several years longer."
+    },
+    {
+     "id": "D",
+     "text": "Some members of the cooperative objected to the switch because they feared their total catch would fall."
+    },
+    {
+     "id": "E",
+     "text": "At the time of the switch, the cooperative also moved much of its fishing to deeper water, where few juvenile fish live."
+    }
+   ],
+   "answer": "A",
+   "explanation": "The conclusion explains a drop in juvenile fish caught by pointing to the mesh. The obvious rival explanation is that there were simply fewer juveniles in the water to catch. If juveniles were as plentiful as before, fewer of them in the nets suggests they were slipping through, which supports the chair's explanation."
+  },
+  {
+   "id": "GMAT-Q-2242",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "Machine X produces 120 bolts in 8 minutes. Machines X and Y working together produce 300 bolts in 12 minutes. Working alone at its constant rate, how many minutes would machine Y take to produce 200 bolts?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "8"
+    },
+    {
+     "id": "B",
+     "text": "40/3"
+    },
+    {
+     "id": "C",
+     "text": "20"
+    },
+    {
+     "id": "D",
+     "text": "25"
+    },
+    {
+     "id": "E",
+     "text": "40"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Convert to per-minute rates. X makes 120/8 = 15 bolts per minute; together they make 300/12 = 25 per minute, so Y alone makes 25 - 15 = 10 per minute. At 10 bolts per minute, 200 bolts take 20 minutes."
+  },
+  {
+   "id": "GMAT-Q-2214",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "At a trade conference, 70 percent of the attendees went to the keynote address, 45 percent went to the afternoon workshop, and 20 percent went to neither. What percent of the attendees went to both?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "15%"
+    },
+    {
+     "id": "B",
+     "text": "20%"
+    },
+    {
+     "id": "C",
+     "text": "25%"
+    },
+    {
+     "id": "D",
+     "text": "35%"
+    },
+    {
+     "id": "E",
+     "text": "45%"
+    }
+   ],
+   "answer": "D",
+   "explanation": "80 percent went to at least one event. Then 70 + 45 - both = 80, so both = 35 percent. With percents, treat the whole group as 100 and use the usual two-set formula."
+  },
+  {
+   "id": "GMAT-Q-2542",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "City officials propose turning the Elm Street parking garage into apartments, arguing that downtown has more parking than it needs, since the Elm Street garage is rarely more than half full.\n\nWhich would be most useful to know in evaluating the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "How much the conversion would cost"
+    },
+    {
+     "id": "B",
+     "text": "Whether other downtown garages are usually full"
+    },
+    {
+     "id": "C",
+     "text": "Whether the apartments would be affordable"
+    },
+    {
+     "id": "D",
+     "text": "How many years ago the Elm Street garage was built"
+    },
+    {
+     "id": "E",
+     "text": "Whether the garage has elevators"
+    }
+   ],
+   "answer": "B",
+   "explanation": "The evidence is about one garage, but the conclusion is about all of downtown. If the other garages are usually full, the Elm Street garage may just be badly located, and downtown as a whole may not have extra parking. If they are also half empty, the conclusion is much better supported."
+  },
+  {
+   "id": "GMAT-Q-2129",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "What is the sum of all values of x that satisfy |2x - 6| = 10 ?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "-2"
+    },
+    {
+     "id": "B",
+     "text": "3"
+    },
+    {
+     "id": "C",
+     "text": "6"
+    },
+    {
+     "id": "D",
+     "text": "8"
+    },
+    {
+     "id": "E",
+     "text": "10"
+    }
+   ],
+   "answer": "C",
+   "explanation": "An absolute value equal to 10 means the inside is 10 or -10. 2x - 6 = 10 gives x = 8, and 2x - 6 = -10 gives x = -2. The sum is 8 + (-2) = 6. Shortcut: the solutions are symmetric about x = 3, so they add to 2 x 3."
+  },
+  {
+   "id": "GMAT-Q-2019",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "Of a street festival's budget, 1/3 was spent on music and 1/4 of the remainder was spent on food. The remaining $12,000 was spent on other costs. How much was spent on music?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$8,000"
+    },
+    {
+     "id": "B",
+     "text": "$9,600"
+    },
+    {
+     "id": "C",
+     "text": "$12,000"
+    },
+    {
+     "id": "D",
+     "text": "$16,000"
+    },
+    {
+     "id": "E",
+     "text": "$24,000"
+    }
+   ],
+   "answer": "A",
+   "explanation": "After music, 2/3 of the budget remains. Food takes 1/4 of that, leaving 3/4 x 2/3 = 1/2 of the budget. So 1/2 of the budget is $12,000, the budget is $24,000, and music took 1/3 of it, or $8,000. Watch whether a fraction is 'of the remainder' or 'of the whole'."
+  },
+  {
+   "id": "GMAT-Q-1069",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "Switching our office to LED bulbs will cut our electricity bill, since LED bulbs use less power than our current bulbs.\n\nThe argument assumes that",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the LED bulbs will not be left on so much longer that total use rises"
+    },
+    {
+     "id": "B",
+     "text": "other offices have switched to LED bulbs"
+    },
+    {
+     "id": "C",
+     "text": "LED bulbs cost less to buy than the bulbs our office uses now"
+    },
+    {
+     "id": "D",
+     "text": "LED bulbs last longer than our current bulbs and need less maintenance"
+    },
+    {
+     "id": "E",
+     "text": "lighting is the largest part of our office's total electricity use"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Lower power per bulb reduces the bill only if total use does not rise enough to offset it. Negate the correct choice: if the bulbs run far longer, total electricity use could rise."
+  },
+  {
+   "id": "GMAT-Q-2244",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "If 6 bakers can make 90 loaves of bread in 3 hours, how many loaves can 4 bakers make in 5 hours, working at the same rate?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "60"
+    },
+    {
+     "id": "B",
+     "text": "75"
+    },
+    {
+     "id": "C",
+     "text": "80"
+    },
+    {
+     "id": "D",
+     "text": "90"
+    },
+    {
+     "id": "E",
+     "text": "100"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Find the unit rate: 90 loaves / (6 bakers x 3 hours) = 5 loaves per baker-hour. Then 4 bakers x 5 hours x 5 = 100 loaves."
+  },
+  {
+   "id": "GMAT-Q-2215",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "Of the 80 employees at a translation agency, 52 speak Spanish and 41 speak Arabic. If x is the greatest possible number of employees who speak both languages and y is the least possible number, what is x - y?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "11"
+    },
+    {
+     "id": "B",
+     "text": "13"
+    },
+    {
+     "id": "C",
+     "text": "28"
+    },
+    {
+     "id": "D",
+     "text": "39"
+    },
+    {
+     "id": "E",
+     "text": "41"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Greatest overlap: every Arabic speaker also speaks Spanish, so x = 41. Least overlap: squeeze both groups into 80 people, which forces 52 + 41 - 80 = 13 into both, so y = 13. Then x - y = 41 - 13 = 28."
+  },
+  {
+   "id": "GMAT-Q-2543",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "In the town of Moravel, children raised speaking both Kesh and Talian from birth scored lower on a Talian vocabulary test at age five than children of the same age raised speaking only Talian. Some educators conclude that being raised with two languages slows children's overall vocabulary development.\n\nWhich of the following would be most useful to establish in order to evaluate the argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Whether more than half of the adults in Moravel speak both Kesh and Talian"
+    },
+    {
+     "id": "B",
+     "text": "Whether the bilingual children scored higher than average on tests of arithmetic"
+    },
+    {
+     "id": "C",
+     "text": "Whether Kesh is generally considered more difficult to learn than Talian"
+    },
+    {
+     "id": "D",
+     "text": "Whether the vocabulary test was first developed for use in schools outside Moravel"
+    },
+    {
+     "id": "E",
+     "text": "Whether the bilingual children's vocabulary in both languages combined is smaller"
+    }
+   ],
+   "answer": "E",
+   "explanation": "The test measured only Talian words, but the conclusion concerns overall vocabulary. Bilingual children know many words in Kesh too. If their combined vocabulary is as large as or larger than the monolingual children's, the lower Talian score reflects a split between languages, not slower development. If it is smaller, the conclusion is supported."
+  },
+  {
+   "id": "GMAT-Q-2128",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "How many integers x satisfy -3 < 2x + 5 <= 9 ?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "4"
+    },
+    {
+     "id": "B",
+     "text": "5"
+    },
+    {
+     "id": "C",
+     "text": "6"
+    },
+    {
+     "id": "D",
+     "text": "7"
+    },
+    {
+     "id": "E",
+     "text": "8"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Work on all three parts at once: subtract 5 to get -8 < 2x <= 4, then divide by 2 to get -4 < x <= 2. The integers are -3, -2, -1, 0, 1 and 2, which is 6 integers. Watch which ends are strict."
+  },
+  {
+   "id": "GMAT-Q-2016",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "A jar contains only nickels, dimes, and quarters, and the numbers of these coins are in the ratio 4 to 3 to 2, respectively. If the total value of the quarters is $4.50 more than the total value of the nickels, what is the total value of all the coins in the jar? (A nickel is worth $0.05, a dime $0.10, and a quarter $0.25.)",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$7.50"
+    },
+    {
+     "id": "B",
+     "text": "$10.50"
+    },
+    {
+     "id": "C",
+     "text": "$13.50"
+    },
+    {
+     "id": "D",
+     "text": "$15.00"
+    },
+    {
+     "id": "E",
+     "text": "$22.50"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Let the counts be 4k nickels, 3k dimes, and 2k quarters. In cents, quarters are worth 50k and nickels 20k, so 30k = 450 and k = 15. The total is 20k + 30k + 50k = 100k = 1,500 cents, or $15.00. Ratios of counts must be turned into values before comparing money."
+  },
+  {
+   "id": "GMAT-Q-1067",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "Crime in our town fell after we added streetlights, so the neighboring town should add streetlights to reduce its crime.\n\nThe argument assumes that",
+   "choices": [
+    {
+     "id": "A",
+     "text": "most crimes are committed at night"
+    },
+    {
+     "id": "B",
+     "text": "the neighboring town has more crime than ours had before the streetlights"
+    },
+    {
+     "id": "C",
+     "text": "streetlights are inexpensive to install and to keep running each year"
+    },
+    {
+     "id": "D",
+     "text": "crime in our town will keep falling"
+    },
+    {
+     "id": "E",
+     "text": "streetlights would affect crime in the neighboring town as they did in ours"
+    }
+   ],
+   "answer": "E",
+   "explanation": "The recommendation carries a result from one town to another. That requires the neighboring town to be similar enough for streetlights to have the same effect."
+  },
+  {
+   "id": "GMAT-Q-2245",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "Working alone at a constant rate, Arjun completes 3/8 of a job in 6 hours. Bimala then joins him, and working together at their constant rates they finish the job in 5 more hours. How many hours would Bimala take to complete the whole job working alone?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "8"
+    },
+    {
+     "id": "B",
+     "text": "10"
+    },
+    {
+     "id": "C",
+     "text": "12"
+    },
+    {
+     "id": "D",
+     "text": "16"
+    },
+    {
+     "id": "E",
+     "text": "80"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Arjun's rate is (3/8)/6 = 1/16 job per hour. Together they do the remaining 5/8 in 5 hours, so their combined rate is 1/8. Bimala's rate is 1/8 - 1/16 = 1/16, so she alone needs 16 hours."
+  },
+  {
+   "id": "GMAT-Q-2216",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "At an animal shelter, 3/5 of the animals are dogs and the rest are cats. Of the dogs, 70 percent have been vaccinated, and of the cats, 55 percent have not been vaccinated. If the shelter has 36 more vaccinated dogs than vaccinated cats, how many animals are at the shelter?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "90"
+    },
+    {
+     "id": "B",
+     "text": "144"
+    },
+    {
+     "id": "C",
+     "text": "150"
+    },
+    {
+     "id": "D",
+     "text": "180"
+    },
+    {
+     "id": "E",
+     "text": "240"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Let the total be T. Vaccinated dogs = 0.7(0.6T) = 0.42T. Cats are 0.4T, and 45 percent of them are vaccinated, so vaccinated cats = 0.18T. Then 0.42T - 0.18T = 0.24T = 36, so T = 150. A quick grid (dogs and cats by vaccinated and not) keeps the four groups straight."
+  },
+  {
+   "id": "GMAT-Q-2545",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "The new wing of the Ravel Museum uses more electricity than the old wing does. So the claim that the new wing is more energy efficient than the old wing is false.\n\nThe reasoning is flawed because it",
+   "choices": [
+    {
+     "id": "A",
+     "text": "attacks the source of the claim rather than the claim"
+    },
+    {
+     "id": "B",
+     "text": "relies on testimony from someone without expertise"
+    },
+    {
+     "id": "C",
+     "text": "presumes the new wing cost more to build"
+    },
+    {
+     "id": "D",
+     "text": "overlooks that the new wing may be much larger"
+    },
+    {
+     "id": "E",
+     "text": "treats a single example as proof of a general rule"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Efficiency means energy used relative to what you get, such as per square meter or per visitor. A larger or busier wing can use more electricity in total while using less per unit of space. Comparing raw totals ignores that difference."
+  },
+  {
+   "id": "GMAT-Q-2050",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "If a and b are positive numbers such that a + b = 30 and 1/a + 1/b = 1/6, what is the value of ab?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "5"
+    },
+    {
+     "id": "B",
+     "text": "6"
+    },
+    {
+     "id": "C",
+     "text": "36"
+    },
+    {
+     "id": "D",
+     "text": "180"
+    },
+    {
+     "id": "E",
+     "text": "900"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Combine the fractions: 1/a + 1/b = (a + b)/(ab). So 30/(ab) = 1/6, and ab = 180. Writing the sum of reciprocals over a common denominator turns it into the sum and product of the numbers."
+  },
+  {
+   "id": "GMAT-Q-2015",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "The ratio of a to b is 3 to 4. If 10 is added to each of a and b, the ratio of the new numbers is 5 to 6. What is the value of a + b?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "15"
+    },
+    {
+     "id": "B",
+     "text": "20"
+    },
+    {
+     "id": "C",
+     "text": "25"
+    },
+    {
+     "id": "D",
+     "text": "30"
+    },
+    {
+     "id": "E",
+     "text": "35"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Write a = 3k and b = 4k. Then (3k + 10)/(4k + 10) = 5/6, so 18k + 60 = 20k + 50 and k = 5. Thus a = 15, b = 20, and a + b = 35. Check: 25/30 = 5/6."
+  },
+  {
+   "id": "GMAT-Q-1065",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "Our competitor cut prices and gained customers, so if we cut our prices, we will gain customers too.\n\nThe argument assumes that",
+   "choices": [
+    {
+     "id": "A",
+     "text": "price is the only factor customers consider"
+    },
+    {
+     "id": "B",
+     "text": "our customers and prospects will respond to a price cut as the competitor's did"
+    },
+    {
+     "id": "C",
+     "text": "our prices are currently higher than the competitor's were before it cut them"
+    },
+    {
+     "id": "D",
+     "text": "the competitor lost money on its price cut during the months that followed"
+    },
+    {
+     "id": "E",
+     "text": "the competitor will not raise its prices again in the coming year"
+    }
+   ],
+   "answer": "B",
+   "explanation": "The argument reasons by analogy from the competitor's experience. It needs the two situations to be similar in the relevant way: how buyers react to lower prices."
+  },
+  {
+   "id": "GMAT-Q-2247",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "A 12-liter batch of a fruit drink is 25 percent juice. How many liters of pure juice must be added to make a drink that is 40 percent juice?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1.8"
+    },
+    {
+     "id": "B",
+     "text": "3"
+    },
+    {
+     "id": "C",
+     "text": "4.5"
+    },
+    {
+     "id": "D",
+     "text": "4.8"
+    },
+    {
+     "id": "E",
+     "text": "7.2"
+    }
+   ],
+   "answer": "B",
+   "explanation": "The batch has 0.25 x 12 = 3 L of juice. Adding x liters of juice: (3 + x)/(12 + x) = 0.4, so 3 + x = 4.8 + 0.4x, and 0.6x = 1.8, giving x = 3. Check: 6 L of juice in 15 L is 40 percent. Track the non-juice part as a shortcut: 9 L must be 60 percent of the new total, so the total is 15 L."
+  },
+  {
+   "id": "GMAT-Q-2218",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "A gallery will hang 6 different prints in a row. Two of the prints are by the same artist and must hang next to each other. In how many different orders can the 6 prints be hung?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "240"
+    },
+    {
+     "id": "B",
+     "text": "360"
+    },
+    {
+     "id": "C",
+     "text": "480"
+    },
+    {
+     "id": "D",
+     "text": "720"
+    },
+    {
+     "id": "E",
+     "text": "1,440"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Glue the two prints into one block: now 5 items can be ordered in 5! = 120 ways. Inside the block the two prints can be in 2 orders, so the total is 120 x 2 = 240."
+  },
+  {
+   "id": "GMAT-Q-2546",
+   "section": "Verbal Reasoning",
+   "topic": "Critical Reasoning",
+   "stem": "Rhee Electronics' share of the national laptop market rose from 10 percent to 12 percent last year, so the number of laptops Rhee sold must have increased.\n\nThe reasoning is flawed because it",
+   "choices": [
+    {
+     "id": "A",
+     "text": "fails to consider that the market as a whole may have shrunk"
+    },
+    {
+     "id": "B",
+     "text": "assumes that Rhee's laptops cost more than its rivals' laptops"
+    },
+    {
+     "id": "C",
+     "text": "draws a conclusion about all firms from data on one firm"
+    },
+    {
+     "id": "D",
+     "text": "takes for granted that Rhee's profits rose along with its sales"
+    },
+    {
+     "id": "E",
+     "text": "relies on figures that refer to two different countries"
+    }
+   ],
+   "answer": "A",
+   "explanation": "A share is a fraction of a total. If the whole market shrank by enough, a larger share could still mean fewer laptops sold; for example, 12 percent of 800,000 is fewer than 10 percent of 1,000,000. The argument ignores that possibility."
+  }
+ ]
+}

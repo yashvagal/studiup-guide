@@ -1,0 +1,3128 @@
+{
+ "exam": "mcat",
+ "source": "studiup-app supabase/seed/mcat.json (read-only export)",
+ "exported_at": "2026-12-05",
+ "filter": "single choice, no passage or figure, difficulty 2-4, short stems",
+ "items": [
+  {
+   "id": "MCAT-Q-3302",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Amino Acids and Proteins (1A)",
+   "stem": "What is the approximate net charge of the tetrapeptide His-Glu-Lys-Asp at pH 7.4?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "-2"
+    },
+    {
+     "id": "B",
+     "text": "-1"
+    },
+    {
+     "id": "C",
+     "text": "0"
+    },
+    {
+     "id": "D",
+     "text": "+1"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Count every ionizable group at pH 7.4: the free N-terminal amino group (+1), His side chain (pKa about 6, so mostly neutral, 0), Glu side chain (-1), Lys side chain (+1), Asp side chain (-1) and the free C-terminal carboxylate (-1). The sum is +1 + 0 - 1 + 1 - 1 - 1 = -1. Remember that the termini count once each and internal backbone groups are tied up in peptide bonds."
+  },
+  {
+   "id": "MCAT-Q-3127",
+   "section": "Chemical and Physical Foundations of Biological Systems",
+   "topic": "Biochemistry",
+   "stem": "In a soluble globular protein, a leucine buried deep in the hydrophobic core is replaced. Which substitution would most likely destabilize the folded protein the most?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Isoleucine"
+    },
+    {
+     "id": "B",
+     "text": "Aspartate"
+    },
+    {
+     "id": "C",
+     "text": "Methionine"
+    },
+    {
+     "id": "D",
+     "text": "Valine"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Folding of globular proteins is driven largely by the hydrophobic effect: burying nonpolar side chains frees ordered water. An aspartate side chain is charged at physiological pH; burying it in a nonpolar core means stripping its water shell with no compensating interactions, which costs far more energy than a small packing defect. That large penalty makes the charged substitution the most destabilizing."
+  },
+  {
+   "id": "MCAT-Q-1019",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Bioenergetics and Metabolism (1D)",
+   "stem": "Using 2.5 ATP per NADH and 1.5 ATP per FADH2, how many ATP equivalents are made when one acetyl-CoA is fully oxidized through the TCA cycle and oxidative phosphorylation?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "9"
+    },
+    {
+     "id": "B",
+     "text": "10"
+    },
+    {
+     "id": "C",
+     "text": "12"
+    },
+    {
+     "id": "D",
+     "text": "12.5"
+    }
+   ],
+   "answer": "B",
+   "explanation": "One turn of the TCA cycle yields 3 NADH, 1 FADH2, and 1 GTP. With the stated values, 3(2.5) + 1(1.5) + 1 = 7.5 + 1.5 + 1 = 10 ATP equivalents."
+  },
+  {
+   "id": "MCAT-Q-3417",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Cell Biology (2A/2C)",
+   "stem": "Uptake of compound X into cultured cells follows its concentration gradient, levels off at high X concentrations and is reduced by a structurally similar compound. Depleting cellular ATP has no effect. X most likely enters by:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "facilitated diffusion through a carrier."
+    },
+    {
+     "id": "B",
+     "text": "simple diffusion across the lipid bilayer."
+    },
+    {
+     "id": "C",
+     "text": "primary active transport by an ATPase."
+    },
+    {
+     "id": "D",
+     "text": "secondary active transport with Na+."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Three clues point to a carrier protein: saturation (a limited number of transporters), competition by a similar molecule (a specific binding site), and movement down the gradient with no need for ATP (passive). Together these define facilitated diffusion, as with the GLUT glucose transporters."
+  },
+  {
+   "id": "MCAT-Q-3615",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Cognition, Language, and Consciousness",
+   "stem": "In a sleep lab, a volunteer shows fast, low-amplitude EEG activity resembling wakefulness, darting eye movements and near-total loss of skeletal muscle tone. She is most likely in:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "stage 1 (N1) sleep"
+    },
+    {
+     "id": "B",
+     "text": "stage 3 (N3) sleep"
+    },
+    {
+     "id": "C",
+     "text": "relaxed wakefulness"
+    },
+    {
+     "id": "D",
+     "text": "REM sleep"
+    }
+   ],
+   "answer": "D",
+   "explanation": "REM sleep is called paradoxical sleep because its EEG resembles an awake brain while the body is largely paralyzed. Rapid eye movements and loss of muscle tone (atonia) together identify REM, the stage most associated with vivid dreaming."
+  },
+  {
+   "id": "MCAT-Q-3804",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Demographics",
+   "stem": "In high-income countries, replacement-level fertility is usually given as about 2.1 children per woman rather than exactly 2.0. Which factor best explains the extra 0.1?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Immigrants arrive as adults, so births must also replace them."
+    },
+    {
+     "id": "B",
+     "text": "Rising life expectancy means each generation must be larger."
+    },
+    {
+     "id": "C",
+     "text": "Some twins are born, which raises the births per pregnancy."
+    },
+    {
+     "id": "D",
+     "text": "Some girls die young, and more boys than girls are born."
+    }
+   ],
+   "answer": "D",
+   "explanation": "To replace herself, each woman must, on average, have one daughter who survives to childbearing age. Because slightly more boys than girls are born (about 105 per 100) and some girls die before adulthood, the average must be a little above 2.0. Where child mortality is high, replacement fertility is well above 2.1."
+  },
+  {
+   "id": "MCAT-Q-3624",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Emotion, Stress, and Motivation",
+   "stem": "A blue light is repeatedly paired with a loud horn. Patient R, with damage to both amygdalae, can state that the light predicts the horn but shows no skin-conductance response to the light. Patient H, with damage to both hippocampi, shows a strong skin-conductance response to the light but cannot state the pairing. These results suggest that:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the hippocampus supports the conditioned fear response, while the amygdala supports conscious knowledge of the pairing"
+    },
+    {
+     "id": "B",
+     "text": "both structures are required for the conditioned fear response, but neither is needed for knowledge of the pairing"
+    },
+    {
+     "id": "C",
+     "text": "the amygdala stores both the conditioned fear response and the conscious knowledge of the pairing"
+    },
+    {
+     "id": "D",
+     "text": "the amygdala supports the conditioned fear response, while the hippocampus supports conscious knowledge of the pairing"
+    }
+   ],
+   "answer": "D",
+   "explanation": "This is a double dissociation. Losing the amygdala removed the bodily fear response while leaving explicit knowledge intact, and losing the hippocampus did the reverse. So the amygdala is critical for emotional (conditioned) responses, and the hippocampus is critical for forming declarative memories of what happened."
+  },
+  {
+   "id": "MCAT-Q-3308",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Enzymes and Kinetics (1A)",
+   "stem": "For an enzyme that follows Michaelis-Menten kinetics, what is the initial velocity, as a percentage of Vmax, when [S] = Km/4?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "12.5%"
+    },
+    {
+     "id": "B",
+     "text": "20%"
+    },
+    {
+     "id": "C",
+     "text": "25%"
+    },
+    {
+     "id": "D",
+     "text": "80%"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Use v = Vmax[S]/(Km + [S]). With [S] = Km/4, v/Vmax = (Km/4)/(Km + Km/4) = (1/4)/(5/4) = 1/5 = 20%. At low substrate, rate is roughly but not exactly proportional to [S], so it is less than the 25% a straight-line guess would give."
+  },
+  {
+   "id": "MCAT-Q-3003",
+   "section": "Chemical and Physical Foundations of Biological Systems",
+   "topic": "General Chemistry",
+   "stem": "Which of the following ions is diamagnetic in its ground state? (Atomic numbers: Mn 25, Fe 26, Cu 29, Zn 30)",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Zn2+"
+    },
+    {
+     "id": "B",
+     "text": "Cu2+"
+    },
+    {
+     "id": "C",
+     "text": "Fe2+"
+    },
+    {
+     "id": "D",
+     "text": "Mn2+"
+    }
+   ],
+   "answer": "A",
+   "explanation": "A diamagnetic species has no unpaired electrons. Transition metals lose their 4s electrons before their 3d electrons when they form cations. Zn2+ is [Ar]3d10, a completely filled d subshell with every electron paired, so it is diamagnetic. Cu2+ (3d9), Fe2+ (3d6) and Mn2+ (3d5) have 1, 4 and 5 unpaired electrons, so they are paramagnetic."
+  },
+  {
+   "id": "MCAT-Q-1033",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Genetics and Evolution (1C)",
+   "stem": "In a population in Hardy-Weinberg equilibrium, 8% of males show an X-linked recessive trait. What fraction of females are expected to show the trait?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "0.0064"
+    },
+    {
+     "id": "B",
+     "text": "0.04"
+    },
+    {
+     "id": "C",
+     "text": "0.08"
+    },
+    {
+     "id": "D",
+     "text": "0.1472"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Males have one X, so the fraction of affected males equals the allele frequency: q = 0.08. Females need two copies, so affected females = q^2 = 0.08^2 = 0.0064. This is why X-linked recessive traits are far more common in males."
+  },
+  {
+   "id": "MCAT-Q-3705",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Identity and Personality",
+   "stem": "A psychoanalytic therapist describes a client as stingy, rigidly orderly and preoccupied with control. According to Freud, these traits most likely reflect fixation at which psychosexual stage?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Anal"
+    },
+    {
+     "id": "B",
+     "text": "Oral"
+    },
+    {
+     "id": "C",
+     "text": "Phallic"
+    },
+    {
+     "id": "D",
+     "text": "Genital"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Freud held that unresolved conflict at a psychosexual stage leaves a lasting fixation. Conflict over toilet training in the anal stage was said to produce an anal-retentive character: orderly, stingy and controlling. Matching the cluster of traits to the conflict of each stage is the key move."
+  },
+  {
+   "id": "MCAT-Q-3633",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Learning and Memory",
+   "stem": "Each time a teenager breaks curfew, his parents take away his car keys for the weekend, and he breaks curfew less often afterward. This is an example of:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "negative reinforcement"
+    },
+    {
+     "id": "B",
+     "text": "negative punishment"
+    },
+    {
+     "id": "C",
+     "text": "positive punishment"
+    },
+    {
+     "id": "D",
+     "text": "extinction"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Punishment decreases a behavior, and 'negative' means something is removed. Taking away a desired privilege (the car keys) to reduce curfew-breaking is negative punishment."
+  },
+  {
+   "id": "MCAT-Q-3503",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Microbiology (2B)",
+   "stem": "Purified genomic RNA from a virus, with no viral proteins, is injected into a susceptible host cell. Hours later, the cell releases new infectious virions. The genome of this virus is most likely:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "negative-sense single-stranded RNA, copied into mRNA by host RNA polymerase"
+    },
+    {
+     "id": "B",
+     "text": "positive-sense single-stranded RNA, translated directly by host ribosomes"
+    },
+    {
+     "id": "C",
+     "text": "double-stranded RNA, transcribed into mRNA by host RNA polymerase II"
+    },
+    {
+     "id": "D",
+     "text": "positive-sense single-stranded RNA, copied into DNA by host enzymes"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Host cells have no enzyme that copies RNA into RNA, so a naked viral RNA can start an infection only if host ribosomes can read it directly. Positive-sense RNA works as mRNA: it is translated into viral proteins, including the viral RNA-dependent RNA polymerase, which then copies the genome. Negative-sense and double-stranded RNA viruses must carry their own polymerase inside the virion, so their RNA alone is not infectious."
+  },
+  {
+   "id": "MCAT-Q-1027",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Molecular Biology (1B)",
+   "stem": "Counting tRNA charging and elongation, how many high-energy phosphate bonds are consumed for each peptide bond formed during translation?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1"
+    },
+    {
+     "id": "B",
+     "text": "2"
+    },
+    {
+     "id": "C",
+     "text": "3"
+    },
+    {
+     "id": "D",
+     "text": "4"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Charging a tRNA converts ATP to AMP + PPi, and PPi hydrolysis makes the step irreversible, so two high-energy bonds are spent. Elongation then uses one GTP to deliver the aminoacyl-tRNA to the A site and one GTP to translocate the ribosome. The total is 2 + 1 + 1 = 4 per peptide bond."
+  },
+  {
+   "id": "MCAT-Q-3511",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Nervous and Endocrine Systems (3A)",
+   "stem": "In an experimental animal, the dorsal roots of the spinal nerves serving one hind limb are cut, and the ventral roots are left intact. What is the most likely result in that limb?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Loss of voluntary movement, with sensation and the knee-jerk reflex preserved"
+    },
+    {
+     "id": "B",
+     "text": "Loss of sensation only, with the knee-jerk reflex carried by spinal interneurons"
+    },
+    {
+     "id": "C",
+     "text": "Loss of sensation and of the knee-jerk reflex, with voluntary movement still possible"
+    },
+    {
+     "id": "D",
+     "text": "Loss of all movement and sensation, because motor axons also run in the dorsal roots"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Dorsal roots carry sensory (afferent) axons into the cord, and ventral roots carry motor (efferent) axons out. The knee-jerk is a monosynaptic stretch reflex: a muscle spindle afferent enters through the dorsal root and synapses on a motor neuron. Cutting the dorsal roots removes sensation and the reflex's input, but motor neurons and their ventral root axons can still be driven by the brain, so the limb can still be moved."
+  },
+  {
+   "id": "MCAT-Q-3515",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Organ Systems (3B)",
+   "stem": "An infant born at 27 weeks of gestation has collapsing alveoli and labored breathing. A lack of pulmonary surfactant causes this mainly because surfactant normally:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "raises alveolar surface tension, which helps alveoli recoil during expiration"
+    },
+    {
+     "id": "B",
+     "text": "lowers alveolar surface tension, which keeps small alveoli from collapsing"
+    },
+    {
+     "id": "C",
+     "text": "thins the respiratory membrane, which speeds O2 diffusion into the blood"
+    },
+    {
+     "id": "D",
+     "text": "binds O2 in the alveoli, which increases the amount carried by hemoglobin"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Type II alveolar cells secrete surfactant, a phospholipid-protein mix that lowers the surface tension of the fluid lining the alveoli. By the law of Laplace (P = 2T/r), small alveoli with high surface tension would need very high pressure to stay open and would empty into larger ones. Surfactant production matures late in gestation, so very premature infants struggle to keep alveoli inflated."
+  },
+  {
+   "id": "MCAT-Q-3245",
+   "section": "Chemical and Physical Foundations of Biological Systems",
+   "topic": "Organic Chemistry",
+   "stem": "Pure (S)-compound Z has a specific rotation of +50 degrees. A synthetic sample of Z, measured under the same conditions, has a specific rotation of +20 degrees. What is the composition of the sample?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "40% S and 60% R"
+    },
+    {
+     "id": "B",
+     "text": "60% S and 40% R"
+    },
+    {
+     "id": "C",
+     "text": "70% S and 30% R"
+    },
+    {
+     "id": "D",
+     "text": "80% S and 20% R"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Enantiomeric excess equals observed rotation divided by the rotation of the pure enantiomer: 20/50 = 40%. The excess S is 40%, and the remaining 60% is racemic, split 30% S and 30% R. So the sample is 40 + 30 = 70% S and 30% R."
+  },
+  {
+   "id": "MCAT-Q-3105",
+   "section": "Chemical and Physical Foundations of Biological Systems",
+   "topic": "Physics",
+   "stem": "A person holds a 5.0 kg dumbbell with the forearm horizontal. The biceps attaches 4.0 cm from the elbow and pulls straight up; the dumbbell is 32 cm from the elbow. Ignoring the forearm's weight (g = 10 m/s^2), what force does the biceps exert?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "6.3 N"
+    },
+    {
+     "id": "B",
+     "text": "50 N"
+    },
+    {
+     "id": "C",
+     "text": "350 N"
+    },
+    {
+     "id": "D",
+     "text": "400 N"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Take torques about the elbow so the unknown joint force drops out. Clockwise torque from the dumbbell = 50 N x 0.32 m = 16 N m. The biceps must supply an equal counterclockwise torque: F x 0.040 m = 16 N m, so F = 400 N. Short muscle lever arms trade force for range and speed of motion."
+  },
+  {
+   "id": "MCAT-Q-3721",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Psychological Disorders",
+   "stem": "Over two years, Kofi has had two major depressive episodes and one 4-day period of elevated mood, little need for sleep and rapid speech that friends noticed but that did not impair his work or require hospitalization. Which diagnosis is most consistent?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Bipolar I disorder"
+    },
+    {
+     "id": "B",
+     "text": "Cyclothymic disorder"
+    },
+    {
+     "id": "C",
+     "text": "Bipolar II disorder"
+    },
+    {
+     "id": "D",
+     "text": "Major depressive disorder"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Bipolar II disorder requires at least one major depressive episode and at least one hypomanic episode, with no full manic episode. Hypomania lasts at least 4 days and is noticeable to others but does not cause marked impairment or require hospitalization. Kofi's short, non-impairing high period is hypomania, so with his depressive episodes he fits bipolar II."
+  },
+  {
+   "id": "MCAT-Q-3832",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Research Methods and Statistics",
+   "stem": "A study comparing two tutoring methods reports p = 0.03 for the difference in mean exam scores. Which interpretation is correct?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "There is a 3% probability that the two tutoring methods are truly equally effective."
+    },
+    {
+     "id": "B",
+     "text": "There is a 97% probability that the same result would replicate in a new sample."
+    },
+    {
+     "id": "C",
+     "text": "The difference between the methods is large enough to matter in practice for students."
+    },
+    {
+     "id": "D",
+     "text": "If the methods worked equally well, a gap at least this large would arise by chance 3% of the time."
+    }
+   ],
+   "answer": "D",
+   "explanation": "A p-value is the probability of obtaining a result at least as extreme as the one observed if the null hypothesis were true. Here, if the two methods truly had equal effects, a difference this large or larger would show up about 3% of the time through sampling variation alone. Because 0.03 is below the usual 0.05 cutoff, the result is called statistically significant."
+  },
+  {
+   "id": "MCAT-Q-3604",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Sensation and Perception",
+   "stem": "From the top of a stadium, a spectator instantly sees the home fans as one group and the visiting fans as another because each wears a different jersey color, even though the two sets of fans are seated mixed together. This reflects the Gestalt principle of:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "proximity"
+    },
+    {
+     "id": "B",
+     "text": "closure"
+    },
+    {
+     "id": "C",
+     "text": "continuity"
+    },
+    {
+     "id": "D",
+     "text": "similarity"
+    }
+   ],
+   "answer": "D",
+   "explanation": "The Gestalt principle of similarity says we group elements that share features such as color, shape or size. The fans are grouped by jersey color even though they are physically intermixed, so similarity, not nearness, is doing the work."
+  },
+  {
+   "id": "MCAT-Q-3818",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Social Inequality",
+   "stem": "In one school district, children from high-income families are placed in advanced tracks that lead to selective universities, while low-income children are concentrated in vocational tracks. Over generations, families' class positions stay largely the same. A conflict theorist would call this:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "meritocracy."
+    },
+    {
+     "id": "B",
+     "text": "structural mobility."
+    },
+    {
+     "id": "C",
+     "text": "anomie."
+    },
+    {
+     "id": "D",
+     "text": "social reproduction."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Social reproduction is the process by which social inequality is passed from one generation to the next, often through institutions like schools that appear neutral. Tracking that sorts students along class lines and leads to class-matched outcomes keeps family positions stable. Conflict theorists emphasize that such institutions serve the interests of advantaged groups."
+  },
+  {
+   "id": "MCAT-Q-3738",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Social Psychology",
+   "stem": "Late at night, a tired viewer with little interest in mattresses buys one after an ad featuring a famous actor and upbeat music, never noticing that the ad gives no facts about the product. According to the elaboration likelihood model, he was persuaded through:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the central route, because he processed the message carefully."
+    },
+    {
+     "id": "B",
+     "text": "the peripheral route, because surface cues drove his decision."
+    },
+    {
+     "id": "C",
+     "text": "the central route, because the actor was a credible expert."
+    },
+    {
+     "id": "D",
+     "text": "the peripheral route, because he had strong prior views on mattresses."
+    }
+   ],
+   "answer": "B",
+   "explanation": "The elaboration likelihood model says people process messages through the central route when they are motivated and able to think carefully, and through the peripheral route when they are not. A tired, uninterested viewer has low motivation and ability, so cues such as a famous face and music, rather than argument quality, drive the decision."
+  },
+  {
+   "id": "MCAT-Q-3759",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Social Structure and Culture",
+   "stem": "A worker with influenza stays home, is excused from his job duties and visits a doctor to get better. In Talcott Parsons's model of the sick role, which expectation applies to him?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "He is held responsible for having caused his own illness."
+    },
+    {
+     "id": "B",
+     "text": "He must try to get well and seek competent medical help."
+    },
+    {
+     "id": "C",
+     "text": "He may keep his exemption from normal duties indefinitely."
+    },
+    {
+     "id": "D",
+     "text": "He must hide his illness so that others are not alarmed."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Parsons described the sick role as having two rights and two obligations. The sick person is exempt from normal duties and is not blamed for the illness, but must want to get well and must seek technically competent help. The role lets society tolerate illness while limiting it as a form of deviance."
+  },
+  {
+   "id": "MCAT-Q-3303",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Amino Acids and Proteins (1A)",
+   "stem": "Placing a proline residue in the middle of an alpha helix usually breaks or kinks the helix. Which property of proline best explains this?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Its side chain is positively charged and repels the helix dipole."
+    },
+    {
+     "id": "B",
+     "text": "Its bulky aromatic ring is too large to fit inside the helix."
+    },
+    {
+     "id": "C",
+     "text": "It forms a disulfide bond that pulls the chain out of the helix."
+    },
+    {
+     "id": "D",
+     "text": "Its backbone N lacks an H to donate, and its ring locks phi."
+    }
+   ],
+   "answer": "D",
+   "explanation": "An alpha helix is held together by hydrogen bonds from each backbone N-H to the C=O four residues earlier. Proline's side chain loops back and bonds to its own backbone nitrogen, so that nitrogen has no hydrogen to donate, and the ring fixes the phi angle near a value that does not fit smoothly into the helix. Both effects break the regular hydrogen-bonding pattern, which is why proline is a classic helix breaker (and is often found in turns)."
+  },
+  {
+   "id": "MCAT-Q-3128",
+   "section": "Chemical and Physical Foundations of Biological Systems",
+   "topic": "Biochemistry",
+   "stem": "A mixture of three native, globular proteins with masses of 25 kDa, 66 kDa and 150 kDa is separated on a size-exclusion (gel filtration) column. In what order do they elute?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "150 kDa, then 66 kDa, then 25 kDa"
+    },
+    {
+     "id": "B",
+     "text": "25 kDa, then 66 kDa, then 150 kDa"
+    },
+    {
+     "id": "C",
+     "text": "66 kDa, then 25 kDa, then 150 kDa"
+    },
+    {
+     "id": "D",
+     "text": "All three together, since none binds the beads"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Size-exclusion beads contain pores. Small proteins enter the pores and wander through a larger volume, so they take longer to leave the column; large proteins are excluded and pass straight through. The largest protein therefore elutes first and the smallest last."
+  },
+  {
+   "id": "MCAT-Q-1018",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Bioenergetics and Metabolism (1D)",
+   "stem": "In a well-fed liver cell actively making fatty acids, what keeps the newly made fatty acids from immediately entering mitochondria for β-oxidation?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Citrate inhibits acetyl-CoA carboxylase"
+    },
+    {
+     "id": "B",
+     "text": "Acetyl-CoA inhibits hormone-sensitive lipase inside the mitochondria"
+    },
+    {
+     "id": "C",
+     "text": "Malonyl-CoA inhibits carnitine palmitoyltransferase I (CPT-I)"
+    },
+    {
+     "id": "D",
+     "text": "Insulin binds and blocks the β-oxidation enzymes in the matrix"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Malonyl-CoA, made by acetyl-CoA carboxylase as the first committed intermediate of fatty acid synthesis, inhibits CPT-I on the outer mitochondrial membrane. CPT-I attaches fatty acyl groups to carnitine for transport into the matrix, so blocking it keeps synthesis and oxidation from running at the same time. In the fasted state, acetyl-CoA carboxylase is turned off, malonyl-CoA falls, and β-oxidation resumes."
+  },
+  {
+   "id": "MCAT-Q-3416",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Cell Biology (2A/2C)",
+   "stem": "A child's cells cannot shorten very-long-chain fatty acids (more than 22 carbons), and these fatty acids build up in the brain and adrenal glands. Which organelle is most likely not working normally?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Mitochondrion"
+    },
+    {
+     "id": "B",
+     "text": "Lysosome"
+    },
+    {
+     "id": "C",
+     "text": "Peroxisome"
+    },
+    {
+     "id": "D",
+     "text": "Smooth endoplasmic reticulum"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Very-long-chain fatty acids are first shortened by beta-oxidation in peroxisomes, because the mitochondrial enzymes do not handle them well. Peroxisomal oxidation passes electrons to O2, making H2O2, which catalase then breaks down. Defects in peroxisome assembly or in the peroxisomal fatty acid transporter cause these fatty acids to accumulate."
+  },
+  {
+   "id": "MCAT-Q-3616",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Cognition, Language, and Consciousness",
+   "stem": "Alcohol and benzodiazepines both enhance the effect of GABA at GABA-A receptors. A physician warns a patient taking a benzodiazepine for anxiety not to drink alcohol. The main reason is that the combination is most likely to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "block GABA receptors entirely, producing seizures within a few hours"
+    },
+    {
+     "id": "B",
+     "text": "add to each other's depressant effects, dangerously slowing breathing"
+    },
+    {
+     "id": "C",
+     "text": "raise dopamine release enough to trigger hallucinations and paranoia"
+    },
+    {
+     "id": "D",
+     "text": "cancel out both drugs, since they compete for the same binding site"
+    }
+   ],
+   "answer": "B",
+   "explanation": "GABA is the main inhibitory neurotransmitter, and both drugs are depressants that increase GABA-A receptor activity. Taken together, their effects add up and can suppress the brainstem centers that control breathing. This is why mixing depressants is a leading cause of overdose."
+  },
+  {
+   "id": "MCAT-Q-3803",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Demographics",
+   "stem": "In one year, a region of 2,500,000 people records 40,000 births, 15,000 deaths, 10,000 immigrants and 5,000 emigrants. What is its rate of natural increase?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "0.6%"
+    },
+    {
+     "id": "B",
+     "text": "1.0%"
+    },
+    {
+     "id": "C",
+     "text": "1.2%"
+    },
+    {
+     "id": "D",
+     "text": "1.6%"
+    }
+   ],
+   "answer": "B",
+   "explanation": "The rate of natural increase counts only births minus deaths, ignoring migration. Here (40,000 - 15,000)/2,500,000 = 25,000/2,500,000 = 0.010, or 1.0% per year (10 per 1,000). Including net migration of +5,000 would give the total growth rate of 1.2%, which is a different measure."
+  },
+  {
+   "id": "MCAT-Q-3623",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Emotion, Stress, and Motivation",
+   "stem": "Members of an isolated mountain community with no exposure to film or television correctly match photos of foreign faces showing fear, disgust and happiness to short stories describing those emotions. This finding most directly supports the view that:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "emotional expressions are learned mainly through cultural display rules"
+    },
+    {
+     "id": "B",
+     "text": "people feel an emotion only after they label their bodily arousal"
+    },
+    {
+     "id": "C",
+     "text": "facial expressions cause emotions rather than simply reflecting them"
+    },
+    {
+     "id": "D",
+     "text": "some basic emotional expressions are universal and biologically rooted"
+    }
+   ],
+   "answer": "D",
+   "explanation": "If people with no exposure to another culture's media still recognize that culture's facial expressions, those expressions are unlikely to be learned from shared media. This supports the idea, associated with Darwin and later Ekman, that a set of basic emotional expressions is universal and has an evolutionary basis."
+  },
+  {
+   "id": "MCAT-Q-1010",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Enzymes and Kinetics (1A)",
+   "stem": "An enzyme acts on substrate X (kcat = 200 s^-1, Km = 10 μM) and substrate Y (kcat = 50 s^-1, Km = 1 μM). If both are present at the same concentration, far below either Km, which is converted faster, and by how much?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Y, about 2.5 times faster"
+    },
+    {
+     "id": "B",
+     "text": "X, about 4 times faster"
+    },
+    {
+     "id": "C",
+     "text": "Y, about 10 times faster"
+    },
+    {
+     "id": "D",
+     "text": "Both at the same rate, because their concentrations are equal"
+    }
+   ],
+   "answer": "A",
+   "explanation": "When [S] is much less than Km, v is approximately (kcat/Km)[E][S], so the specificity constant kcat/Km decides which substrate is converted faster. For X, 200/10 = 20 μM^-1 s^-1; for Y, 50/1 = 50 μM^-1 s^-1. Y is processed 50/20 = 2.5 times faster."
+  },
+  {
+   "id": "MCAT-Q-3002",
+   "section": "Chemical and Physical Foundations of Biological Systems",
+   "topic": "General Chemistry",
+   "stem": "Which of the following ions has the largest radius?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Ca2+"
+    },
+    {
+     "id": "B",
+     "text": "K+"
+    },
+    {
+     "id": "C",
+     "text": "Cl-"
+    },
+    {
+     "id": "D",
+     "text": "S2-"
+    }
+   ],
+   "answer": "D",
+   "explanation": "All four ions are isoelectronic with argon (18 electrons), so the difference in size comes from nuclear charge. S2- has only 16 protons pulling on 18 electrons, so each electron feels the weakest effective nuclear charge and the electron cloud is largest. Radius decreases as proton number rises: S2- > Cl- > K+ > Ca2+."
+  },
+  {
+   "id": "MCAT-Q-1034",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Genetics and Evolution (1C)",
+   "stem": "During spermatogenesis, the sister chromatids of one chromosome fail to separate in one of the two cells in meiosis II; all other divisions are normal. Of the four resulting sperm, how many are aneuploid for that chromosome?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Two: one with an extra copy and one missing the chromosome"
+    },
+    {
+     "id": "B",
+     "text": "All four"
+    },
+    {
+     "id": "C",
+     "text": "One, with an extra copy"
+    },
+    {
+     "id": "D",
+     "text": "None, because meiosis II is an equational division"
+    }
+   ],
+   "answer": "A",
+   "explanation": "After a normal meiosis I, each secondary spermatocyte holds one copy (two sister chromatids) of the chromosome. If the chromatids fail to separate in one secondary cell, its two products are n+1 and n-1, while the other secondary cell produces two normal sperm. So 2 of the 4 sperm are aneuploid."
+  },
+  {
+   "id": "MCAT-Q-3704",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Identity and Personality",
+   "stem": "During a soccer match, a 9-year-old goalkeeper anticipates what the defenders, the striker and the referee each expect of her and adjusts her play to the rules of the game as a whole. In George Herbert Mead's theory, she is showing:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the preparatory stage, in which children imitate others without understanding roles."
+    },
+    {
+     "id": "B",
+     "text": "the play stage, in which children take the role of one significant other at a time."
+    },
+    {
+     "id": "C",
+     "text": "the 'I', the spontaneous part of the self that responds to others."
+    },
+    {
+     "id": "D",
+     "text": "the game stage, in which children take into account the generalized other."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Mead described three stages in which the social self develops through role-taking. In the game stage, a child can hold the perspectives of many others at once and understands the rules that bind them, which Mead called taking the role of the generalized other. Coordinating with defenders, striker and referee within the rules of soccer is his classic example of this stage."
+  },
+  {
+   "id": "MCAT-Q-3632",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Learning and Memory",
+   "stem": "A dog has learned to salivate to a tone that was paired with food. Next, a flashing light is repeatedly presented just before the tone, and no food is ever given with the light. The dog begins to salivate to the light. This is an example of:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "stimulus generalization"
+    },
+    {
+     "id": "B",
+     "text": "spontaneous recovery"
+    },
+    {
+     "id": "C",
+     "text": "operant shaping"
+    },
+    {
+     "id": "D",
+     "text": "second-order conditioning"
+    }
+   ],
+   "answer": "D",
+   "explanation": "In second-order (higher-order) conditioning, an established conditioned stimulus (the tone) acts like an unconditioned stimulus for a new neutral stimulus (the light). The light gains the power to cause salivation even though it was never paired with food."
+  },
+  {
+   "id": "MCAT-Q-3504",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Microbiology (2B)",
+   "stem": "An antibiotic that binds the large subunit of bacterial ribosomes can, at high doses, cause a reversible fall in red blood cell production, and the patients' marrow cells show defects in mitochondrial protein synthesis. Which explanation best accounts for this side effect?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Mitochondrial ribosomes resemble bacterial ones, reflecting the endosymbiotic origin of mitochondria."
+    },
+    {
+     "id": "B",
+     "text": "Cytosolic 80S ribosomes contain a large subunit identical to the bacterial large subunit."
+    },
+    {
+     "id": "C",
+     "text": "The drug blocks mitochondrial DNA replication, since mitochondrial DNA is circular like bacterial DNA."
+    },
+    {
+     "id": "D",
+     "text": "Red blood cell precursors lack nuclei, so they make all their proteins on mitochondrial ribosomes."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Antibiotics that target 70S ribosomes are selective because human cytosolic ribosomes are 80S and structurally different. Mitochondria, however, descend from endosymbiotic bacteria and still carry their own small, bacteria-like ribosomes that make several respiratory chain subunits. High drug levels can block mitochondrial translation, which hits rapidly dividing marrow precursors hardest. The clue in the stem is that the defect is in mitochondrial protein synthesis, not DNA."
+  },
+  {
+   "id": "MCAT-Q-3314",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Molecular Biology (1B)",
+   "stem": "In eukaryotic cells, which enzyme transcribes the large precursor that is processed into 18S, 5.8S and 28S rRNA in the nucleolus?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "RNA polymerase II"
+    },
+    {
+     "id": "B",
+     "text": "RNA polymerase III"
+    },
+    {
+     "id": "C",
+     "text": "DNA primase"
+    },
+    {
+     "id": "D",
+     "text": "RNA polymerase I"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Eukaryotes divide transcription among three nuclear RNA polymerases. RNA polymerase I works in the nucleolus and makes the large rRNA precursor; RNA polymerase II makes pre-mRNA and most snRNAs and miRNAs; RNA polymerase III makes tRNA and 5S rRNA."
+  },
+  {
+   "id": "MCAT-Q-3509",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Nervous and Endocrine Systems (3A)",
+   "stem": "A toxin inhibits acetylcholinesterase at the neuromuscular junction. Right after a single motor neuron action potential, how does the motor end plate respond compared with normal?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Less acetylcholine is released from the terminal, so the end-plate potential is smaller."
+    },
+    {
+     "id": "B",
+     "text": "Acetylcholine stays in the cleft longer, so end-plate depolarization lasts longer."
+    },
+    {
+     "id": "C",
+     "text": "Acetylcholine receptors are blocked, so no end-plate potential forms."
+    },
+    {
+     "id": "D",
+     "text": "Acetylcholine is taken back up faster, so the end-plate potential is brief."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Acetylcholinesterase in the synaptic cleft normally ends the signal within milliseconds by hydrolyzing acetylcholine into acetate and choline. If the enzyme is inhibited, the transmitter lingers, keeps opening nicotinic receptors and prolongs the end-plate depolarization. Ending a signal is just as important as starting it, which is why these inhibitors can cause twitching and then paralysis."
+  },
+  {
+   "id": "MCAT-Q-3516",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Organ Systems (3B)",
+   "stem": "During a panic attack, a person breathes rapidly and deeply for several minutes. Which change in arterial blood is expected?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "PCO2 increases and pH decreases"
+    },
+    {
+     "id": "B",
+     "text": "PCO2 decreases and pH decreases"
+    },
+    {
+     "id": "C",
+     "text": "PCO2 increases and pH increases"
+    },
+    {
+     "id": "D",
+     "text": "PCO2 decreases and pH increases"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Hyperventilation removes CO2 faster than the body makes it, so arterial PCO2 falls. The equilibrium CO2 + H2O <-> H2CO3 <-> H+ + HCO3- shifts left, consuming H+, so pH rises. The result is respiratory alkalosis, which can cause tingling and lightheadedness."
+  },
+  {
+   "id": "MCAT-Q-3246",
+   "section": "Chemical and Physical Foundations of Biological Systems",
+   "topic": "Organic Chemistry",
+   "stem": "How are (2R,3S)-2-bromo-3-chloropentane and (2S,3S)-2-bromo-3-chloropentane related?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "They are enantiomers."
+    },
+    {
+     "id": "B",
+     "text": "They are diastereomers."
+    },
+    {
+     "id": "C",
+     "text": "They are the same compound."
+    },
+    {
+     "id": "D",
+     "text": "They are constitutional isomers."
+    }
+   ],
+   "answer": "B",
+   "explanation": "The two molecules have the same connectivity, so they are stereoisomers. Only one of their two stereocenters differs (C-2 is R in one and S in the other, while C-3 is S in both). Stereoisomers that are not mirror images are diastereomers; enantiomers would need both centers inverted."
+  },
+  {
+   "id": "MCAT-Q-3104",
+   "section": "Chemical and Physical Foundations of Biological Systems",
+   "topic": "Physics",
+   "stem": "A satellite orbits at an altitude equal to one Earth radius above the surface. Compared with g at Earth's surface, the gravitational acceleration at the satellite's location is:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "one-fourth as large."
+    },
+    {
+     "id": "B",
+     "text": "one-half as large."
+    },
+    {
+     "id": "C",
+     "text": "the same, because the mass of Earth is unchanged."
+    },
+    {
+     "id": "D",
+     "text": "zero, because orbiting objects are weightless."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Gravitational acceleration is g = GM/r^2, where r is measured from Earth's center. An altitude of one Earth radius puts the satellite at r = 2R, so g falls by a factor of 2^2 = 4. Gravity is what keeps the satellite in orbit, so it cannot be zero."
+  },
+  {
+   "id": "MCAT-Q-3722",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Psychological Disorders",
+   "stem": "A man is found working at a diner in a distant city under a new name, with no memory of his former life or of how he got there. Tests show no injury, illness or substance use. This presentation best fits:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "dissociative identity disorder."
+    },
+    {
+     "id": "B",
+     "text": "depersonalization/derealization disorder."
+    },
+    {
+     "id": "C",
+     "text": "a major neurocognitive disorder."
+    },
+    {
+     "id": "D",
+     "text": "dissociative amnesia with dissociative fugue."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Dissociative amnesia is an inability to recall important personal information, usually after stress, that is not due to a medical cause. When it comes with sudden, purposeful travel and confusion about identity, it is specified as dissociative fugue. Traveling far away and starting over under a new name is the classic picture."
+  },
+  {
+   "id": "MCAT-Q-3831",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Research Methods and Statistics",
+   "stem": "To estimate vaccine attitudes among a city's adults, researchers divide residents by neighborhood and then randomly select residents from every neighborhood in proportion to its share of the city's population. This method is:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "cluster sampling."
+    },
+    {
+     "id": "B",
+     "text": "convenience sampling."
+    },
+    {
+     "id": "C",
+     "text": "stratified random sampling."
+    },
+    {
+     "id": "D",
+     "text": "snowball sampling."
+    }
+   ],
+   "answer": "C",
+   "explanation": "In stratified random sampling, the population is divided into subgroups (strata) and a random sample is drawn from each one, often in proportion to each subgroup's size. This guarantees every neighborhood is represented in the right proportion. In cluster sampling, by contrast, only some groups are selected at random, and everyone, or a sample, within those groups is studied."
+  },
+  {
+   "id": "MCAT-Q-3605",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Sensation and Perception",
+   "stem": "A carpenter who lost the sight of one eye can still tell which fence posts are nearer while riding past a field: nearby posts seem to sweep past quickly, while distant posts barely move. Which depth cue is he using?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "binocular disparity"
+    },
+    {
+     "id": "B",
+     "text": "convergence"
+    },
+    {
+     "id": "C",
+     "text": "motion parallax"
+    },
+    {
+     "id": "D",
+     "text": "linear perspective"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Motion parallax is a monocular cue: as an observer moves, nearer objects appear to move faster across the visual field than farther ones. Because it needs only one eye and relative motion, it is still available to someone with vision in one eye."
+  },
+  {
+   "id": "MCAT-Q-3819",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Social Inequality",
+   "stem": "Warehouse workers with low wages and no job security oppose a tax increase on the wealthiest households because they expect to become wealthy themselves soon. Marx would most likely describe this outlook as:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "class consciousness."
+    },
+    {
+     "id": "B",
+     "text": "alienation."
+    },
+    {
+     "id": "C",
+     "text": "false consciousness."
+    },
+    {
+     "id": "D",
+     "text": "relative deprivation."
+    }
+   ],
+   "answer": "C",
+   "explanation": "For Marx, false consciousness is holding beliefs that serve the ruling class while working against one's own class interests. Workers who identify with the wealthy and oppose policies that would redistribute resources toward their own class fit this description. Class consciousness is the opposite: recognizing a shared position and acting on it collectively."
+  },
+  {
+   "id": "MCAT-Q-3737",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Social Psychology",
+   "stem": "A hospital board that prizes harmonious meetings approves a costly merger even though several members privately doubt it, and the chair brushes aside an outside consultant's warnings. Which change would most reduce this problem in the future?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Assigning one member to argue against each proposal"
+    },
+    {
+     "id": "B",
+     "text": "Requiring that every major decision be approved by a unanimous vote"
+    },
+    {
+     "id": "C",
+     "text": "Having the chair state her preferred option at the start of discussion"
+    },
+    {
+     "id": "D",
+     "text": "Limiting discussion to board members who already know one another well"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Groupthink occurs when a cohesive group values agreement so highly that members censor doubts, ignore outside warnings and create an illusion of unanimity. Remedies include an impartial leader, inviting outside experts and assigning someone to play devil's advocate. A formal devil's advocate makes dissent expected, so private doubts reach the table."
+  },
+  {
+   "id": "MCAT-Q-3760",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Social Structure and Culture",
+   "stem": "Over several decades, experiences such as childbirth, menopause and grief have increasingly come under the authority of physicians and are often managed with medical treatment. Sociologists call this trend:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the sick role."
+    },
+    {
+     "id": "B",
+     "text": "rationalization."
+    },
+    {
+     "id": "C",
+     "text": "medicalization."
+    },
+    {
+     "id": "D",
+     "text": "cultural lag."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Medicalization is the process by which conditions or life events previously treated as normal, moral or social are redefined as medical problems to be diagnosed and treated. Bringing childbirth, menopause and grief under physicians' authority is a standard example."
+  },
+  {
+   "id": "MCAT-Q-1005",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Amino Acids and Proteins (1A)",
+   "stem": "A purified protein runs as a single 150 kDa band on SDS-PAGE without reducing agent. With β-mercaptoethanol added, it gives two bands, 50 kDa and 25 kDa, in equal molar amounts. Gel filtration of the native protein gives 150 kDa. Which structure fits best?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Two 50 kDa chains and two 25 kDa chains joined by disulfide bonds"
+    },
+    {
+     "id": "B",
+     "text": "One 50 kDa chain and one 25 kDa chain held together only by noncovalent forces"
+    },
+    {
+     "id": "C",
+     "text": "Three 50 kDa chains linked by disulfide bonds"
+    },
+    {
+     "id": "D",
+     "text": "A single 150 kDa chain that β-mercaptoethanol cleaves into fragments"
+    }
+   ],
+   "answer": "A",
+   "explanation": "SDS disrupts noncovalent interactions, so a 150 kDa band without reducing agent means all the subunits are covalently linked, most likely by disulfides. Reduction breaks those disulfides and reveals the individual chains: 50 kDa and 25 kDa in equal molar amounts. Two of each gives 2(50) + 2(25) = 150 kDa, matching both the nonreducing gel and gel filtration. This is the heavy/light chain pattern of an IgG antibody."
+  },
+  {
+   "id": "MCAT-Q-3126",
+   "section": "Chemical and Physical Foundations of Biological Systems",
+   "topic": "Biochemistry",
+   "stem": "An active-site cysteine has a thiol pKa of 8.0. At pH 7.0, approximately what percentage of these cysteine side chains are in the deprotonated (thiolate) form?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1%"
+    },
+    {
+     "id": "B",
+     "text": "9%"
+    },
+    {
+     "id": "C",
+     "text": "50%"
+    },
+    {
+     "id": "D",
+     "text": "91%"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Henderson-Hasselbalch gives log([S-]/[SH]) = pH minus pKa = 7.0 - 8.0 = -1, so [S-]/[SH] = 1/10. The thiolate fraction is 1/(1 + 10) = 1/11, about 9%. Enzymes often lower a cysteine's pKa with nearby positive charges to raise this fraction, because the thiolate is the better nucleophile."
+  },
+  {
+   "id": "MCAT-Q-3409",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Bioenergetics and Metabolism (1D)",
+   "stem": "People with glucose-6-phosphate dehydrogenase (G6PD) deficiency can develop hemolysis after taking certain oxidant drugs. Their red blood cells are vulnerable mainly because they cannot make enough:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "NADPH to keep glutathione reduced."
+    },
+    {
+     "id": "B",
+     "text": "ATP to power the Na+/K+-ATPase pump."
+    },
+    {
+     "id": "C",
+     "text": "NADH for lactate dehydrogenase."
+    },
+    {
+     "id": "D",
+     "text": "ribose 5-phosphate to make DNA."
+    }
+   ],
+   "answer": "A",
+   "explanation": "G6PD catalyzes the first, rate-limiting step of the oxidative pentose phosphate pathway, which produces NADPH. In red blood cells this is the main NADPH source, and NADPH keeps glutathione in its reduced form; reduced glutathione destroys H2O2 and protects hemoglobin and the membrane. Under oxidant stress, G6PD-deficient cells run out of reduced glutathione and lyse."
+  },
+  {
+   "id": "MCAT-Q-3418",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Cell Biology (2A/2C)",
+   "stem": "In the intrinsic pathway of apoptosis, what happens next after cytochrome c is released from mitochondria into the cytosol?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "It binds the Fas death receptor at the cell surface."
+    },
+    {
+     "id": "B",
+     "text": "It binds Apaf-1, forming an apoptosome that activates caspase-9."
+    },
+    {
+     "id": "C",
+     "text": "It is degraded, releasing Bcl-2 to block further apoptosis."
+    },
+    {
+     "id": "D",
+     "text": "It moves into the nucleus and cuts chromosomal DNA directly."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Pro-apoptotic Bcl-2 family proteins such as Bax and Bak open the outer mitochondrial membrane, releasing cytochrome c. In the cytosol, cytochrome c binds Apaf-1, which assembles into the apoptosome; the apoptosome activates the initiator caspase-9, which then activates executioner caspases such as caspase-3. Executioner caspases cleave cell proteins and switch on the nuclease that fragments DNA."
+  },
+  {
+   "id": "MCAT-Q-3614",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Cognition, Language, and Consciousness",
+   "stem": "Two groups of patients read about the same knee operation. One group is told that 90% of patients are walking without pain a year later; the other is told that 10% still have pain a year later. More patients in the first group choose the operation. This difference best illustrates:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the anchoring heuristic"
+    },
+    {
+     "id": "B",
+     "text": "the framing effect"
+    },
+    {
+     "id": "C",
+     "text": "base-rate neglect"
+    },
+    {
+     "id": "D",
+     "text": "belief perseverance"
+    }
+   ],
+   "answer": "B",
+   "explanation": "The two descriptions give identical information, but one is worded as a positive outcome and the other as a negative one. A change in choices caused only by how equivalent information is presented is the framing effect."
+  },
+  {
+   "id": "MCAT-Q-3806",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Demographics",
+   "stem": "Members of a nurses' association began organizing protests only after learning that nurses in a neighboring province earned far more for the same work, even though their own pay had risen over the previous five years. Which theory best explains the timing of this movement?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Resource mobilization theory"
+    },
+    {
+     "id": "B",
+     "text": "Relative deprivation theory"
+    },
+    {
+     "id": "C",
+     "text": "Absolute deprivation theory"
+    },
+    {
+     "id": "D",
+     "text": "New social movement theory"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Relative deprivation theory holds that social movements arise when people feel they have less than a comparison group or than they believe they deserve, regardless of their absolute situation. The nurses mobilized only after learning about higher pay elsewhere, while their own pay was improving. The trigger was the comparison, which is the core of relative deprivation."
+  },
+  {
+   "id": "MCAT-Q-3625",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Emotion, Stress, and Motivation",
+   "stem": "Two nurses learn that their unit will switch to a new charting system, and both see the change as a possible threat. One then decides she has the training and support to handle it and feels little stress; the other decides she does not and feels anxious. According to Lazarus, the nurses differed in their:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "secondary appraisal"
+    },
+    {
+     "id": "B",
+     "text": "primary appraisal"
+    },
+    {
+     "id": "C",
+     "text": "alarm reaction"
+    },
+    {
+     "id": "D",
+     "text": "cognitive dissonance"
+    }
+   ],
+   "answer": "A",
+   "explanation": "In Lazarus's model, primary appraisal asks whether a situation is irrelevant, benign or threatening, and secondary appraisal asks whether one has the resources to cope with it. Both nurses made the same primary appraisal (a threat), but they reached different conclusions about their coping resources, which is secondary appraisal."
+  },
+  {
+   "id": "MCAT-Q-3309",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Enzymes and Kinetics (1A)",
+   "stem": "An uncompetitive inhibitor binds only to the enzyme-substrate complex. How does it change the apparent Km and Vmax?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Km increases; Vmax is unchanged"
+    },
+    {
+     "id": "B",
+     "text": "Km is unchanged; Vmax decreases"
+    },
+    {
+     "id": "C",
+     "text": "Km decreases; Vmax decreases"
+    },
+    {
+     "id": "D",
+     "text": "Km increases; Vmax decreases"
+    }
+   ],
+   "answer": "C",
+   "explanation": "By binding ES and forming a dead-end ESI complex, an uncompetitive inhibitor pulls the E + S to ES equilibrium toward ES, so the enzyme appears to have a higher affinity (lower apparent Km). At the same time, part of the enzyme is trapped as ESI, which cannot make product, so Vmax falls. Both fall by the same factor, which gives parallel lines on a Lineweaver-Burk plot."
+  },
+  {
+   "id": "MCAT-Q-3004",
+   "section": "Chemical and Physical Foundations of Biological Systems",
+   "topic": "General Chemistry",
+   "stem": "What is the molecular geometry of chlorine trifluoride, ClF3?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Trigonal planar"
+    },
+    {
+     "id": "B",
+     "text": "T-shaped"
+    },
+    {
+     "id": "C",
+     "text": "Trigonal pyramidal"
+    },
+    {
+     "id": "D",
+     "text": "Seesaw"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Chlorine has 7 valence electrons; three form bonds to F and the remaining four form 2 lone pairs. Five electron domains give a trigonal bipyramidal electron geometry. The lone pairs take equatorial positions, where they have the most room, leaving the three F atoms in a T shape with bond angles near 90 degrees."
+  },
+  {
+   "id": "MCAT-Q-1032",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Genetics and Evolution (1C)",
+   "stem": "Recombination frequencies are: genes P and Q, 12%; genes Q and R, 7%; genes P and R, 19%. What is the gene order?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "P-R-Q, with R in the middle"
+    },
+    {
+     "id": "B",
+     "text": "P-Q-R, with Q in the middle"
+    },
+    {
+     "id": "C",
+     "text": "Q-P-R, with P in the middle"
+    },
+    {
+     "id": "D",
+     "text": "The genes are on different chromosomes"
+    }
+   ],
+   "answer": "B",
+   "explanation": "The two genes farthest apart sit at the ends, and the remaining gene lies between them. P-R has the largest value (19%), and 12% + 7% = 19%, so Q lies between P and R. Map distances add up over short intervals where double crossovers are rare."
+  },
+  {
+   "id": "MCAT-Q-3706",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Identity and Personality",
+   "stem": "Hamid's parents praised him only when he earned top grades. As an adult, he feels anxious whenever his performance slips, believing he is worthy only when he excels. Carl Rogers would attribute his distress mainly to:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "fixation during the phallic psychosexual stage."
+    },
+    {
+     "id": "B",
+     "text": "an unresolved crisis of industry versus inferiority."
+    },
+    {
+     "id": "C",
+     "text": "conditions of worth that produced incongruence."
+    },
+    {
+     "id": "D",
+     "text": "a learning history in which low grades were punished."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Rogers argued that children who receive only conditional positive regard learn conditions of worth: they feel valuable only when they meet certain standards. This creates incongruence between the real self and the ideal self, which Rogers saw as the root of anxiety. Unconditional positive regard, by contrast, supports a congruent self-concept."
+  },
+  {
+   "id": "MCAT-Q-3634",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Learning and Memory",
+   "stem": "A berry picker is paid $5 for every 4 full crates she fills. She works rapidly, pausing briefly after each payment before starting the next set of crates. Which schedule of reinforcement is this?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "variable ratio"
+    },
+    {
+     "id": "B",
+     "text": "fixed interval"
+    },
+    {
+     "id": "C",
+     "text": "variable interval"
+    },
+    {
+     "id": "D",
+     "text": "fixed ratio"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Payment depends on the number of responses (crates), so it is a ratio schedule, and the number is always 4, so it is fixed. Fixed-ratio schedules produce high response rates with a short post-reinforcement pause, just as described."
+  },
+  {
+   "id": "MCAT-Q-3502",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Microbiology (2B)",
+   "stem": "A Clostridium culture that has run out of nutrients forms endospores. Which statement about these endospores is correct?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "They are a way to reproduce, since each vegetative cell releases several spores at once."
+    },
+    {
+     "id": "B",
+     "text": "They are dormant forms that resist heat and drying, and each germinates into one cell."
+    },
+    {
+     "id": "C",
+     "text": "They are made by most gram-negative bacteria when their outer membrane begins to fail."
+    },
+    {
+     "id": "D",
+     "text": "They are metabolically active cells that secrete toxins to kill nearby competing microbes."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Endospores are formed by certain gram-positive genera such as Bacillus and Clostridium when conditions turn harsh. The spore is dehydrated, wrapped in a tough protein coat and packed with calcium dipicolinate, so it survives boiling, drying and many disinfectants. Because one cell makes one spore and each spore later gives one cell, sporulation is survival, not reproduction. This is why autoclaving, not simple boiling, is used to sterilize."
+  },
+  {
+   "id": "MCAT-Q-1026",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Molecular Biology (1B)",
+   "stem": "A drug inhibits histone deacetylases in cultured cells. What is its most likely effect on genes that were silenced by chromatin compaction?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Their transcription decreases because acetylated histones bind DNA more tightly"
+    },
+    {
+     "id": "B",
+     "text": "Their DNA sequence changes because methyl groups are removed from cytosines"
+    },
+    {
+     "id": "C",
+     "text": "Their transcription increases because acetylated histones loosen chromatin"
+    },
+    {
+     "id": "D",
+     "text": "No change, because histone modifications affect only DNA replication"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Histone acetyltransferases add acetyl groups to lysine side chains, removing their positive charge and loosening histone contact with negatively charged DNA. Deacetylases reverse this, promoting compact, transcriptionally silent chromatin. Blocking deacetylases keeps histones acetylated, so chromatin opens and transcription factors and RNA polymerase can reach silenced genes."
+  },
+  {
+   "id": "MCAT-Q-3512",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Nervous and Endocrine Systems (3A)",
+   "stem": "A tumor secretes antidiuretic hormone (ADH) continuously, regardless of plasma osmolality. Compared with a healthy person drinking the same amount of water, the patient would most likely have:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "high plasma osmolality and large volumes of dilute urine"
+    },
+    {
+     "id": "B",
+     "text": "low plasma osmolality and large volumes of dilute urine"
+    },
+    {
+     "id": "C",
+     "text": "high plasma osmolality and inappropriately concentrated urine"
+    },
+    {
+     "id": "D",
+     "text": "low plasma osmolality and inappropriately concentrated urine"
+    }
+   ],
+   "answer": "D",
+   "explanation": "ADH inserts aquaporin-2 channels into collecting duct cells so water is reabsorbed. With ADH always present, the kidney keeps reclaiming water even after the person drinks, so plasma becomes diluted (low osmolality and low Na+) while the urine stays concentrated. Normally a drop in plasma osmolality would switch ADH off and produce dilute urine."
+  },
+  {
+   "id": "MCAT-Q-1055",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Organ Systems (3B)",
+   "stem": "What directly triggers the mid-cycle LH surge that causes ovulation?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Rising progesterone from the corpus luteum"
+    },
+    {
+     "id": "B",
+     "text": "Sustained high estradiol, acting by positive feedback"
+    },
+    {
+     "id": "C",
+     "text": "A sharp fall in estradiol at the end of the follicular phase"
+    },
+    {
+     "id": "D",
+     "text": "hCG from the placenta"
+    }
+   ],
+   "answer": "B",
+   "explanation": "During the follicular phase, the dominant follicle secretes rising amounts of estradiol. At low levels estradiol suppresses GnRH and LH, but once it stays high for about two days the feedback switches to positive, producing a surge of GnRH and LH. The LH surge triggers ovulation and converts the follicle into the corpus luteum."
+  },
+  {
+   "id": "MCAT-Q-3244",
+   "section": "Chemical and Physical Foundations of Biological Systems",
+   "topic": "Organic Chemistry",
+   "stem": "Which statement best explains why pyridine is a much stronger base than pyrrole?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Pyridine has two more pi electrons than pyrrole, and its ring pushes them onto the nitrogen."
+    },
+    {
+     "id": "B",
+     "text": "Pyridine's nitrogen lone pair is part of its aromatic sextet, which makes the pair more available."
+    },
+    {
+     "id": "C",
+     "text": "Pyrrole's nitrogen is sp3 hybridized, so its lone pair is held too tightly to accept a proton."
+    },
+    {
+     "id": "D",
+     "text": "Pyrrole's nitrogen lone pair is part of its aromatic sextet, so protonation destroys aromaticity."
+    }
+   ],
+   "answer": "D",
+   "explanation": "In pyrrole, the nitrogen's lone pair is one of the six pi electrons of the aromatic ring, so using it to bind a proton would break aromaticity. In pyridine, the lone pair sits in an sp2 orbital in the plane of the ring, outside the pi system, so it is free to accept a proton. That is why pyridinium has a pKa near 5 while protonated pyrrole is around -4."
+  },
+  {
+   "id": "MCAT-Q-3107",
+   "section": "Chemical and Physical Foundations of Biological Systems",
+   "topic": "Physics",
+   "stem": "A block on an ideal spring oscillates with a period of 0.50 s. If it is replaced by a block with one-fourth the mass on the same spring, what is the new period?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "0.125 s"
+    },
+    {
+     "id": "B",
+     "text": "0.25 s"
+    },
+    {
+     "id": "C",
+     "text": "0.50 s"
+    },
+    {
+     "id": "D",
+     "text": "1.0 s"
+    }
+   ],
+   "answer": "B",
+   "explanation": "For a mass on a spring, T = 2 pi sqrt(m/k). Reducing m by a factor of 4 reduces sqrt(m) by a factor of 2, so the period halves from 0.50 s to 0.25 s. A lighter mass is accelerated more by the same spring force, so it completes each cycle sooner."
+  },
+  {
+   "id": "MCAT-Q-3720",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Psychological Disorders",
+   "stem": "Ji-woo has no troubling bodily symptoms, but for over a year she has been convinced she has an undetected brain tumor. She searches medical websites for hours and is not reassured by normal scans. Which diagnosis fits best?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Somatic symptom disorder"
+    },
+    {
+     "id": "B",
+     "text": "Illness anxiety disorder"
+    },
+    {
+     "id": "C",
+     "text": "Conversion disorder"
+    },
+    {
+     "id": "D",
+     "text": "Generalized anxiety disorder"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Illness anxiety disorder is a preoccupation with having or getting a serious illness, lasting at least 6 months, when bodily symptoms are absent or only mild. Somatic symptom disorder, by contrast, centers on distressing symptoms that are actually present. The absence of symptoms plus persistent health worry and failed reassurance point to illness anxiety disorder."
+  },
+  {
+   "id": "MCAT-Q-3833",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Research Methods and Statistics",
+   "stem": "A trial with 20 students finds no significant effect of a new reading program, although the program truly does improve comprehension. Which error occurred, and which change would make that error less likely in a replication?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A Type II error; enroll many more participants"
+    },
+    {
+     "id": "B",
+     "text": "A Type I error; enroll many more participants"
+    },
+    {
+     "id": "C",
+     "text": "A Type II error; lower alpha from .05 to .01"
+    },
+    {
+     "id": "D",
+     "text": "A Type I error; lower alpha from .05 to .01"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Failing to detect an effect that really exists is a Type II error, a false negative. The chance of avoiding it is statistical power, which increases with sample size, effect size and a more lenient alpha. With only 20 participants, power was low, so enrolling more participants is the most direct fix."
+  },
+  {
+   "id": "MCAT-Q-3603",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Sensation and Perception",
+   "stem": "An amateur astronomer notices that a faint star vanishes when she looks straight at it but reappears when she looks slightly to one side. This is best explained by the fact that:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "rods, which are concentrated outside the fovea, are more sensitive to dim light"
+    },
+    {
+     "id": "B",
+     "text": "cones, which are concentrated in the fovea, are more sensitive to dim light"
+    },
+    {
+     "id": "C",
+     "text": "the fovea lies on the optic disc, where there are no photoreceptors"
+    },
+    {
+     "id": "D",
+     "text": "peripheral vision relies mostly on cones, which give it much higher acuity"
+    }
+   ],
+   "answer": "A",
+   "explanation": "The fovea is packed with cones, which need relatively bright light and give sharp color vision. Rods dominate the periphery and are far more sensitive to dim light. Looking slightly away places the star's image on rod-rich retina, so it becomes visible again."
+  },
+  {
+   "id": "MCAT-Q-3817",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Social Inequality",
+   "stem": "A labor economist finds that the wage gap between older immigrant women and young native-born men is much larger than predicted by adding the separate gaps linked to age, gender and immigrant status. This finding best supports the concept of:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "intersectionality."
+    },
+    {
+     "id": "B",
+     "text": "status inconsistency."
+    },
+    {
+     "id": "C",
+     "text": "meritocracy."
+    },
+    {
+     "id": "D",
+     "text": "ascribed status."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Intersectionality holds that social identities such as gender, age, race and immigrant status combine to produce distinct experiences of advantage or disadvantage. Because the disadvantages interact, the combined effect is not simply the sum of the separate ones. A gap larger than the additive prediction is exactly what intersectionality predicts."
+  },
+  {
+   "id": "MCAT-Q-3740",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Social Psychology",
+   "stem": "In a line-judgment task modeled on Asch's studies, participants who hear a unanimous group of confederates give a clearly wrong answer conform on about one-third of critical trials. Which change would most reduce conformity?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Increasing the majority from 4 confederates to 12"
+    },
+    {
+     "id": "B",
+     "text": "Making the lines much harder to tell apart"
+    },
+    {
+     "id": "C",
+     "text": "Using confederates the participant sees as high in status"
+    },
+    {
+     "id": "D",
+     "text": "Having one confederate give the correct answer first"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Asch found that unanimity is a powerful driver of conformity. A single dissenting ally who gives the correct answer breaks the unanimity and sharply reduces conformity, even though the majority is still large. Group size beyond a few people adds little, while task difficulty and majority status push conformity up."
+  },
+  {
+   "id": "MCAT-Q-3758",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Social Structure and Culture",
+   "stem": "In a primary school, children learn to wait their turn, follow bells and accept the authority of adults, though none of this appears in the official lesson plans. Sociologists call this:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the hidden curriculum."
+    },
+    {
+     "id": "B",
+     "text": "educational segregation."
+    },
+    {
+     "id": "C",
+     "text": "teacher expectancy."
+    },
+    {
+     "id": "D",
+     "text": "cultural capital."
+    }
+   ],
+   "answer": "A",
+   "explanation": "The hidden curriculum is the set of norms, values and habits that schools teach informally, alongside the official academic content. Punctuality, obedience to authority and waiting one's turn are classic examples. Functionalists see these lessons as preparing children for adult roles, while conflict theorists see them as training for compliance."
+  },
+  {
+   "id": "MCAT-Q-3304",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Amino Acids and Proteins (1A)",
+   "stem": "A protein with an isoelectric point (pI) of 5.2 is loaded onto an ion-exchange column in a pH 7.5 buffer at low salt. Which column will retain the protein?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "An anion exchanger with positively charged DEAE groups"
+    },
+    {
+     "id": "B",
+     "text": "A cation exchanger with negatively charged sulfonate groups"
+    },
+    {
+     "id": "C",
+     "text": "Neither column, because the protein has no net charge"
+    },
+    {
+     "id": "D",
+     "text": "Both columns, because pH 7.5 is close to neutral"
+    }
+   ],
+   "answer": "A",
+   "explanation": "At a pH above its pI, a protein has lost more protons than it has gained, so it carries a net negative charge. At pH 7.5 this protein (pI 5.2) is negative and binds to an anion exchanger, whose resin carries positive groups such as diethylaminoethyl (DEAE). It can later be eluted with rising salt or by lowering the pH toward its pI."
+  },
+  {
+   "id": "MCAT-Q-3129",
+   "section": "Chemical and Physical Foundations of Biological Systems",
+   "topic": "Biochemistry",
+   "stem": "A protein mixture in a pH 7.0 buffer is loaded onto a cation-exchange column, whose resin carries fixed negative charges. Which protein is most likely to bind the column?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A protein with pI 4.5"
+    },
+    {
+     "id": "B",
+     "text": "A protein with pI 5.8"
+    },
+    {
+     "id": "C",
+     "text": "A protein with pI 7.0"
+    },
+    {
+     "id": "D",
+     "text": "A protein with pI 9.5"
+    }
+   ],
+   "answer": "D",
+   "explanation": "A protein is positively charged at any pH below its pI. At pH 7.0, only the pI 9.5 protein carries a net positive charge, so it sticks to the negatively charged cation-exchange resin. The others are neutral or negative and flow through; the bound protein can later be released with high salt or higher pH."
+  },
+  {
+   "id": "MCAT-Q-1017",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Bioenergetics and Metabolism (1D)",
+   "stem": "Complete β-oxidation of one palmitoyl-CoA (16 carbons) takes how many rounds of the pathway, and how many acetyl-CoA does it produce?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "7 rounds; 8 acetyl-CoA"
+    },
+    {
+     "id": "B",
+     "text": "8 rounds; 8 acetyl-CoA"
+    },
+    {
+     "id": "C",
+     "text": "7 rounds; 7 acetyl-CoA"
+    },
+    {
+     "id": "D",
+     "text": "16 rounds; 8 acetyl-CoA"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Each round shortens the chain by two carbons and yields one FADH2, one NADH, and one acetyl-CoA. A 16-carbon chain gives 16/2 = 8 acetyl-CoA, but the seventh round cleaves the remaining 4-carbon unit into two acetyl-CoA, so only 7 rounds are needed (n/2 - 1)."
+  },
+  {
+   "id": "MCAT-Q-3415",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Cell Biology (2A/2C)",
+   "stem": "A protein taken up at a neuron's axon terminal is carried back along microtubules to the cell body. Which motor most likely carries it?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Kinesin, moving toward the plus end"
+    },
+    {
+     "id": "B",
+     "text": "Myosin, moving along actin filaments"
+    },
+    {
+     "id": "C",
+     "text": "Dynein, moving toward the plus end"
+    },
+    {
+     "id": "D",
+     "text": "Dynein, moving toward the minus end"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Axonal microtubules point their plus ends toward the terminal and their minus ends toward the cell body. Transport from the terminal back to the cell body (retrograde transport) therefore runs toward minus ends, which is the direction cytoplasmic dynein walks. Kinesins mostly walk toward plus ends and carry cargo outward (anterograde)."
+  },
+  {
+   "id": "MCAT-Q-3617",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Cognition, Language, and Consciousness",
+   "stem": "After a stroke, a retired teacher speaks fluently and understands what others say, but when asked to repeat a short phrase she makes many errors. Damage to which structure best explains this pattern?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the arcuate fasciculus connecting Wernicke's and Broca's areas"
+    },
+    {
+     "id": "B",
+     "text": "Broca's area in the left frontal lobe, which plans speech output"
+    },
+    {
+     "id": "C",
+     "text": "Wernicke's area in the left temporal lobe"
+    },
+    {
+     "id": "D",
+     "text": "the corpus callosum connecting the two hemispheres"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Fluent speech means Broca's area is working, and good comprehension means Wernicke's area is working. A selective problem with repetition points to the pathway between them, the arcuate fasciculus. This pattern is called conduction aphasia."
+  },
+  {
+   "id": "MCAT-Q-3802",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Demographics",
+   "stem": "A writer argues that human numbers tend to grow geometrically while food supply grows only arithmetically, so famine, disease and war must eventually check population growth. This argument is most closely associated with:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "demographic transition theory."
+    },
+    {
+     "id": "B",
+     "text": "world systems theory."
+    },
+    {
+     "id": "C",
+     "text": "relative deprivation theory."
+    },
+    {
+     "id": "D",
+     "text": "Malthusian theory."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Thomas Malthus proposed that population, if unchecked, grows geometrically (2, 4, 8, 16) while food production grows arithmetically (1, 2, 3, 4). Eventually population outruns food, and positive checks such as famine and disease raise mortality. Recognize Malthusian theory by its focus on resources as the ceiling on population."
+  },
+  {
+   "id": "MCAT-Q-3622",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Emotion, Stress, and Motivation",
+   "stem": "Volunteers who have just climbed six flights of stairs rate a mildly funny video as funnier than volunteers who rested, but only if they are not told that exercise leaves the body aroused for several minutes. This finding best supports:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "the James-Lange theory"
+    },
+    {
+     "id": "B",
+     "text": "the Cannon-Bard theory"
+    },
+    {
+     "id": "C",
+     "text": "the facial feedback hypothesis"
+    },
+    {
+     "id": "D",
+     "text": "the Schachter-Singer theory"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Schachter and Singer's two-factor theory says emotion requires both physiological arousal and a cognitive label for it. Climbers who do not know why they are aroused attribute their arousal to the video and feel more amused. When they can attribute the arousal to exercise, the extra amusement disappears, showing that the label, not arousal alone, shapes the emotion."
+  },
+  {
+   "id": "MCAT-Q-1009",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Enzymes and Kinetics (1A)",
+   "stem": "An enzyme made of several subunits shows sigmoidal velocity vs [S] kinetics. How would an allosteric activator most likely affect the curve?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Shift it to the right by stabilizing the low-affinity T state"
+    },
+    {
+     "id": "B",
+     "text": "Make it hyperbolic by covalently blocking the active site"
+    },
+    {
+     "id": "C",
+     "text": "Raise Vmax by increasing the amount of enzyme present"
+    },
+    {
+     "id": "D",
+     "text": "Shift it to the left by stabilizing the high-affinity R state"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Cooperative enzymes switch between a low-affinity T state and a high-affinity R state. An allosteric activator binds away from the active site and shifts the equilibrium toward R, so less substrate is needed to reach half-maximal velocity (K0.5 falls) and the curve moves left. AMP activating PFK-1 is a classic example."
+  },
+  {
+   "id": "MCAT-Q-3001",
+   "section": "Chemical and Physical Foundations of Biological Systems",
+   "topic": "General Chemistry",
+   "stem": "What is the maximum number of electrons in one atom that can have the quantum numbers n = 3 and l = 2?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2"
+    },
+    {
+     "id": "B",
+     "text": "6"
+    },
+    {
+     "id": "C",
+     "text": "10"
+    },
+    {
+     "id": "D",
+     "text": "18"
+    }
+   ],
+   "answer": "C",
+   "explanation": "The quantum number l = 2 identifies a d subshell, so n = 3 and l = 2 together describe the 3d subshell. A d subshell has 2l + 1 = 5 orbitals (ml = -2 to +2), and each orbital holds 2 electrons with opposite spins. That gives 5 x 2 = 10 electrons."
+  },
+  {
+   "id": "MCAT-Q-3402",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Genetics and Evolution (1C)",
+   "stem": "In one large family, 80 people carry the same dominant allele for a connective tissue disorder. Only 60 of them show any sign of the disorder, and their symptoms range from mild to severe. The 20 carriers with no signs at all illustrate:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "incomplete penetrance."
+    },
+    {
+     "id": "B",
+     "text": "variable expressivity."
+    },
+    {
+     "id": "C",
+     "text": "codominance."
+    },
+    {
+     "id": "D",
+     "text": "genetic anticipation."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Penetrance is the fraction of people with a genotype who show the phenotype at all: here 60/80 = 75%, so penetrance is incomplete. Expressivity is how strongly the phenotype appears in those who do express it, so the mild-to-severe range among the 60 is variable expressivity. A quick way to keep them apart: penetrance asks 'whether', expressivity asks 'how much'."
+  },
+  {
+   "id": "MCAT-Q-3703",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Identity and Personality",
+   "stem": "A 6-year-old cannot yet tie her shoes alone but succeeds when her grandfather talks her through each loop. Vygotsky would say this skill currently lies within her:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "zone of proximal development."
+    },
+    {
+     "id": "B",
+     "text": "concrete operational stage."
+    },
+    {
+     "id": "C",
+     "text": "latency stage."
+    },
+    {
+     "id": "D",
+     "text": "generalized other."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Vygotsky's zone of proximal development is the set of skills a child cannot yet perform alone but can perform with guidance from a more skilled person. The grandfather's step-by-step talk is scaffolding, support that is withdrawn as the child masters the skill. Tying shoes with help but not alone places the skill squarely in this zone."
+  },
+  {
+   "id": "MCAT-Q-2010",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Learning and Memory",
+   "stem": "Participants hear a list of 15 words, count backward by threes for 30 seconds, and then recall as many words as possible. Compared with immediate recall, the delay will most likely:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "eliminate the primacy effect while leaving the recency effect intact."
+    },
+    {
+     "id": "B",
+     "text": "eliminate both the primacy and recency effects."
+    },
+    {
+     "id": "C",
+     "text": "eliminate the recency effect while leaving the primacy effect largely intact."
+    },
+    {
+     "id": "D",
+     "text": "strengthen the recency effect by giving more time for consolidation."
+    }
+   ],
+   "answer": "C",
+   "explanation": "The recency effect reflects the last items still held in short-term memory. A 30-second distractor task displaces them. The primacy effect reflects extra rehearsal and transfer of early items to long-term memory, so it remains."
+  },
+  {
+   "id": "MCAT-Q-3505",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Microbiology (2B)",
+   "stem": "Two viruses are treated with a mild detergent that dissolves lipid bilayers but does not denature proteins. Virus X loses infectivity, but virus Y does not. Which statement best explains the difference?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Virus X has a lipid envelope taken from a host membrane; virus Y has only a protein capsid."
+    },
+    {
+     "id": "B",
+     "text": "Virus X has a DNA genome; virus Y has an RNA genome that the capsid protects from detergent."
+    },
+    {
+     "id": "C",
+     "text": "Virus Y has a thicker lipid envelope that this mild detergent cannot fully dissolve."
+    },
+    {
+     "id": "D",
+     "text": "Virus X has only a protein capsid; virus Y has a lipid envelope that shields its capsid."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Enveloped viruses gain a lipid bilayer when they bud through a host membrane, and their attachment and fusion glycoproteins sit in that envelope. Dissolving the envelope strips away those proteins, so the particle can no longer enter cells. Nonenveloped (naked) viruses have only a protein capsid, which a mild detergent leaves intact, so they stay infectious. This is why naked viruses are harder to kill with soaps and alcohol."
+  },
+  {
+   "id": "MCAT-Q-3315",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Molecular Biology (1B)",
+   "stem": "A PCR reaction starts with 50 copies of a target sequence. Assuming the target exactly doubles in every cycle, how many copies are present after 10 cycles?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "500"
+    },
+    {
+     "id": "B",
+     "text": "1,024"
+    },
+    {
+     "id": "C",
+     "text": "51,200"
+    },
+    {
+     "id": "D",
+     "text": "102,400"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Each perfect cycle doubles the number of copies, so after n cycles the amount is N0 x 2^n. Here 50 x 2^10 = 50 x 1,024 = 51,200 copies. This exponential growth is why PCR can detect very small amounts of starting DNA."
+  },
+  {
+   "id": "MCAT-Q-3507",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Nervous and Endocrine Systems (3A)",
+   "stem": "If the K+ concentration in the extracellular fluid around a neuron rises from 4 mM to 10 mM, how does the resting membrane potential change, and why?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "It becomes more negative, because more K+ enters the cell through leak channels."
+    },
+    {
+     "id": "B",
+     "text": "It does not change, because the resting potential is set mainly by Na+ gradients."
+    },
+    {
+     "id": "C",
+     "text": "It becomes less negative, because the Na+/K+ pump stops moving K+ into the cell."
+    },
+    {
+     "id": "D",
+     "text": "It becomes less negative, because the outward K+ gradient is now smaller."
+    }
+   ],
+   "answer": "D",
+   "explanation": "At rest the membrane is far more permeable to K+ than to other ions, so the resting potential sits close to the K+ equilibrium potential, E_K = 61 log([K+]out/[K+]in) mV. Raising extracellular K+ shrinks the outward K+ gradient, so E_K and the resting potential both become less negative (the cell depolarizes). This is why high plasma K+ is dangerous for heart rhythm."
+  },
+  {
+   "id": "MCAT-Q-3517",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Organ Systems (3B)",
+   "stem": "A patient with severe liver disease has a plasma albumin concentration well below normal and swelling of the ankles. Which change in capillary Starling forces best explains the edema?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Capillary hydrostatic pressure falls, so more fluid leaves the capillaries."
+    },
+    {
+     "id": "B",
+     "text": "Interstitial oncotic pressure falls, so fluid is pulled out of the tissues."
+    },
+    {
+     "id": "C",
+     "text": "Plasma oncotic pressure falls, so less fluid is drawn back into capillaries."
+    },
+    {
+     "id": "D",
+     "text": "Plasma oncotic pressure rises, so fluid is pushed out of the capillaries."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Albumin, made by the liver, provides most of the plasma oncotic (colloid osmotic) pressure that pulls fluid back into capillaries. When albumin falls, hydrostatic pressure pushing fluid out is no longer balanced, so net filtration rises. When filtration outpaces lymphatic drainage, fluid builds up in the tissues, most visibly in dependent areas like the ankles."
+  },
+  {
+   "id": "MCAT-Q-3247",
+   "section": "Chemical and Physical Foundations of Biological Systems",
+   "topic": "Organic Chemistry",
+   "stem": "2-Methylcyclohexanone is treated with lithium diisopropylamide (LDA) in THF at -78 degrees C, and then with one equivalent of methyl iodide. What is the major product?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2,2-Dimethylcyclohexanone"
+    },
+    {
+     "id": "B",
+     "text": "2-Methylcyclohexanol"
+    },
+    {
+     "id": "C",
+     "text": "2,6-Dimethylcyclohexanone"
+    },
+    {
+     "id": "D",
+     "text": "3,3-Dimethylcyclohexanone"
+    }
+   ],
+   "answer": "C",
+   "explanation": "LDA is a strong, bulky, non-nucleophilic base. At -78 degrees C it removes the more accessible proton on the less substituted alpha carbon (C-6) quickly and irreversibly, forming the kinetic enolate. That enolate attacks methyl iodide in an SN2 reaction, putting the new methyl group on C-6 and giving 2,6-dimethylcyclohexanone."
+  },
+  {
+   "id": "MCAT-Q-3103",
+   "section": "Chemical and Physical Foundations of Biological Systems",
+   "topic": "Physics",
+   "stem": "A car rounds a flat, unbanked curve of radius 50 m at a constant 15 m/s. Using g = 10 m/s^2, what is the minimum coefficient of static friction between the tires and the road that keeps the car from skidding?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "0.030"
+    },
+    {
+     "id": "B",
+     "text": "0.23"
+    },
+    {
+     "id": "C",
+     "text": "0.45"
+    },
+    {
+     "id": "D",
+     "text": "4.5"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Static friction supplies the centripetal force, so mu(s) mg >= mv^2/r. The mass cancels, leaving mu(s) >= v^2/(rg) = 225/(50 x 10) = 0.45. Friction here is static because the tires do not slide sideways on the road."
+  },
+  {
+   "id": "MCAT-Q-3723",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Psychological Disorders",
+   "stem": "Ana longs for close friends but avoids gatherings because she is sure others will criticize or reject her. Her coworker Luis also avoids gatherings, but he has no desire for close relationships and is indifferent to praise or criticism. Which pairing fits best?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Ana: avoidant; Luis: schizoid"
+    },
+    {
+     "id": "B",
+     "text": "Ana: schizoid; Luis: avoidant"
+    },
+    {
+     "id": "C",
+     "text": "Ana: dependent; Luis: schizotypal"
+    },
+    {
+     "id": "D",
+     "text": "Ana: paranoid; Luis: antisocial"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Avoidant and schizoid personality disorders both lead to social withdrawal, so the key question is why the person withdraws. Avoidant individuals want relationships but are held back by intense fear of criticism and rejection. Schizoid individuals simply lack interest in close relationships and are emotionally detached, including from praise or criticism."
+  },
+  {
+   "id": "MCAT-Q-3830",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Research Methods and Statistics",
+   "stem": "Two observers independently code the same 50 videotaped playground interactions for acts of aggression and agree on only 58% of their codes. This result most directly indicates a problem with:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "inter-rater reliability."
+    },
+    {
+     "id": "B",
+     "text": "test-retest reliability."
+    },
+    {
+     "id": "C",
+     "text": "external validity."
+    },
+    {
+     "id": "D",
+     "text": "random assignment."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Inter-rater (inter-observer) reliability is the degree to which different observers coding the same material reach the same judgments. Agreement of only 58% means the coding scheme or the training is inconsistent, so the aggression scores partly reflect who did the coding. Clearer operational definitions and coder training usually improve it."
+  },
+  {
+   "id": "MCAT-Q-3606",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Sensation and Perception",
+   "stem": "Years of exposure to loud machinery damaged the hair cells near the base of a factory worker's cochlea, close to the oval window, while hair cells near the apex were spared. According to place theory, he will most likely have trouble hearing:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "low-frequency sounds, such as the beat of a bass drum"
+    },
+    {
+     "id": "B",
+     "text": "sounds of every frequency equally, but only when they are quiet"
+    },
+    {
+     "id": "C",
+     "text": "only very loud sounds, which are coded at the base"
+    },
+    {
+     "id": "D",
+     "text": "high-frequency sounds, such as some consonants in speech"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Place theory holds that pitch is coded by where the basilar membrane vibrates most. The base, near the oval window, is narrow and stiff and responds best to high frequencies, while the wide, floppy apex responds to low frequencies. Damage at the base therefore causes high-frequency hearing loss, the typical pattern after noise exposure."
+  },
+  {
+   "id": "MCAT-Q-3820",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Social Inequality",
+   "stem": "A highly respected village priest earns a modest income and owns little property, while a wealthy lottery winner enjoys little social respect. According to Weber, these cases show that:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "class position is ultimately the only real basis of social stratification."
+    },
+    {
+     "id": "B",
+     "text": "class position and social status are separate dimensions that can diverge."
+    },
+    {
+     "id": "C",
+     "text": "prestige follows income, so the priest's status is lower than it appears."
+    },
+    {
+     "id": "D",
+     "text": "political power is the dimension that determines both wealth and prestige."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Weber described stratification along three dimensions: class (economic position), status (social honor or prestige) and party (power). Because these can diverge, a person may be high on one and low on another, a situation often called status inconsistency. The respected but modestly paid priest and the rich but little-respected lottery winner illustrate the gap between class and status."
+  },
+  {
+   "id": "MCAT-Q-3736",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Social Psychology",
+   "stem": "Fans wearing identical masks at a night rally act more destructively than they ever would alone, smashing shop windows they normally walk past. This best illustrates:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "group polarization."
+    },
+    {
+     "id": "B",
+     "text": "the bystander effect."
+    },
+    {
+     "id": "C",
+     "text": "social loafing."
+    },
+    {
+     "id": "D",
+     "text": "deindividuation."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Deindividuation is a loss of self-awareness and personal responsibility in groups, especially under anonymity, arousal and darkness. Identical masks and a crowd at night reduce each fan's sense of being identifiable, which loosens the usual restraints on behavior."
+  },
+  {
+   "id": "MCAT-Q-3762",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Social Structure and Culture",
+   "stem": "A historian notes that the idea of adolescence as a distinct life stage with its own needs became widespread only in the late 1800s and early 1900s, as schooling lengthened and child labor declined. This argument best reflects:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "rational choice theory."
+    },
+    {
+     "id": "B",
+     "text": "the conflict perspective."
+    },
+    {
+     "id": "C",
+     "text": "exchange theory."
+    },
+    {
+     "id": "D",
+     "text": "social constructionism."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Social constructionism holds that many categories people treat as natural, such as life stages, gain their meaning through shared social definitions that change over time. Arguing that 'adolescence' emerged as a recognized category when schooling and work patterns changed treats it as a social construction rather than a fixed biological fact."
+  },
+  {
+   "id": "MCAT-Q-1004",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Amino Acids and Proteins (1A)",
+   "stem": "Hydrogen bonds between backbone C=O and N-H groups of the same polypeptide chain are the main stabilizing force of which level of protein structure?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Primary structure"
+    },
+    {
+     "id": "B",
+     "text": "Tertiary structure"
+    },
+    {
+     "id": "C",
+     "text": "Quaternary structure"
+    },
+    {
+     "id": "D",
+     "text": "Secondary structure"
+    }
+   ],
+   "answer": "D",
+   "explanation": "α-helices and β-sheets form because backbone carbonyl oxygens accept hydrogen bonds from backbone amide hydrogens at regular spacings. Because only backbone atoms are involved, these patterns can form with almost any side chains, with proline a notable helix breaker. Side-chain interactions define tertiary structure."
+  },
+  {
+   "id": "MCAT-Q-3125",
+   "section": "Chemical and Physical Foundations of Biological Systems",
+   "topic": "Biochemistry",
+   "stem": "What is the approximate net charge of the tetrapeptide Lys-Ala-Arg-Asp at pH 7.4?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "0"
+    },
+    {
+     "id": "B",
+     "text": "+1"
+    },
+    {
+     "id": "C",
+     "text": "+2"
+    },
+    {
+     "id": "D",
+     "text": "+3"
+    }
+   ],
+   "answer": "B",
+   "explanation": "At pH 7.4 each group is charged according to its pKa. Positive: N-terminal amine (+1), Lys side chain (+1), Arg side chain (+1). Negative: Asp side chain (-1) and C-terminal carboxylate (-1). Ala has no ionizable side chain. Net charge = +3 - 2 = +1."
+  },
+  {
+   "id": "MCAT-Q-3410",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Bioenergetics and Metabolism (1D)",
+   "stem": "During a prolonged fast, the brain gets much of its energy from ketone bodies, but red blood cells still depend entirely on glucose. Why can't red blood cells use ketone bodies or fatty acids?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "They lack insulin receptors"
+    },
+    {
+     "id": "B",
+     "text": "Ketone bodies cannot enter them"
+    },
+    {
+     "id": "C",
+     "text": "They lack glycolytic enzymes"
+    },
+    {
+     "id": "D",
+     "text": "They lack mitochondria"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Beta-oxidation of fatty acids and oxidation of ketone bodies (to acetyl-CoA, then through the citric acid cycle) both happen in mitochondria. Mature red blood cells lose their mitochondria as they develop, so they make ATP only by anaerobic glycolysis and release lactate. The liver recycles that lactate into glucose (the Cori cycle) to keep supplying them."
+  },
+  {
+   "id": "MCAT-Q-3419",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Cell Biology (2A/2C)",
+   "stem": "Cells from the inner cell mass of a blastocyst can become cells of all three germ layers but cannot form the trophoblast that helps make the placenta. These cells are best described as:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "totipotent."
+    },
+    {
+     "id": "B",
+     "text": "multipotent."
+    },
+    {
+     "id": "C",
+     "text": "pluripotent."
+    },
+    {
+     "id": "D",
+     "text": "unipotent."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Potency is a hierarchy. Totipotent cells (the zygote and very early blastomeres) can make every embryonic cell plus extraembryonic tissue such as trophoblast. Pluripotent cells, like inner cell mass cells and embryonic stem cells, can make any cell of the three germ layers but not trophoblast. Multipotent cells, such as hematopoietic stem cells, make several types within one lineage."
+  },
+  {
+   "id": "MCAT-Q-3613",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Cognition, Language, and Consciousness",
+   "stem": "Convinced that chamomile tea improves his sleep, Tomasz records every good night that follows a cup of tea but ignores good nights without tea and bad nights after drinking it. This best illustrates:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "confirmation bias"
+    },
+    {
+     "id": "B",
+     "text": "hindsight bias"
+    },
+    {
+     "id": "C",
+     "text": "the framing effect"
+    },
+    {
+     "id": "D",
+     "text": "the availability heuristic"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Confirmation bias is the tendency to seek out and remember information that supports an existing belief while overlooking information that contradicts it. Tomasz attends only to cases that fit his belief, so his records cannot actually test it."
+  },
+  {
+   "id": "MCAT-Q-3807",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Demographics",
+   "stem": "An early national census recorded immigrants from one region as a separate race. Decades later, after intermarriage and political change, the census counted their descendants in the majority racial category, though their ancestry was unchanged. This history best supports the view that race is:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "a biological category that early census takers measured imprecisely."
+    },
+    {
+     "id": "B",
+     "text": "an ethnic identity that individuals choose from shared cultural practice."
+    },
+    {
+     "id": "C",
+     "text": "a social category whose boundaries shift with historical conditions."
+    },
+    {
+     "id": "D",
+     "text": "a fixed ancestral category, so the later reclassification was an error."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Sociologists describe race as socially constructed: its categories are created and revised by societies, often through political and institutional processes such as census rules. When a group with unchanged ancestry moves from one racial category to another, the boundary itself has shifted. This process of assigning racial meaning is sometimes called racialization or racial formation."
+  },
+  {
+   "id": "MCAT-Q-3626",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Emotion, Stress, and Motivation",
+   "stem": "After a long hike on a hot day, a runner drinks water until her thirst is gone and then stops. Which theory of motivation most directly explains this behavior?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "incentive theory"
+    },
+    {
+     "id": "B",
+     "text": "drive reduction theory"
+    },
+    {
+     "id": "C",
+     "text": "arousal theory"
+    },
+    {
+     "id": "D",
+     "text": "self-determination theory"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Drive reduction theory says a physiological need, such as dehydration, creates an unpleasant drive state (thirst) that motivates behavior to restore homeostasis. Once the need is met and the drive is reduced, the behavior stops."
+  },
+  {
+   "id": "MCAT-Q-3310",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Enzymes and Kinetics (1A)",
+   "stem": "Hexokinase moves a phosphate group from ATP onto glucose to make glucose 6-phosphate. To which enzyme class does hexokinase belong?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Ligase"
+    },
+    {
+     "id": "B",
+     "text": "Hydrolase"
+    },
+    {
+     "id": "C",
+     "text": "Isomerase"
+    },
+    {
+     "id": "D",
+     "text": "Transferase"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Kinases move a functional group (here a phosphoryl group) from one molecule (ATP) to another (glucose), so they are transferases. Ligases also use ATP, but they use its hydrolysis to join two molecules with a new covalent bond, as DNA ligase does. Classify by what happens to the substrates, not by whether ATP is involved."
+  },
+  {
+   "id": "MCAT-Q-3005",
+   "section": "Chemical and Physical Foundations of Biological Systems",
+   "topic": "General Chemistry",
+   "stem": "Which of the following molecules has polar bonds but no net dipole moment?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "NF3"
+    },
+    {
+     "id": "B",
+     "text": "PCl3"
+    },
+    {
+     "id": "C",
+     "text": "BF3"
+    },
+    {
+     "id": "D",
+     "text": "H2S"
+    }
+   ],
+   "answer": "C",
+   "explanation": "A molecule is nonpolar overall when its bond dipoles cancel by symmetry. BF3 is trigonal planar with three identical B-F bonds 120 degrees apart, so the three polar bond dipoles add to zero. NF3 and PCl3 are trigonal pyramidal (a lone pair on the central atom) and H2S is bent, so their bond dipoles do not cancel."
+  },
+  {
+   "id": "MCAT-Q-1031",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Genetics and Evolution (1C)",
+   "stem": "A dihybrid AB/ab is test-crossed to ab/ab. The offspring are 420 AaBb, 410 aabb, 85 Aabb, and 85 aaBb. What is the distance between genes A and B?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "8.5 map units"
+    },
+    {
+     "id": "B",
+     "text": "17 map units"
+    },
+    {
+     "id": "C",
+     "text": "34 map units"
+    },
+    {
+     "id": "D",
+     "text": "83 map units"
+    }
+   ],
+   "answer": "B",
+   "explanation": "In a test cross, offspring phenotypes reveal the gametes of the dihybrid parent. The parental classes are the most common (AaBb and aabb); the recombinants are Aabb and aaBb. Recombination frequency = (85 + 85)/1000 = 0.17, which is 17 map units (centimorgans)."
+  },
+  {
+   "id": "MCAT-Q-3707",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Identity and Personality",
+   "stem": "According to Eysenck's biological theory of personality, extraverts seek out loud parties and new people mainly because they:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "have a higher baseline level of cortical arousal and seek stimulation to release it."
+    },
+    {
+     "id": "B",
+     "text": "were reinforced for sociability more often than introverts were in childhood."
+    },
+    {
+     "id": "C",
+     "text": "have a stronger superego that pushes them toward socially approved activities."
+    },
+    {
+     "id": "D",
+     "text": "have a lower baseline level of cortical arousal and seek stimulation to raise it."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Eysenck proposed that the reticular activating system sets each person's baseline level of cortical arousal. Extraverts start with lower arousal, so they seek stimulation to reach a comfortable level, while introverts start higher and avoid extra stimulation. Remember the direction: low baseline, high seeking."
+  },
+  {
+   "id": "MCAT-Q-3636",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Learning and Memory",
+   "stem": "Rats explore a maze for 10 days with no food in it and show no improvement in speed. On day 11, food is placed in the goal box, and on day 12 they run the maze as quickly as rats that had been rewarded every day. This best demonstrates:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "shaping"
+    },
+    {
+     "id": "B",
+     "text": "latent learning"
+    },
+    {
+     "id": "C",
+     "text": "insight learning"
+    },
+    {
+     "id": "D",
+     "text": "spontaneous recovery"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Latent learning is learning that occurs without reinforcement and is not displayed until there is a reason to use it. The rats must have formed a cognitive map of the maze during the unrewarded days, because their performance jumped as soon as food made the route worth running."
+  },
+  {
+   "id": "MCAT-Q-1044",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Microbiology (2B)",
+   "stem": "A bacterial culture in exponential phase has a generation time of 20 minutes. If it starts with 1,000 cells, how many cells will there be after 2 hours?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "6,000"
+    },
+    {
+     "id": "B",
+     "text": "12,000"
+    },
+    {
+     "id": "C",
+     "text": "64,000"
+    },
+    {
+     "id": "D",
+     "text": "128,000"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Two hours is 120 minutes, which is 120/20 = 6 generations. Each generation doubles the population, so N = 1,000 x 2^6 = 1,000 x 64 = 64,000 cells."
+  },
+  {
+   "id": "MCAT-Q-1024",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Molecular Biology (1B)",
+   "stem": "A cDNA copied from a mature eukaryotic mRNA is 1.8 kb long, but the gene's transcribed region in genomic DNA spans 7.5 kb. What best explains the difference?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Introns were removed from the primary transcript by splicing"
+    },
+    {
+     "id": "B",
+     "text": "The poly(A) tail was removed before cDNA synthesis"
+    },
+    {
+     "id": "C",
+     "text": "The 5' cap trims several kilobases from the start of the transcript"
+    },
+    {
+     "id": "D",
+     "text": "Reverse transcriptase copies only the protein-coding codons"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Eukaryotic genes contain introns that are transcribed into pre-mRNA and then removed by the spliceosome, which joins the exons. cDNA is made from processed mRNA, so it contains only exon sequence (including UTRs) and is much shorter than the gene. This is also why cDNA, not genomic DNA, is used to express eukaryotic proteins in bacteria, which cannot splice."
+  },
+  {
+   "id": "MCAT-Q-3513",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Nervous and Endocrine Systems (3A)",
+   "stem": "A male athlete takes high doses of a synthetic testosterone analog for several months. Which set of changes is most likely?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Plasma LH falls, testosterone inside the testes falls, and sperm production decreases"
+    },
+    {
+     "id": "B",
+     "text": "Plasma LH rises, testosterone inside the testes rises, and sperm production increases"
+    },
+    {
+     "id": "C",
+     "text": "Plasma LH falls, but FSH rises enough to keep sperm production normal"
+    },
+    {
+     "id": "D",
+     "text": "Plasma LH stays the same, because androgens feed back on FSH secretion only"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Androgens exert negative feedback on the hypothalamus (GnRH) and the anterior pituitary, so LH and FSH both fall. Without LH, Leydig cells make little testosterone, so the very high local testosterone that Sertoli cells need for spermatogenesis disappears, even though blood androgen levels are high from the drug. Sperm counts drop and the testes shrink."
+  },
+  {
+   "id": "MCAT-Q-1054",
+   "section": "Biological and Biochemical Foundations of Living Systems",
+   "topic": "Organ Systems (3B)",
+   "stem": "A person breathing 12 times/min with a tidal volume of 500 mL switches to 24 times/min at 250 mL. Anatomic dead space is 150 mL. How does alveolar ventilation change?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "It stays at 6.0 L/min"
+    },
+    {
+     "id": "B",
+     "text": "It rises from 4.2 L/min to 4.8 L/min"
+    },
+    {
+     "id": "C",
+     "text": "It falls from 6.0 L/min to 2.4 L/min"
+    },
+    {
+     "id": "D",
+     "text": "It falls from 4.2 L/min to 2.4 L/min"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Alveolar ventilation = (tidal volume - dead space) x rate. Before: (500 - 150) x 12 = 4,200 mL/min. After: (250 - 150) x 24 = 2,400 mL/min. Total minute ventilation is 6.0 L/min both times, but rapid shallow breathing spends a larger share of each breath on dead space."
+  },
+  {
+   "id": "MCAT-Q-0043",
+   "section": "Chemical and Physical Foundations of Biological Systems",
+   "topic": "Organic Chemistry",
+   "stem": "A mixture is spotted on a silica gel TLC plate and developed with a nonpolar solvent. Which compound will have the highest Rf?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Toluene"
+    },
+    {
+     "id": "B",
+     "text": "Benzyl alcohol"
+    },
+    {
+     "id": "C",
+     "text": "Benzoic acid"
+    },
+    {
+     "id": "D",
+     "text": "Benzamide"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Silica gel is a polar stationary phase. Polar compounds adsorb strongly and travel only a short distance, while nonpolar compounds stay in the moving nonpolar solvent. Toluene is the least polar choice, so it travels farthest and has the highest Rf."
+  },
+  {
+   "id": "MCAT-Q-3108",
+   "section": "Chemical and Physical Foundations of Biological Systems",
+   "topic": "Physics",
+   "stem": "A block attached to a horizontal spring slides on a frictionless surface with amplitude A. If the block is instead released so that it oscillates with amplitude 2A, how do its maximum speed and total mechanical energy change?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Maximum speed doubles; energy doubles."
+    },
+    {
+     "id": "B",
+     "text": "Maximum speed increases by sqrt(2); energy doubles."
+    },
+    {
+     "id": "C",
+     "text": "Maximum speed quadruples; energy quadruples."
+    },
+    {
+     "id": "D",
+     "text": "Maximum speed doubles; energy quadruples."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Total energy equals the spring energy at the turning point, E = (1/2)kA^2, so doubling A multiplies E by 4. At equilibrium all of that energy is kinetic: (1/2)m v(max)^2 = (1/2)kA^2, so v(max) = A sqrt(k/m), which doubles. The period, sqrt(m/k) times 2 pi, does not change."
+  },
+  {
+   "id": "MCAT-Q-3719",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Psychological Disorders",
+   "stem": "Three weeks after surviving a ferry fire, Divya has nightmares and flashbacks, avoids the harbor and startles easily. Which statement about her diagnosis is most accurate?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Acute stress disorder fits; PTSD requires that symptoms last more than one month."
+    },
+    {
+     "id": "B",
+     "text": "She meets criteria for PTSD now, since her symptoms began within days of the fire."
+    },
+    {
+     "id": "C",
+     "text": "No trauma-related diagnosis is possible until her symptoms have lasted six months."
+    },
+    {
+     "id": "D",
+     "text": "Adjustment disorder fits, because trauma disorders require repeated exposure."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Acute stress disorder and PTSD share intrusive memories, avoidance, negative mood and hyperarousal after a trauma. The difference is timing: acute stress disorder covers 3 days to 1 month after the event, and PTSD requires symptoms lasting more than 1 month. At three weeks, Divya fits acute stress disorder; if symptoms persist past a month, the diagnosis would become PTSD."
+  },
+  {
+   "id": "MCAT-Q-3835",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Research Methods and Statistics",
+   "stem": "A study of 40,000 adults finds that people who drink tea daily score 0.4 points higher on a 100-point memory test than people who do not (p < .001). Which conclusion is most appropriate?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Because p is so small, daily tea drinking must have a large effect on memory."
+    },
+    {
+     "id": "B",
+     "text": "Because the sample is so large, the result is probably a false positive."
+    },
+    {
+     "id": "C",
+     "text": "The gap is statistically reliable but too small to matter in practice."
+    },
+    {
+     "id": "D",
+     "text": "Daily tea drinking causes a small but real improvement in memory scores."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Statistical significance and effect size answer different questions. With 40,000 participants, even a trivial difference can produce a very small p-value, but 0.4 points on a 100-point test is negligible in practical terms. Always look at the size of the effect, not just the p-value, and remember that an observational design cannot establish cause."
+  },
+  {
+   "id": "MCAT-Q-3602",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Sensation and Perception",
+   "stem": "A food scientist can just tell that a syrup with 25 g/L of sugar has become sweeter once it reaches 26 g/L. According to Weber's law, about how much sugar must be added to a 150 g/L syrup for her to just notice the change?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "0.17 g/L"
+    },
+    {
+     "id": "B",
+     "text": "1 g/L"
+    },
+    {
+     "id": "C",
+     "text": "4 g/L"
+    },
+    {
+     "id": "D",
+     "text": "6 g/L"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Weber's law says the just-noticeable difference is a constant proportion of the starting intensity. The Weber fraction here is 1/25 = 0.04. At 150 g/L, the JND is 0.04 x 150 = 6 g/L."
+  },
+  {
+   "id": "MCAT-Q-3816",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Social Inequality",
+   "stem": "A city's three waste incinerators and its largest diesel truck depot all sit in its lowest-income neighborhoods, where childhood asthma rates are twice the city average. Concern about this unequal burden of pollution is central to which concept?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Gentrification"
+    },
+    {
+     "id": "B",
+     "text": "Social reproduction"
+    },
+    {
+     "id": "C",
+     "text": "Environmental justice"
+    },
+    {
+     "id": "D",
+     "text": "Relative deprivation"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Environmental justice addresses the unequal distribution of environmental hazards, such as pollution and toxic sites, and of their health effects across social groups. Low-income and marginalized communities often bear a disproportionate share of these burdens. The clustering of incinerators near the poorest neighborhoods, with higher asthma rates there, is a textbook example."
+  },
+  {
+   "id": "MCAT-Q-3741",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Social Psychology",
+   "stem": "In obedience studies modeled on Milgram's, which change in procedure would be expected to produce the LOWEST rate of full obedience?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The experimenter gives orders by telephone from another room."
+    },
+    {
+     "id": "B",
+     "text": "The study is run at a prestigious university instead of an office."
+    },
+    {
+     "id": "C",
+     "text": "The learner is in a separate room and cannot be heard at all."
+    },
+    {
+     "id": "D",
+     "text": "The participant reads questions while another person gives shocks."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Obedience in Milgram-style studies depends on the closeness and legitimacy of the authority and the distance from the victim. When the experimenter gives orders by phone rather than in person, the authority's pressure weakens and full obedience drops sharply. Making the authority more legitimate or the victim more remote does the opposite."
+  },
+  {
+   "id": "MCAT-Q-2036",
+   "section": "Psychological, Social, and Biological Foundations of Behavior",
+   "topic": "Social Structure and Culture",
+   "stem": "A physician who is also a parent is expected to stay late for an emergency surgery on the same evening as her child's school performance. This situation best illustrates:",
+   "choices": [
+    {
+     "id": "A",
+     "text": "role strain."
+    },
+    {
+     "id": "B",
+     "text": "role conflict."
+    },
+    {
+     "id": "C",
+     "text": "role exit."
+    },
+    {
+     "id": "D",
+     "text": "status inconsistency."
+    }
+   ],
+   "answer": "B",
+   "explanation": "Role conflict arises when the demands of two different roles, here physician and parent, are incompatible."
+  }
+ ]
+}

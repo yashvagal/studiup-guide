@@ -1,0 +1,3608 @@
+{
+ "exam": "gre",
+ "source": "studiup-app supabase/seed/gre.json (read-only export)",
+ "exported_at": "2026-12-05",
+ "filter": "single choice, no passage or figure, difficulty 2-4, short stems",
+ "items": [
+  {
+   "id": "GRE-Q-2224",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "A plumber in Tromso charges a fixed call-out fee plus a constant hourly rate. A 2-hour job costs $190 and a 5-hour job costs $385. What is the call-out fee?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$60"
+    },
+    {
+     "id": "B",
+     "text": "$65"
+    },
+    {
+     "id": "C",
+     "text": "$77"
+    },
+    {
+     "id": "D",
+     "text": "$95"
+    },
+    {
+     "id": "E",
+     "text": "$125"
+    }
+   ],
+   "answer": "A",
+   "explanation": "The 3 extra hours add 385 - 190 = 195 dollars, so the hourly rate is 195 / 3 = 65 dollars. The 2-hour job then has 2 x 65 = 130 dollars of labor, so the fee is 190 - 130 = 60 dollars. Check: 60 + 5(65) = 385."
+  },
+  {
+   "id": "GRE-Q-2028",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "If m is an odd integer and n is an even integer, which of the following must be odd?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2m + n"
+    },
+    {
+     "id": "B",
+     "text": "mn + n"
+    },
+    {
+     "id": "C",
+     "text": "(m + 1)(n + 1)"
+    },
+    {
+     "id": "D",
+     "text": "n^2 + 2m"
+    },
+    {
+     "id": "E",
+     "text": "m^2 + mn"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Track parity. m^2 is odd x odd = odd, and mn is odd x even = even. Odd + even = odd, so m^2 + mn is always odd. Each other expression is even for every allowed m and n."
+  },
+  {
+   "id": "GRE-Q-2623",
+   "section": "Quantitative Reasoning",
+   "topic": "Data Analysis",
+   "stem": "The average (arithmetic mean) of n numbers is 20. When 50 is added to the list, the average of the n + 1 numbers is 23. What is n?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "3"
+    },
+    {
+     "id": "B",
+     "text": "9"
+    },
+    {
+     "id": "C",
+     "text": "10"
+    },
+    {
+     "id": "D",
+     "text": "27"
+    },
+    {
+     "id": "E",
+     "text": "30"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Write the new total two ways: 20n + 50 = 23(n + 1). This gives 20n + 50 = 23n + 23, so 27 = 3n and n = 9. Check: 9 numbers totaling 180 plus 50 make 230, and 230/10 = 23."
+  },
+  {
+   "id": "GRE-Q-2424",
+   "section": "Quantitative Reasoning",
+   "topic": "Geometry",
+   "stem": "A rectangle has a perimeter of 34 and a diagonal of length 13. What is the area of the rectangle?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "60"
+    },
+    {
+     "id": "B",
+     "text": "65"
+    },
+    {
+     "id": "C",
+     "text": "120"
+    },
+    {
+     "id": "D",
+     "text": "144"
+    },
+    {
+     "id": "E",
+     "text": "169"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Let the sides be l and w. The perimeter gives l + w = 17, and the diagonal gives l^2 + w^2 = 169. Squaring the first equation, l^2 + 2lw + w^2 = 289, so 2lw = 289 - 169 = 120 and the area lw = 60. (The rectangle is 12 by 5.)"
+  },
+  {
+   "id": "GRE-Q-3321",
+   "section": "Verbal Reasoning",
+   "topic": "Reading Comprehension",
+   "stem": "Survey organizers mailed a questionnaire about local parks to 5,000 residents of the Norhaven region. Of the 1,200 residents who replied, 80 percent said they visit a park at least once a week. The organizers conclude that most Norhaven residents visit a park at least once a week.\n\nThe organizers' conclusion depends on which of the following assumptions?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "At least 80 percent of all Norhaven residents visit a park at least weekly."
+    },
+    {
+     "id": "B",
+     "text": "The questionnaire was mailed during the season when park use is highest."
+    },
+    {
+     "id": "C",
+     "text": "Norhaven has more parks per resident than any neighboring region has."
+    },
+    {
+     "id": "D",
+     "text": "Every resident who received the questionnaire was old enough to visit a park without an adult present."
+    },
+    {
+     "id": "E",
+     "text": "Residents who replied were not much more likely to visit parks than residents who did not reply."
+    }
+   ],
+   "answer": "E",
+   "explanation": "Only 1,200 of 5,000 people replied, yet the conclusion covers all residents. That leap works only if the people who replied are roughly representative in their park use. If park lovers were far more likely to answer, the 80 percent figure could greatly overstate park use across the region (if no non-replier visited weekly, only 960 of 5,000 would)."
+  },
+  {
+   "id": "GRE-Q-2225",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "The function f is linear, f(2) = 11 and f(6) = 3. What is the value of f(-1)?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "5"
+    },
+    {
+     "id": "B",
+     "text": "13"
+    },
+    {
+     "id": "C",
+     "text": "15"
+    },
+    {
+     "id": "D",
+     "text": "17"
+    },
+    {
+     "id": "E",
+     "text": "19"
+    }
+   ],
+   "answer": "D",
+   "explanation": "A linear function changes by the same amount for each unit step. From x = 2 to x = 6 the output drops by 8 over 4 units, so the slope is -2. Going from x = 2 back to x = -1 is 3 units to the left, so the output rises by 3 x 2 = 6: f(-1) = 11 + 6 = 17."
+  },
+  {
+   "id": "GRE-Q-2026",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "What is the least integer greater than 1 that leaves a remainder of 1 when divided by each of 4, 5, 6 and 9?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "61"
+    },
+    {
+     "id": "B",
+     "text": "121"
+    },
+    {
+     "id": "C",
+     "text": "181"
+    },
+    {
+     "id": "D",
+     "text": "361"
+    },
+    {
+     "id": "E",
+     "text": "1081"
+    }
+   ],
+   "answer": "C",
+   "explanation": "A number that leaves remainder 1 for each divisor is 1 more than a common multiple of all of them. LCM(4, 5, 6, 9) = 2^2 x 3^2 x 5 = 180, so the least such number greater than 1 is 181."
+  },
+  {
+   "id": "GRE-Q-2622",
+   "section": "Quantitative Reasoning",
+   "topic": "Data Analysis",
+   "stem": "Seven different positive integers have a median of 10 and an average (arithmetic mean) of 12. What is the greatest possible value of the largest of the seven integers?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "31"
+    },
+    {
+     "id": "B",
+     "text": "39"
+    },
+    {
+     "id": "C",
+     "text": "45"
+    },
+    {
+     "id": "D",
+     "text": "48"
+    },
+    {
+     "id": "E",
+     "text": "51"
+    }
+   ],
+   "answer": "C",
+   "explanation": "The seven integers sum to 7 x 12 = 84. To make the largest as big as possible, make the other six as small as the conditions allow: three different positive integers below 10 (1, 2, 3), the median 10, and two different integers above 10 but below the largest (11, 12). Those six sum to 39, so the largest can be 84 - 39 = 45."
+  },
+  {
+   "id": "GRE-Q-2425",
+   "section": "Quantitative Reasoning",
+   "topic": "Geometry",
+   "stem": "An isosceles trapezoid has parallel sides of lengths 10 and 24, and each of its two nonparallel sides has length 25. What is the area of the trapezoid?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "408"
+    },
+    {
+     "id": "B",
+     "text": "425"
+    },
+    {
+     "id": "C",
+     "text": "600"
+    },
+    {
+     "id": "D",
+     "text": "816"
+    },
+    {
+     "id": "E",
+     "text": "850"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Drop perpendiculars from the ends of the shorter base. They cut off two right triangles, each with a horizontal leg of (24 - 10)/2 = 7 and hypotenuse 25, so the height is sqrt(25^2 - 7^2) = sqrt(576) = 24. Area = (1/2)(10 + 24)(24) = 17 x 24 = 408."
+  },
+  {
+   "id": "GRE-Q-3320",
+   "section": "Verbal Reasoning",
+   "topic": "Reading Comprehension",
+   "stem": "Planner: The Kubeka district's only grocery store closes at 6 p.m., and many residents work until 7 p.m. If a second grocery store that stays open until 10 p.m. opens in the district, residents who now drive to stores outside the district will start shopping locally.\n\nThe planner's argument depends on which of the following assumptions?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The new store will charge lower prices than the stores outside the district."
+    },
+    {
+     "id": "B",
+     "text": "Most residents of the Kubeka district own cars."
+    },
+    {
+     "id": "C",
+     "text": "The existing store will extend its hours once the new store opens."
+    },
+    {
+     "id": "D",
+     "text": "Some residents shop outside the district because the local store closes before they get off work."
+    },
+    {
+     "id": "E",
+     "text": "Residents who work until 7 p.m. would rather do their grocery shopping on weekends than on weekday evenings."
+    }
+   ],
+   "answer": "D",
+   "explanation": "The gap is between the evidence (the local store closes early) and the conclusion (late hours will win back out-of-district shoppers). The argument needs the early closing to be at least part of why those residents shop elsewhere; if none of them shop elsewhere for that reason, a late-closing store would not change their habits."
+  },
+  {
+   "id": "GRE-Q-2223",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "If 2 <= a <= 6 and -3 <= b <= 1, what is the greatest possible value of a - 2b ?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "0"
+    },
+    {
+     "id": "B",
+     "text": "4"
+    },
+    {
+     "id": "C",
+     "text": "8"
+    },
+    {
+     "id": "D",
+     "text": "9"
+    },
+    {
+     "id": "E",
+     "text": "12"
+    }
+   ],
+   "answer": "E",
+   "explanation": "To make a - 2b as large as possible, make a as large as possible and subtract as little as possible. The largest a is 6. Because b is subtracted (twice), choose the smallest b, -3: a - 2b = 6 - 2(-3) = 6 + 6 = 12."
+  },
+  {
+   "id": "GRE-Q-2030",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "A rectangular floor measuring 84 inches by 156 inches is to be covered exactly, with no cutting or overlap, by identical square tiles whose side length is a whole number of inches. What is the least number of tiles that can be used?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "7"
+    },
+    {
+     "id": "B",
+     "text": "12"
+    },
+    {
+     "id": "C",
+     "text": "13"
+    },
+    {
+     "id": "D",
+     "text": "20"
+    },
+    {
+     "id": "E",
+     "text": "91"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Fewest tiles means the largest tile, and the tile side must divide both 84 and 156. GCD(84, 156) = 12, since 84 = 2^2 x 3 x 7 and 156 = 2^2 x 3 x 13. The floor is then 84/12 = 7 tiles by 156/12 = 13 tiles, for 7 x 13 = 91 tiles."
+  },
+  {
+   "id": "GRE-Q-2624",
+   "section": "Quantitative Reasoning",
+   "topic": "Data Analysis",
+   "stem": "In a seminar, the men had an average (arithmetic mean) score of 72 on a test and the women had an average score of 84. If the average score for the whole seminar was 79, what fraction of the seminar's members were women?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1/3"
+    },
+    {
+     "id": "B",
+     "text": "5/12"
+    },
+    {
+     "id": "C",
+     "text": "1/2"
+    },
+    {
+     "id": "D",
+     "text": "7/12"
+    },
+    {
+     "id": "E",
+     "text": "5/7"
+    }
+   ],
+   "answer": "D",
+   "explanation": "A weighted average sits closer to the larger group. The overall mean 79 is 7 points above 72 and 5 points below 84, so the groups are in the ratio women : men = 7 : 5. Women are 7/(7 + 5) = 7/12 of the seminar. Check: (5 x 72 + 7 x 84)/12 = 948/12 = 79."
+  },
+  {
+   "id": "GRE-Q-2423",
+   "section": "Quantitative Reasoning",
+   "topic": "Geometry",
+   "stem": "In triangle ABC, angle A measures 45 degrees and angle B measures 30 degrees. The altitude from C to side AB has length 6. What is the length of AB?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "6 + 6sqrt(2)"
+    },
+    {
+     "id": "B",
+     "text": "6 + 6sqrt(3)"
+    },
+    {
+     "id": "C",
+     "text": "18"
+    },
+    {
+     "id": "D",
+     "text": "6sqrt(2) + 6sqrt(3)"
+    },
+    {
+     "id": "E",
+     "text": "12 + 6sqrt(3)"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Let D be the foot of the altitude on AB; since angles A and B are acute, D lies between A and B. Triangle ADC is 45-45-90 with leg CD = 6, so AD = 6. Triangle BDC is 30-60-90 with the short leg CD = 6 opposite the 30-degree angle, so BD = 6sqrt(3). Therefore AB = AD + BD = 6 + 6sqrt(3)."
+  },
+  {
+   "id": "GRE-Q-3322",
+   "section": "Verbal Reasoning",
+   "topic": "Reading Comprehension",
+   "stem": "To reduce the number of calls to its customer-service line, Corrin Valley Utilities will post on its website the answers to the twenty questions customers ask most often. Since those twenty questions account for 70 percent of all calls, the number of calls should drop substantially.\n\nThe argument relies on which of the following assumptions?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Many customers who would have called with those questions will check the website first."
+    },
+    {
+     "id": "B",
+     "text": "The website will be redesigned so that the posted answers appear prominently on its home page."
+    },
+    {
+     "id": "C",
+     "text": "The twenty most common questions will stay the same for many years to come."
+    },
+    {
+     "id": "D",
+     "text": "Calls about the twenty questions take agents less time than other calls do."
+    },
+    {
+     "id": "E",
+     "text": "Several other utilities have already posted similar answers on their websites."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Posting answers reduces calls only if customers actually consult the website instead of picking up the phone. Negate the assumption: if almost no would-be callers looked online first, the answers would sit unread and call volume would not change."
+  },
+  {
+   "id": "GRE-Q-2226",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "If 2a + b = 14, 2b + c = 9 and 2c + a = 16, what is the value of a + b + c ?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "9"
+    },
+    {
+     "id": "B",
+     "text": "13"
+    },
+    {
+     "id": "C",
+     "text": "14"
+    },
+    {
+     "id": "D",
+     "text": "39/2"
+    },
+    {
+     "id": "E",
+     "text": "39"
+    }
+   ],
+   "answer": "B",
+   "explanation": "You do not need each variable. Add all three equations: each letter appears once with coefficient 2 and once with coefficient 1, so the left side totals 3a + 3b + 3c, and the right side totals 14 + 9 + 16 = 39. Then 3(a + b + c) = 39, so a + b + c = 13."
+  },
+  {
+   "id": "GRE-Q-2025",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "How many integers from 1 to 200, inclusive, are divisible by 6 but not by 8?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "8"
+    },
+    {
+     "id": "B",
+     "text": "17"
+    },
+    {
+     "id": "C",
+     "text": "25"
+    },
+    {
+     "id": "D",
+     "text": "29"
+    },
+    {
+     "id": "E",
+     "text": "33"
+    }
+   ],
+   "answer": "C",
+   "explanation": "There are floor(200/6) = 33 multiples of 6. A number divisible by both 6 and 8 is a multiple of their LCM, 24, and there are floor(200/24) = 8 of those. Removing them leaves 33 - 8 = 25."
+  },
+  {
+   "id": "GRE-Q-2621",
+   "section": "Quantitative Reasoning",
+   "topic": "Data Analysis",
+   "stem": "A shop sold 20 shirts at $12 each, 30 shirts at $15 each and 50 shirts at $20 each. What was the average (arithmetic mean) price of the 100 shirts sold?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$14.50"
+    },
+    {
+     "id": "B",
+     "text": "$15.00"
+    },
+    {
+     "id": "C",
+     "text": "$15.67"
+    },
+    {
+     "id": "D",
+     "text": "$16.60"
+    },
+    {
+     "id": "E",
+     "text": "$16.90"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Find the total revenue and divide by the number of shirts: 20(12) + 30(15) + 50(20) = 240 + 450 + 1,000 = 1,690 dollars, and 1,690/100 = $16.90. The average is pulled toward $20 because half the shirts sold at that price."
+  },
+  {
+   "id": "GRE-Q-2426",
+   "section": "Quantitative Reasoning",
+   "topic": "Geometry",
+   "stem": "A right triangle has a hypotenuse of length 10 and an area of 20. What is the sum of the lengths of its two legs?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2sqrt(5)"
+    },
+    {
+     "id": "B",
+     "text": "4sqrt(5)"
+    },
+    {
+     "id": "C",
+     "text": "10"
+    },
+    {
+     "id": "D",
+     "text": "sqrt(140)"
+    },
+    {
+     "id": "E",
+     "text": "6sqrt(5)"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Call the legs a and b. Then a^2 + b^2 = 100, and the area gives (1/2)ab = 20, so ab = 40. Now (a + b)^2 = a^2 + b^2 + 2ab = 100 + 80 = 180, so a + b = sqrt(180) = 6sqrt(5)."
+  },
+  {
+   "id": "GRE-Q-3319",
+   "section": "Verbal Reasoning",
+   "topic": "Reading Comprehension",
+   "stem": "The new Route 14 bus gets to the university in 25 minutes, ten minutes faster than the train. So most of the students who live along the route and now take the train to class will switch to the bus this fall.\n\nThe argument assumes which of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A ride on the Route 14 bus costs less than a ride on the train."
+    },
+    {
+     "id": "B",
+     "text": "Travel time matters to these students when they choose how to get to the university."
+    },
+    {
+     "id": "C",
+     "text": "Most students along the route live closer to a bus stop than to a train station."
+    },
+    {
+     "id": "D",
+     "text": "The Route 14 bus runs more often than the train does."
+    },
+    {
+     "id": "E",
+     "text": "The university has too little parking for students who drive."
+    }
+   ],
+   "answer": "B",
+   "explanation": "The evidence is that the bus is faster; the conclusion is that students will switch. That link holds only if speed actually influences their choice. If students chose purely on cost, comfort or habit, a faster bus would not move them."
+  },
+  {
+   "id": "GRE-Q-2222",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "What is the sum of all values of x that satisfy |3x - 4| = x + 6 ?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "-1/2"
+    },
+    {
+     "id": "B",
+     "text": "9/2"
+    },
+    {
+     "id": "C",
+     "text": "5"
+    },
+    {
+     "id": "D",
+     "text": "11/2"
+    },
+    {
+     "id": "E",
+     "text": "15/2"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Split into two cases. Case 1: 3x - 4 = x + 6 gives x = 5. Case 2: 3x - 4 = -(x + 6) = -x - 6 gives 4x = -2, so x = -1/2. Check both, because the right side must be nonnegative: x + 6 is 11 and 5.5, so both work. The sum is 5 + (-1/2) = 9/2."
+  },
+  {
+   "id": "GRE-Q-2031",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "Which of the following numbers lies between 2/7 and 3/8 on the number line?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1/5"
+    },
+    {
+     "id": "B",
+     "text": "1/4"
+    },
+    {
+     "id": "C",
+     "text": "5/18"
+    },
+    {
+     "id": "D",
+     "text": "9/25"
+    },
+    {
+     "id": "E",
+     "text": "2/5"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Convert to decimals: 2/7 is about 0.286 and 3/8 = 0.375. Then 9/25 = 0.36, which lies between them. The others are 0.2, 0.25, about 0.278 and 0.4."
+  },
+  {
+   "id": "GRE-Q-2625",
+   "section": "Quantitative Reasoning",
+   "topic": "Data Analysis",
+   "stem": "A town recorded the following rainfall amounts, in inches, for five months: March 3.2, April 4.6, May 5.1, June 2.8 and July 1.9. The median monthly rainfall for these months is approximately what percent of the mean monthly rainfall?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "63%"
+    },
+    {
+     "id": "B",
+     "text": "91%"
+    },
+    {
+     "id": "C",
+     "text": "100%"
+    },
+    {
+     "id": "D",
+     "text": "110%"
+    },
+    {
+     "id": "E",
+     "text": "145%"
+    }
+   ],
+   "answer": "B",
+   "explanation": "In order the amounts are 1.9, 2.8, 3.2, 4.6, 5.1, so the median is 3.2 inches. The total is 17.6, so the mean is 17.6/5 = 3.52 inches. The median as a percent of the mean is 3.2/3.52, about 0.909, or about 91%."
+  },
+  {
+   "id": "GRE-Q-2422",
+   "section": "Quantitative Reasoning",
+   "topic": "Geometry",
+   "stem": "Parallel lines j and k are cut by a transversal. Two interior angles on the same side of the transversal measure (3x + 10) degrees and (5x - 30) degrees. What is the measure, in degrees, of the larger of these two angles?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "20"
+    },
+    {
+     "id": "B",
+     "text": "25"
+    },
+    {
+     "id": "C",
+     "text": "70"
+    },
+    {
+     "id": "D",
+     "text": "85"
+    },
+    {
+     "id": "E",
+     "text": "95"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Same-side interior angles formed by parallel lines are supplementary, not equal. So (3x + 10) + (5x - 30) = 180, which gives 8x = 200 and x = 25. The angles are 3(25) + 10 = 85 and 5(25) - 30 = 95, so the larger is 95."
+  },
+  {
+   "id": "GRE-Q-3323",
+   "section": "Verbal Reasoning",
+   "topic": "Reading Comprehension",
+   "stem": "Ethnomusicologist: The oldest surviving songs of the Tarn islanders all use a five-note scale, while their more recent songs use a seven-note scale. Since the seven-note scale is standard on the nearby mainland, the islanders must have adopted it through contact with mainland musicians.\n\nThe ethnomusicologist's argument depends on which of the following assumptions?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Mainland musicians visited the islands more often than islanders visited the mainland."
+    },
+    {
+     "id": "B",
+     "text": "The islanders stopped composing five-note songs once they took up the seven-note scale."
+    },
+    {
+     "id": "C",
+     "text": "The seven-note scale suits the islanders' instruments better than the five-note scale."
+    },
+    {
+     "id": "D",
+     "text": "The islanders did not arrive at the seven-note scale independently of the mainland."
+    },
+    {
+     "id": "E",
+     "text": "Every song composed on the mainland uses the seven-note scale."
+    }
+   ],
+   "answer": "D",
+   "explanation": "The conclusion names a single source for the new scale: contact with the mainland. That inference requires ruling out an independent origin. If the islanders had invented the seven-note scale themselves, the shared scale would be a coincidence and would show no borrowing."
+  },
+  {
+   "id": "GRE-Q-2228",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "A climbing gym in Kumasi offers two monthly plans. Plan P costs $40 per month plus $3 per visit, and Plan Q costs $15 per month plus $8 per visit. What is the least number of visits in a month for which Plan P costs less than Plan Q?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "4"
+    },
+    {
+     "id": "B",
+     "text": "5"
+    },
+    {
+     "id": "C",
+     "text": "6"
+    },
+    {
+     "id": "D",
+     "text": "8"
+    },
+    {
+     "id": "E",
+     "text": "11"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Write the inequality 40 + 3v < 15 + 8v. Subtract 15 and 3v from both sides: 25 < 5v, so v > 5. The least whole number of visits greater than 5 is 6. Check: at 6 visits Plan P costs 58 dollars and Plan Q costs 63 dollars."
+  },
+  {
+   "id": "GRE-Q-2023",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "What is the units digit of 3^47 x 8^22?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2"
+    },
+    {
+     "id": "B",
+     "text": "4"
+    },
+    {
+     "id": "C",
+     "text": "6"
+    },
+    {
+     "id": "D",
+     "text": "7"
+    },
+    {
+     "id": "E",
+     "text": "8"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Units digits of powers repeat. For 3 the cycle is 3, 9, 7, 1 (length 4); 47 = 4 x 11 + 3, so 3^47 ends in 7. For 8 the cycle is 8, 4, 2, 6; 22 = 4 x 5 + 2, so 8^22 ends in 4. The product's units digit is the units digit of 7 x 4 = 28, which is 8."
+  },
+  {
+   "id": "GRE-Q-2620",
+   "section": "Quantitative Reasoning",
+   "topic": "Data Analysis",
+   "stem": "The list 4, 8, 10, 14, 18, x has an average (arithmetic mean) equal to its median. Which of the following could be the value of x?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "6"
+    },
+    {
+     "id": "B",
+     "text": "9"
+    },
+    {
+     "id": "C",
+     "text": "12"
+    },
+    {
+     "id": "D",
+     "text": "15"
+    },
+    {
+     "id": "E",
+     "text": "20"
+    }
+   ],
+   "answer": "C",
+   "explanation": "The mean is (54 + x)/6. Test each choice: x = 12 gives the ordered list 4, 8, 10, 12, 14, 18, with median (10 + 12)/2 = 11 and mean 66/6 = 11, so it works. For x = 6 the median is 9 and the mean 10; for x = 9 they are 9.5 and 10.5; for x = 15 they are 12 and 11.5; for x = 20 they are 12 and about 12.3. When a value is unknown, its position decides the median, so plugging in the choices is often fastest."
+  },
+  {
+   "id": "GRE-Q-2427",
+   "section": "Quantitative Reasoning",
+   "topic": "Geometry",
+   "stem": "The longest diagonal of a regular hexagon has length 12. What is the distance between two opposite parallel sides of the hexagon?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "6"
+    },
+    {
+     "id": "B",
+     "text": "6sqrt(2)"
+    },
+    {
+     "id": "C",
+     "text": "6sqrt(3)"
+    },
+    {
+     "id": "D",
+     "text": "12"
+    },
+    {
+     "id": "E",
+     "text": "12sqrt(3)"
+    }
+   ],
+   "answer": "C",
+   "explanation": "A regular hexagon is made of six equilateral triangles meeting at the center, and the longest diagonal passes through the center, so it equals two side lengths: the side is 6. The distance between opposite sides is twice the height of one of these triangles, and each height is 6sqrt(3)/2 = 3sqrt(3). So the distance is 6sqrt(3)."
+  },
+  {
+   "id": "GRE-Q-3316",
+   "section": "Verbal Reasoning",
+   "topic": "Reading Comprehension",
+   "stem": "Council member: Households in the town of Brisa that compost their food scraps send, on average, 30 percent less garbage to the landfill than households that do not. So if the town gives a free compost bin to every household that lacks one, the total amount of garbage Brisa sends to the landfill will fall substantially.\n\nWhich of the following, if true, most strengthens the council member's argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Brisa households that compost tend to have larger gardens and more outdoor space than households that do not."
+    },
+    {
+     "id": "B",
+     "text": "Compost bins at Brisa hardware stores cost about as much as a month of garbage fees."
+    },
+    {
+     "id": "C",
+     "text": "Most Brisa households that do not compost say the main reason is that they have no compost bin."
+    },
+    {
+     "id": "D",
+     "text": "Several households that already compost would like to receive a second bin."
+    },
+    {
+     "id": "E",
+     "text": "Residents who compost often use the finished compost in their vegetable gardens."
+    }
+   ],
+   "answer": "C",
+   "explanation": "The argument jumps from 'composters send less garbage' to 'handing out bins will cut garbage', which assumes that non-composters will start composting once they have a bin. Evidence that the lack of a bin is the main barrier fills that gap, making it likely that free bins will turn many non-composters into composters."
+  },
+  {
+   "id": "GRE-Q-2221",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "If g(x) = (2x + 5)/3, for what value of x is g(g(x)) = 7 ?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "-2"
+    },
+    {
+     "id": "B",
+     "text": "3/2"
+    },
+    {
+     "id": "C",
+     "text": "53/9"
+    },
+    {
+     "id": "D",
+     "text": "8"
+    },
+    {
+     "id": "E",
+     "text": "19/2"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Work outward in. Let u = g(x). Then g(u) = 7 means (2u + 5)/3 = 7, so 2u + 5 = 21 and u = 8. Now solve g(x) = 8: (2x + 5)/3 = 8, so 2x + 5 = 24 and x = 19/2. Check: g(19/2) = (19 + 5)/3 = 8 and g(8) = 21/3 = 7."
+  },
+  {
+   "id": "GRE-Q-2116",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "Of the 72 volunteers at a river cleanup, 3/8 worked on the north bank. Of the remaining volunteers, 1/3 worked on the south bank, and everyone else sorted recyclables. How many volunteers sorted recyclables?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "15"
+    },
+    {
+     "id": "B",
+     "text": "21"
+    },
+    {
+     "id": "C",
+     "text": "27"
+    },
+    {
+     "id": "D",
+     "text": "30"
+    },
+    {
+     "id": "E",
+     "text": "45"
+    }
+   ],
+   "answer": "D",
+   "explanation": "North bank: 3/8 of 72 = 27, leaving 72 - 27 = 45. South bank: 1/3 of those 45 = 15. Recyclables: 45 - 15 = 30. The key is that 'of the remaining' makes the second fraction apply to 45, not to 72."
+  },
+  {
+   "id": "GRE-Q-2718",
+   "section": "Quantitative Reasoning",
+   "topic": "Data Analysis",
+   "stem": "A 4-person design team is to be chosen from 6 engineers and 3 illustrators. If the team must include exactly 2 illustrators, how many different teams are possible?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "15"
+    },
+    {
+     "id": "B",
+     "text": "18"
+    },
+    {
+     "id": "C",
+     "text": "45"
+    },
+    {
+     "id": "D",
+     "text": "90"
+    },
+    {
+     "id": "E",
+     "text": "126"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Split the choice into two independent parts. Choose the 2 illustrators: C(3,2) = 3 ways. Choose the other 2 members from the engineers: C(6,2) = 15 ways. Multiply: 3 x 15 = 45 teams."
+  },
+  {
+   "id": "GRE-Q-2421",
+   "section": "Quantitative Reasoning",
+   "topic": "Geometry",
+   "stem": "In triangle PQR, PQ = PR, and the measure of angle P is 3 times the measure of angle Q. What is the measure, in degrees, of angle R?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "36"
+    },
+    {
+     "id": "B",
+     "text": "45"
+    },
+    {
+     "id": "C",
+     "text": "60"
+    },
+    {
+     "id": "D",
+     "text": "72"
+    },
+    {
+     "id": "E",
+     "text": "108"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Equal sides PQ and PR sit opposite angles R and Q, so angle Q = angle R. Call each x; then angle P = 3x and x + x + 3x = 180, so x = 36. Angle R is 36 degrees."
+  },
+  {
+   "id": "GRE-Q-3324",
+   "section": "Verbal Reasoning",
+   "topic": "Reading Comprehension",
+   "stem": "Food scientist: Pears ripened at 20 degrees Celsius produce more of the compound that gives pears their sweet aroma than do pears ripened at 10 degrees. Our new warehouse will ripen pears at 20 degrees, so shoppers will find our pears more appealing than when they came from our old, colder warehouse.\n\nThe food scientist's argument assumes which of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Pears ripened at 20 degrees also develop more sugar than those ripened at 10 degrees."
+    },
+    {
+     "id": "B",
+     "text": "Most shoppers can identify the variety of a pear from its aroma alone."
+    },
+    {
+     "id": "C",
+     "text": "Shoppers judge pears at least partly by the aroma that this compound produces."
+    },
+    {
+     "id": "D",
+     "text": "The new warehouse is closer to the company's largest stores than the old one was."
+    },
+    {
+     "id": "E",
+     "text": "Other fruit companies already ripen their pears at 20 degrees Celsius."
+    }
+   ],
+   "answer": "C",
+   "explanation": "The evidence concerns a chemical compound; the conclusion concerns shoppers' preferences. The argument needs a bridge between them: shoppers must respond to the aroma that the compound creates. If aroma played no part in how shoppers judge pears, more of the compound would not make the pears more appealing."
+  },
+  {
+   "id": "GRE-Q-2229",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "For all numbers a and b, the operation # is defined by a # b = ab - a + b. If 3 # x = 23, what is the value of x?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "5"
+    },
+    {
+     "id": "B",
+     "text": "23/4"
+    },
+    {
+     "id": "C",
+     "text": "13/2"
+    },
+    {
+     "id": "D",
+     "text": "26/3"
+    },
+    {
+     "id": "E",
+     "text": "10"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Substitute a = 3 and b = x into the rule: 3 # x = 3x - 3 + x = 4x - 3. Set 4x - 3 = 23, so 4x = 26 and x = 13/2. Defined operations are just functions with two inputs; the only trap is keeping the inputs in the right places."
+  },
+  {
+   "id": "GRE-Q-2022",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "sqrt(72) + sqrt(98) - sqrt(32) =",
+   "choices": [
+    {
+     "id": "A",
+     "text": "sqrt(138)"
+    },
+    {
+     "id": "B",
+     "text": "9sqrt(2)"
+    },
+    {
+     "id": "C",
+     "text": "sqrt(202)"
+    },
+    {
+     "id": "D",
+     "text": "13sqrt(2)"
+    },
+    {
+     "id": "E",
+     "text": "17sqrt(2)"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Simplify each root by pulling out the largest perfect square: sqrt(72) = 6sqrt(2), sqrt(98) = 7sqrt(2) and sqrt(32) = 4sqrt(2). Now combine like radicals: 6sqrt(2) + 7sqrt(2) - 4sqrt(2) = 9sqrt(2)."
+  },
+  {
+   "id": "GRE-Q-2619",
+   "section": "Quantitative Reasoning",
+   "topic": "Data Analysis",
+   "stem": "List L: 31, 12, 27, 45, 18, 39, 22, 50, 15, 34\nIf the first and third quartiles of list L are the medians of its lowest five and highest five values, respectively, what is the interquartile range of list L?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "16"
+    },
+    {
+     "id": "B",
+     "text": "17"
+    },
+    {
+     "id": "C",
+     "text": "18"
+    },
+    {
+     "id": "D",
+     "text": "21"
+    },
+    {
+     "id": "E",
+     "text": "38"
+    }
+   ],
+   "answer": "D",
+   "explanation": "First sort: 12, 15, 18, 22, 27, 31, 34, 39, 45, 50. The lowest five values are 12, 15, 18, 22, 27, with median 18, and the highest five are 31, 34, 39, 45, 50, with median 39. The interquartile range is 39 - 18 = 21."
+  },
+  {
+   "id": "GRE-Q-2428",
+   "section": "Quantitative Reasoning",
+   "topic": "Geometry",
+   "stem": "The supplement of an angle is 4 times the complement of the same angle. What is the measure of the angle, in degrees?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "18"
+    },
+    {
+     "id": "B",
+     "text": "30"
+    },
+    {
+     "id": "C",
+     "text": "36"
+    },
+    {
+     "id": "D",
+     "text": "60"
+    },
+    {
+     "id": "E",
+     "text": "120"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Let the angle be x. Its supplement is 180 - x and its complement is 90 - x, so 180 - x = 4(90 - x). Expanding, 180 - x = 360 - 4x, so 3x = 180 and x = 60."
+  },
+  {
+   "id": "GRE-Q-3315",
+   "section": "Verbal Reasoning",
+   "topic": "Reading Comprehension",
+   "stem": "Adults who study a second language are, on average, faster at switching between unrelated tasks than adults who speak only one language. A team of researchers concludes from this that learning a second language improves the ability to switch between tasks.\n\nWhich of the following, if true, most strengthens the researchers' conclusion?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Adults who decide to study a new language tend to be more curious, more energetic and more organized than other adults."
+    },
+    {
+     "id": "B",
+     "text": "Adults randomly assigned to a year of language study improved at task switching more than adults assigned to music study."
+    },
+    {
+     "id": "C",
+     "text": "Task-switching tests measure how quickly a person can shift from one rule to another."
+    },
+    {
+     "id": "D",
+     "text": "Children usually pick up new languages more quickly than adults do."
+    },
+    {
+     "id": "E",
+     "text": "Many adults who speak two languages learned their second one in childhood."
+    }
+   ],
+   "answer": "B",
+   "explanation": "The original evidence is a correlation, and people who choose to study languages may already differ in ways that affect task switching. Random assignment removes that self-selection, and comparing language study with another demanding course shows that the gain is specific to language learning rather than to any challenging study."
+  },
+  {
+   "id": "GRE-Q-2220",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "A community theater in Valparaiso sold 340 tickets for a total of $3,960. Adult tickets cost $14 each and student tickets cost $9 each. How many student tickets were sold?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "100"
+    },
+    {
+     "id": "B",
+     "text": "160"
+    },
+    {
+     "id": "C",
+     "text": "170"
+    },
+    {
+     "id": "D",
+     "text": "180"
+    },
+    {
+     "id": "E",
+     "text": "220"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Let a be adult tickets and s be student tickets: a + s = 340 and 14a + 9s = 3,960. If all 340 tickets had been adult tickets, revenue would be 14 x 340 = 4,760 dollars, which is 800 too much. Each student ticket in place of an adult ticket lowers revenue by 5 dollars, so s = 800 / 5 = 160 (and a = 180)."
+  },
+  {
+   "id": "GRE-Q-2118",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "A school library has 1,500 books, and 40% of them are fiction. If the library adds 300 fiction books and makes no other changes, what percent of its books will be fiction?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "40%"
+    },
+    {
+     "id": "B",
+     "text": "45%"
+    },
+    {
+     "id": "C",
+     "text": "48%"
+    },
+    {
+     "id": "D",
+     "text": "50%"
+    },
+    {
+     "id": "E",
+     "text": "60%"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Before: 0.40 x 1,500 = 600 fiction books. After: 600 + 300 = 900 fiction books out of 1,500 + 300 = 1,800 books. 900 / 1,800 = 50%. Remember that adding books changes the total as well as the part."
+  },
+  {
+   "id": "GRE-Q-2719",
+   "section": "Quantitative Reasoning",
+   "topic": "Data Analysis",
+   "stem": "Which of the following lists of numbers has the greatest standard deviation?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2, 2, 18, 18"
+    },
+    {
+     "id": "B",
+     "text": "0, 10, 10, 20"
+    },
+    {
+     "id": "C",
+     "text": "50, 52, 54, 56"
+    },
+    {
+     "id": "D",
+     "text": "1, 9, 11, 19"
+    },
+    {
+     "id": "E",
+     "text": "5, 5, 5, 21"
+    }
+   ],
+   "answer": "A",
+   "explanation": "All lists have 4 values, so compare the typical distance from the mean. In 2, 2, 18, 18 the mean is 10 and every value is 8 away, so the squared deviations sum to 4 x 64 = 256. For 0, 10, 10, 20 the sum is 100 + 0 + 0 + 100 = 200; for 1, 9, 11, 19 it is 81 + 1 + 1 + 81 = 164; for 5, 5, 5, 21 (mean 9) it is 16 + 16 + 16 + 144 = 192; and 50, 52, 54, 56 gives only 20. The first list has the largest sum, so it has the greatest standard deviation."
+  },
+  {
+   "id": "GRE-Q-2420",
+   "section": "Quantitative Reasoning",
+   "topic": "Geometry",
+   "stem": "In trapezoid ABCD, side AB is parallel to side CD, AB = 15 and CD = 6. Diagonals AC and BD intersect at point E. If AC = 28, what is the length of AE?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "8"
+    },
+    {
+     "id": "B",
+     "text": "11.2"
+    },
+    {
+     "id": "C",
+     "text": "14"
+    },
+    {
+     "id": "D",
+     "text": "20"
+    },
+    {
+     "id": "E",
+     "text": "70"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Because AB is parallel to CD, alternate interior angles make triangle ABE similar to triangle CDE, with ratio AB : CD = 15 : 6 = 5 : 2. So AE : EC = 5 : 2, and AE is 5/7 of the diagonal: AE = (5/7) x 28 = 20."
+  },
+  {
+   "id": "GRE-Q-3325",
+   "section": "Verbal Reasoning",
+   "topic": "Reading Comprehension",
+   "stem": "Columnist: Over the past decade, the share of the country of Dovrena's electricity that is generated from coal fell from 40 percent to 25 percent. Therefore, Dovrena generated less electricity from coal last year than it did a decade ago.\n\nThe columnist's argument depends on which of the following assumptions?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Dovrena's total electricity output did not increase at all over the past decade."
+    },
+    {
+     "id": "B",
+     "text": "Dovrena's total electricity output last year was less than 1.6 times its total output a decade ago."
+    },
+    {
+     "id": "C",
+     "text": "The share of Dovrena's electricity generated from natural gas rose substantially over the same decade."
+    },
+    {
+     "id": "D",
+     "text": "Coal will make up an even smaller share of Dovrena's electricity in the coming decade."
+    },
+    {
+     "id": "E",
+     "text": "Dovrena's coal-burning power plants ran at full capacity a decade ago."
+    }
+   ],
+   "answer": "B",
+   "explanation": "A falling share does not guarantee a falling amount, because the total can grow. Coal generation went from 0.40 of the old total to 0.25 of the new total, and 0.25 x (new total) < 0.40 x (old total) only when the new total is less than 0.40/0.25 = 1.6 times the old one. So the argument requires total output to have grown by less than 60 percent."
+  },
+  {
+   "id": "GRE-Q-2230",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "The function f satisfies f(x + 2) = f(x) + 5 for all numbers x, and f(1) = 4. What is the value of f(15)?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "34"
+    },
+    {
+     "id": "B",
+     "text": "35"
+    },
+    {
+     "id": "C",
+     "text": "39"
+    },
+    {
+     "id": "D",
+     "text": "44"
+    },
+    {
+     "id": "E",
+     "text": "74"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Each time the input goes up by 2, the output goes up by 5. Going from 1 to 15 is an increase of 14 in the input, which is 14 / 2 = 7 steps. So f(15) = 4 + 7(5) = 39."
+  },
+  {
+   "id": "GRE-Q-2021",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "On a number line, point M is the midpoint of the segment whose endpoints are -3/4 and 5/2. What is the coordinate of M?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1/3"
+    },
+    {
+     "id": "B",
+     "text": "7/8"
+    },
+    {
+     "id": "C",
+     "text": "13/8"
+    },
+    {
+     "id": "D",
+     "text": "7/4"
+    },
+    {
+     "id": "E",
+     "text": "13/4"
+    }
+   ],
+   "answer": "B",
+   "explanation": "The midpoint is the average of the endpoints: (-3/4 + 5/2)/2. Using fourths, -3/4 + 10/4 = 7/4, and half of 7/4 is 7/8. A quick sense check: 7/8 lies between the endpoints and is 13/8 from each of them."
+  },
+  {
+   "id": "GRE-Q-2618",
+   "section": "Quantitative Reasoning",
+   "topic": "Data Analysis",
+   "stem": "In a survey of 25 households on Calle Ortega, 3 households own no car, 7 own 1 car, 10 own 2 cars and 5 own 3 cars. What is the average (arithmetic mean) number of cars per household?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1.50"
+    },
+    {
+     "id": "B",
+     "text": "1.68"
+    },
+    {
+     "id": "C",
+     "text": "1.91"
+    },
+    {
+     "id": "D",
+     "text": "2.00"
+    },
+    {
+     "id": "E",
+     "text": "6.25"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Multiply each number of cars by how many households own that many, then add: 0(3) + 1(7) + 2(10) + 3(5) = 0 + 7 + 20 + 15 = 42 cars. Divide by all 25 households, including the 3 with no car: 42/25 = 1.68."
+  },
+  {
+   "id": "GRE-Q-2429",
+   "section": "Quantitative Reasoning",
+   "topic": "Geometry",
+   "stem": "A right triangle has legs of lengths 10 and 15. A square is drawn inside it so that one vertex of the square is at the right angle, two sides of the square lie along the legs, and the vertex opposite the right angle lies on the hypotenuse. What is the side length of the square?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "5"
+    },
+    {
+     "id": "B",
+     "text": "6"
+    },
+    {
+     "id": "C",
+     "text": "7.5"
+    },
+    {
+     "id": "D",
+     "text": "5sqrt(3)"
+    },
+    {
+     "id": "E",
+     "text": "12.5"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Put the right angle at the origin with legs along the axes, so the hypotenuse is the line x/15 + y/10 = 1. The square's far corner is (s, s), so s/15 + s/10 = 1, giving s(1/15 + 1/10) = 1 and s = 6. Equivalently, the small triangle above the square is similar to the whole triangle: (10 - s)/s = 10/15."
+  },
+  {
+   "id": "GRE-Q-3314",
+   "section": "Verbal Reasoning",
+   "topic": "Reading Comprehension",
+   "stem": "Archaeologists excavating Qasr Nimah, an inland settlement, found many pots decorated in a distinctive style otherwise known only from settlements on a coast 500 kilometers to the west. They conclude that the people of Qasr Nimah traded with those coastal settlements.\n\nWhich of the following, if true, most strengthens the archaeologists' conclusion?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Analysis shows the pots at Qasr Nimah were made of a clay found only near the western coast."
+    },
+    {
+     "id": "B",
+     "text": "Potters at Qasr Nimah made vessels in a number of different styles, some of them borrowed from neighbors."
+    },
+    {
+     "id": "C",
+     "text": "The coastal style of decoration remained in use for roughly three centuries."
+    },
+    {
+     "id": "D",
+     "text": "Qasr Nimah has also yielded stone tools made in a distinctly local style."
+    },
+    {
+     "id": "E",
+     "text": "The coastal settlements were considerably larger than Qasr Nimah was."
+    }
+   ],
+   "answer": "A",
+   "explanation": "The main alternative to trade is that local potters imitated the coastal style. If the clay itself comes only from the coast, the pots were made there and carried inland, which strongly supports exchange between the two places."
+  },
+  {
+   "id": "GRE-Q-2219",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "Which of the following inequalities is equivalent to -7 < x < 3 ?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "|x + 2| < 5"
+    },
+    {
+     "id": "B",
+     "text": "|x - 2| < 5"
+    },
+    {
+     "id": "C",
+     "text": "|x + 5| < 2"
+    },
+    {
+     "id": "D",
+     "text": "|x - 5| < 2"
+    },
+    {
+     "id": "E",
+     "text": "|x + 2| < 3"
+    }
+   ],
+   "answer": "A",
+   "explanation": "An interval a < x < b can be written as |x - center| < half-width. The center of -7 and 3 is (-7 + 3)/2 = -2 and the half-width is (3 - (-7))/2 = 5. So the interval is |x - (-2)| < 5, which is |x + 2| < 5."
+  },
+  {
+   "id": "GRE-Q-2119",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "A furniture store sets each marked price 60% above its cost, and during a sale it sells items at 25% off the marked price. When an item is sold during the sale, the store's profit is what percent of the item's cost?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "15%"
+    },
+    {
+     "id": "B",
+     "text": "20%"
+    },
+    {
+     "id": "C",
+     "text": "25%"
+    },
+    {
+     "id": "D",
+     "text": "35%"
+    },
+    {
+     "id": "E",
+     "text": "40%"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Use a cost of $100. The marked price is $160, and 25% off removes $40, leaving a sale price of $120. The profit is $20 on a $100 cost, or 20%. In multiplier form, 1.60 x 0.75 = 1.20."
+  },
+  {
+   "id": "GRE-Q-2720",
+   "section": "Quantitative Reasoning",
+   "topic": "Data Analysis",
+   "stem": "The lifetimes of 2,000 light bulbs are approximately normally distributed with a mean of 1,200 hours and a standard deviation of 150 hours. Using the approximation that about 68% of values lie within 1 standard deviation of the mean and about 95% lie within 2 standard deviations, about how many of the bulbs last between 900 and 1,350 hours?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "680"
+    },
+    {
+     "id": "B",
+     "text": "950"
+    },
+    {
+     "id": "C",
+     "text": "1,360"
+    },
+    {
+     "id": "D",
+     "text": "1,630"
+    },
+    {
+     "id": "E",
+     "text": "1,900"
+    }
+   ],
+   "answer": "D",
+   "explanation": "900 is 2 standard deviations below the mean and 1,350 is 1 standard deviation above it. By symmetry, about 95%/2 = 47.5% of values lie between the mean and 2 SD below, and about 68%/2 = 34% lie between the mean and 1 SD above. Together that is 81.5%, and 0.815 x 2,000 = 1,630 bulbs."
+  },
+  {
+   "id": "GRE-Q-2419",
+   "section": "Quantitative Reasoning",
+   "topic": "Geometry",
+   "stem": "When all the interior angles of a convex polygon are added together, the total is 1,980 degrees. What is the number of sides of the polygon?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "9"
+    },
+    {
+     "id": "B",
+     "text": "11"
+    },
+    {
+     "id": "C",
+     "text": "12"
+    },
+    {
+     "id": "D",
+     "text": "13"
+    },
+    {
+     "id": "E",
+     "text": "15"
+    }
+   ],
+   "answer": "D",
+   "explanation": "The interior angles of an n-sided convex polygon sum to (n - 2) x 180 degrees. Solve (n - 2) x 180 = 1,980: n - 2 = 11, so n = 13."
+  },
+  {
+   "id": "GRE-Q-3328",
+   "section": "Verbal Reasoning",
+   "topic": "Reading Comprehension",
+   "stem": "Every fellow at the Corrigan Institute either teaches a seminar or supervises a graduate student, but not both. All fellows who teach a seminar hold a doctorate. Mirela Ionescu is a fellow at the institute who does not hold a doctorate.\n\nWhich of the following must be true?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Every fellow who supervises a graduate student lacks a doctorate."
+    },
+    {
+     "id": "B",
+     "text": "Mirela Ionescu teaches a seminar at the institute."
+    },
+    {
+     "id": "C",
+     "text": "Mirela Ionescu supervises a graduate student at the institute."
+    },
+    {
+     "id": "D",
+     "text": "Most fellows at the institute hold doctorates."
+    },
+    {
+     "id": "E",
+     "text": "Some fellows who hold doctorates supervise graduate students."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Because every seminar teacher has a doctorate, a fellow without one cannot teach a seminar. Every fellow does exactly one of the two jobs, so Ionescu must be the other kind: a supervisor of a graduate student."
+  },
+  {
+   "id": "GRE-Q-2317",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "What is the positive solution of the equation 3x^2 - 7x - 6 = 0 ?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2/3"
+    },
+    {
+     "id": "B",
+     "text": "2"
+    },
+    {
+     "id": "C",
+     "text": "7/3"
+    },
+    {
+     "id": "D",
+     "text": "3"
+    },
+    {
+     "id": "E",
+     "text": "9"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Factor by finding the pair that works with the leading 3: (3x + 2)(x - 3) = 0. So x = -2/3 or x = 3, and the positive solution is 3. The quadratic formula agrees: x = (7 + sqrt(49 + 72))/6 = (7 + 11)/6 = 3."
+  },
+  {
+   "id": "GRE-Q-2020",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "How many positive integers less than 60 have exactly three positive divisors?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "3"
+    },
+    {
+     "id": "B",
+     "text": "4"
+    },
+    {
+     "id": "C",
+     "text": "5"
+    },
+    {
+     "id": "D",
+     "text": "6"
+    },
+    {
+     "id": "E",
+     "text": "7"
+    }
+   ],
+   "answer": "B",
+   "explanation": "A number has exactly three divisors only when it is the square of a prime: p^2 has divisors 1, p and p^2. The squares of primes below 60 are 4, 9, 25 and 49, so there are 4 such numbers. Squares of non-primes, like 16 or 36, have more than three divisors."
+  },
+  {
+   "id": "GRE-Q-2617",
+   "section": "Quantitative Reasoning",
+   "topic": "Data Analysis",
+   "stem": "Rafael's average (arithmetic mean) score on 8 quizzes was 82. After his lowest score was dropped, the average of his remaining 7 scores was 85. What was his lowest score?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "61"
+    },
+    {
+     "id": "B",
+     "text": "64"
+    },
+    {
+     "id": "C",
+     "text": "79"
+    },
+    {
+     "id": "D",
+     "text": "82"
+    },
+    {
+     "id": "E",
+     "text": "106"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Convert each average to a total. The 8 scores sum to 8 x 82 = 656 and the 7 remaining scores sum to 7 x 85 = 595. The dropped score is the difference: 656 - 595 = 61."
+  },
+  {
+   "id": "GRE-Q-2431",
+   "section": "Quantitative Reasoning",
+   "topic": "Geometry",
+   "stem": "In triangle ABC, angle A measures 50 degrees. The bisectors of angles B and C meet at point I inside the triangle. What is the measure, in degrees, of angle BIC?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "65"
+    },
+    {
+     "id": "B",
+     "text": "100"
+    },
+    {
+     "id": "C",
+     "text": "115"
+    },
+    {
+     "id": "D",
+     "text": "130"
+    },
+    {
+     "id": "E",
+     "text": "155"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Angles B and C together measure 180 - 50 = 130 degrees, so their halves, angle IBC and angle ICB, sum to 65 degrees. In triangle BIC, angle BIC = 180 - 65 = 115 degrees. (In general, angle BIC = 90 + A/2.)"
+  },
+  {
+   "id": "GRE-Q-3313",
+   "section": "Verbal Reasoning",
+   "topic": "Reading Comprehension",
+   "stem": "Geologists studying sediment cores from Lake Orsk found a thin layer rich in volcanic glass that formed about 4,200 years ago. They conclude that Mount Tavros, a volcano 300 kilometers away, had a major eruption at about that time.\n\nWhich of the following, if true, most strengthens the geologists' conclusion?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Mount Tavros is the tallest of the several volcanoes in the region."
+    },
+    {
+     "id": "B",
+     "text": "The glass is chemically identical to Mount Tavros rock and unlike rock from any other volcano in the region."
+    },
+    {
+     "id": "C",
+     "text": "A similar glass-rich layer also appears in the lake's sediments from about 9,000 years ago."
+    },
+    {
+     "id": "D",
+     "text": "Sediment cores have not yet been taken from any of the other lakes that lie within 300 kilometers of the volcano."
+    },
+    {
+     "id": "E",
+     "text": "The water level of Lake Orsk was lower 4,200 years ago than it is today."
+    }
+   ],
+   "answer": "B",
+   "explanation": "The weak link is between the glass and this particular volcano, since any of several volcanoes could have produced it. A chemical fingerprint that matches Mount Tavros and no other regional volcano closes that gap."
+  },
+  {
+   "id": "GRE-Q-2218",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "Which of the following describes all values of x that satisfy 5 - 3x <= 2x + 20 ?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "x <= -3"
+    },
+    {
+     "id": "B",
+     "text": "x >= -5"
+    },
+    {
+     "id": "C",
+     "text": "x <= 3"
+    },
+    {
+     "id": "D",
+     "text": "x >= -3"
+    },
+    {
+     "id": "E",
+     "text": "x >= 3"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Move the x terms to one side and the numbers to the other. Subtracting 2x and 5 from both sides gives -5x <= 15. Dividing by -5 flips the sign: x >= -3. Quick check: x = 0 gives 5 <= 20, which is true, and 0 >= -3."
+  },
+  {
+   "id": "GRE-Q-2120",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "In a bag of mixed nuts, the ratio of almonds to cashews by weight is 5 to 3. After 40 grams of cashews are added, the ratio of almonds to cashews by weight becomes 5 to 4. How many grams of cashews were in the bag originally?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "120"
+    },
+    {
+     "id": "B",
+     "text": "160"
+    },
+    {
+     "id": "C",
+     "text": "200"
+    },
+    {
+     "id": "D",
+     "text": "320"
+    },
+    {
+     "id": "E",
+     "text": "360"
+    }
+   ],
+   "answer": "A",
+   "explanation": "The almonds do not change, so keep them at 5 parts in both ratios. The cashews go from 3 parts to 4 parts, so the added 40 grams is 1 part. The original cashews were 3 parts, or 3 x 40 = 120 grams."
+  },
+  {
+   "id": "GRE-Q-2721",
+   "section": "Quantitative Reasoning",
+   "topic": "Data Analysis",
+   "stem": "A drawer contains 4 black socks and 6 gray socks. If 2 socks are taken from the drawer at random without replacement, what is the probability that at least one of them is black?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "4/15"
+    },
+    {
+     "id": "B",
+     "text": "2/5"
+    },
+    {
+     "id": "C",
+     "text": "8/15"
+    },
+    {
+     "id": "D",
+     "text": "16/25"
+    },
+    {
+     "id": "E",
+     "text": "2/3"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Use the complement. The probability that both socks are gray is (6/10)(5/9) = 30/90 = 1/3. So the probability of at least one black sock is 1 - 1/3 = 2/3."
+  },
+  {
+   "id": "GRE-Q-2418",
+   "section": "Quantitative Reasoning",
+   "topic": "Geometry",
+   "stem": "A square has a diagonal of length 12. What is the perimeter of the square?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "24"
+    },
+    {
+     "id": "B",
+     "text": "24sqrt(2)"
+    },
+    {
+     "id": "C",
+     "text": "48"
+    },
+    {
+     "id": "D",
+     "text": "48sqrt(2)"
+    },
+    {
+     "id": "E",
+     "text": "72"
+    }
+   ],
+   "answer": "B",
+   "explanation": "A diagonal cuts a square into two 45-45-90 triangles, whose hypotenuse is the leg times sqrt(2). So each side is 12/sqrt(2) = 6sqrt(2), and the perimeter is 4 x 6sqrt(2) = 24sqrt(2)."
+  },
+  {
+   "id": "GRE-Q-3329",
+   "section": "Verbal Reasoning",
+   "topic": "Reading Comprehension",
+   "stem": "Last year the Sarnia Public Library lent out more e-books than in any year before. Yet e-books made up a smaller share of all the items it lent last year than they had made up the year before.\n\nWhich of the following must be true?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The library's total number of loans fell from the year before to last year."
+    },
+    {
+     "id": "B",
+     "text": "Fewer library members borrowed e-books last year than the year before."
+    },
+    {
+     "id": "C",
+     "text": "The library lent more items other than e-books last year than it did the year before."
+    },
+    {
+     "id": "D",
+     "text": "E-books made up less than half of the library's loans last year."
+    },
+    {
+     "id": "E",
+     "text": "The library added more printed books than e-books to its collection last year."
+    }
+   ],
+   "answer": "C",
+   "explanation": "If e-book loans went up while their share of all loans went down, the other loans must have grown even faster than e-book loans did. So the number of non-e-book loans rose. When a part grows but its share shrinks, the rest of the whole must have grown faster."
+  },
+  {
+   "id": "GRE-Q-2318",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "One solution of the equation x^2 + bx + 21 = 0, where b is a constant, is x = 3. What is the other solution?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "-10"
+    },
+    {
+     "id": "B",
+     "text": "-7"
+    },
+    {
+     "id": "C",
+     "text": "-3"
+    },
+    {
+     "id": "D",
+     "text": "3"
+    },
+    {
+     "id": "E",
+     "text": "7"
+    }
+   ],
+   "answer": "E",
+   "explanation": "For x^2 + bx + c = 0, the product of the two solutions equals c. Here the product is 21, so the other solution is 21/3 = 7. You can check: (x - 3)(x - 7) = x^2 - 10x + 21, so b = -10."
+  },
+  {
+   "id": "GRE-Q-2019",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "(3^7 + 3^7 + 3^7) / 9^3 =",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1/9"
+    },
+    {
+     "id": "B",
+     "text": "1/3"
+    },
+    {
+     "id": "C",
+     "text": "3"
+    },
+    {
+     "id": "D",
+     "text": "9"
+    },
+    {
+     "id": "E",
+     "text": "27"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Three copies of 3^7 add to 3 x 3^7 = 3^8. The denominator is 9^3 = (3^2)^3 = 3^6. Dividing powers of the same base subtracts exponents: 3^8 / 3^6 = 3^2 = 9."
+  },
+  {
+   "id": "GRE-Q-0094",
+   "section": "Quantitative Reasoning",
+   "topic": "Data Analysis",
+   "stem": "The weights of packages at a warehouse are approximately normally distributed with mean 100 and standard deviation 15. Using the approximation that about 68% of values lie within 1 standard deviation of the mean and about 95% lie within 2, about what percent of packages weigh between 85 and 130?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "47.5%"
+    },
+    {
+     "id": "B",
+     "text": "68%"
+    },
+    {
+     "id": "C",
+     "text": "81.5%"
+    },
+    {
+     "id": "D",
+     "text": "95%"
+    },
+    {
+     "id": "E",
+     "text": "97.5%"
+    }
+   ],
+   "answer": "C",
+   "explanation": "85 is 1 standard deviation below the mean and 130 is 2 above. Between 85 and 100 lies half of 68%, or 34%; between 100 and 130 lies half of 95%, or 47.5%. The total is 81.5%."
+  },
+  {
+   "id": "GRE-Q-2518",
+   "section": "Quantitative Reasoning",
+   "topic": "Geometry",
+   "stem": "In the xy-plane, the point (1, 4) is the midpoint of segment PQ, and point P is at (-3, 7). What are the coordinates of point Q?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "(5, 1)"
+    },
+    {
+     "id": "B",
+     "text": "(4, -3)"
+    },
+    {
+     "id": "C",
+     "text": "(-1, 5.5)"
+    },
+    {
+     "id": "D",
+     "text": "(-2, 11)"
+    },
+    {
+     "id": "E",
+     "text": "(-7, 10)"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Going from P to the midpoint changes x by 1 - (-3) = 4 and y by 4 - 7 = -3. Q is the same step again past the midpoint: (1 + 4, 4 - 3) = (5, 1). Equivalently, Q = (2(1) - (-3), 2(4) - 7) = (5, 1)."
+  },
+  {
+   "id": "GRE-Q-3312",
+   "section": "Verbal Reasoning",
+   "topic": "Reading Comprehension",
+   "stem": "After the city of Nerea commissioned murals for thirty previously blank walls downtown, graffiti on those walls fell sharply over the next year. A city official argues that the murals discouraged graffiti and that the program should be extended to other neighborhoods.\n\nWhich of the following, if true, most strengthens the official's argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The city also increased nighttime police patrols downtown during that year."
+    },
+    {
+     "id": "B",
+     "text": "Several of the artists who painted the murals grew up in Nerea."
+    },
+    {
+     "id": "C",
+     "text": "Some downtown business owners dislike the murals' bright colors."
+    },
+    {
+     "id": "D",
+     "text": "Graffiti on similar downtown walls that got no murals stayed at its earlier level during that year."
+    },
+    {
+     "id": "E",
+     "text": "Before the murals, removing graffiti from the blank downtown walls had cost the city a large sum each year."
+    }
+   ],
+   "answer": "D",
+   "explanation": "A before-and-after drop could be part of a wider trend or caused by something else. If comparable walls without murals saw no drop over the same period, the murals become the most plausible explanation for the decline."
+  },
+  {
+   "id": "GRE-Q-2217",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "If f(x) = 3x^2 - 2x and f(a) = 8 for some negative number a, what is the value of a?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "-2"
+    },
+    {
+     "id": "B",
+     "text": "-4/3"
+    },
+    {
+     "id": "C",
+     "text": "-2/3"
+    },
+    {
+     "id": "D",
+     "text": "4/3"
+    },
+    {
+     "id": "E",
+     "text": "2"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Set up 3a^2 - 2a = 8, so 3a^2 - 2a - 8 = 0. Factor: (3a + 4)(a - 2) = 0, giving a = -4/3 or a = 2. The stem says a is negative, so a = -4/3. Check: 3(16/9) + 8/3 = 16/3 + 8/3 = 8."
+  },
+  {
+   "id": "GRE-Q-2121",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "Two cyclists start from the same point at the same time and ride in opposite directions along a straight road, one at 14 kilometers per hour and the other at 18 kilometers per hour. After how many minutes will they be 40 kilometers apart?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "75"
+    },
+    {
+     "id": "B",
+     "text": "100"
+    },
+    {
+     "id": "C",
+     "text": "125"
+    },
+    {
+     "id": "D",
+     "text": "150"
+    },
+    {
+     "id": "E",
+     "text": "600"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Moving in opposite directions, the distance between them grows at 14 + 18 = 32 kilometers per hour. Time = 40 / 32 = 1.25 hours, and 1.25 x 60 = 75 minutes."
+  },
+  {
+   "id": "GRE-Q-2722",
+   "section": "Quantitative Reasoning",
+   "topic": "Data Analysis",
+   "stem": "Eighty passengers rated a ferry service on a scale of 1 to 5. The number of passengers giving each rating was: rating 1, 6 passengers; rating 2, 14 passengers; rating 3, 24 passengers; rating 4, 22 passengers; rating 5, 14 passengers. What is the least rating r such that at least 75 percent of the passengers gave a rating of r or less?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1"
+    },
+    {
+     "id": "B",
+     "text": "2"
+    },
+    {
+     "id": "C",
+     "text": "3"
+    },
+    {
+     "id": "D",
+     "text": "4"
+    },
+    {
+     "id": "E",
+     "text": "5"
+    }
+   ],
+   "answer": "D",
+   "explanation": "75 percent of 80 is 60 passengers. Build cumulative counts: rating 1 or less, 6; 2 or less, 20; 3 or less, 44; 4 or less, 66. The first rating whose cumulative count reaches 60 is 4."
+  },
+  {
+   "id": "GRE-Q-0086",
+   "section": "Quantitative Reasoning",
+   "topic": "Geometry",
+   "stem": "A rectangular box has dimensions 3 by 4 by 12. What is the length of the longest line segment that can be drawn between two corners of the box?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "12"
+    },
+    {
+     "id": "B",
+     "text": "13"
+    },
+    {
+     "id": "C",
+     "text": "15"
+    },
+    {
+     "id": "D",
+     "text": "17"
+    },
+    {
+     "id": "E",
+     "text": "19"
+    }
+   ],
+   "answer": "B",
+   "explanation": "The space diagonal is sqrt(3^2 + 4^2 + 12^2) = sqrt(9 + 16 + 144) = sqrt(169) = 13."
+  },
+  {
+   "id": "GRE-Q-3330",
+   "section": "Verbal Reasoning",
+   "topic": "Reading Comprehension",
+   "stem": "On the islets of the Ketara archipelago, the only native lizard species is active by day on islets that have no predatory birds but is active almost entirely at night on islets where predatory birds hunt by day. Lizards moved by researchers from one kind of islet to the other changed their activity times within a few weeks.\n\nWhich of the following is most strongly supported by the information above?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Predatory birds on the archipelago hunt lizards more often than they hunt any other prey."
+    },
+    {
+     "id": "B",
+     "text": "Lizards on islets with predatory birds have evolved inherited differences in their activity times."
+    },
+    {
+     "id": "C",
+     "text": "Lizards everywhere are safer from every kind of predator at night than during the day."
+    },
+    {
+     "id": "D",
+     "text": "Islets without predatory birds support larger lizard populations than islets with them."
+    },
+    {
+     "id": "E",
+     "text": "Within a lizard's lifetime, its daily activity times can shift in response to local conditions."
+    }
+   ],
+   "answer": "E",
+   "explanation": "The key fact is that individual lizards changed their schedules within weeks of being moved. That shows activity timing is flexible within a lifetime and responds to local conditions such as the presence of daytime hunters. The best-supported answer stays close to what the evidence actually shows."
+  },
+  {
+   "id": "GRE-Q-2319",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "If a + b = 7 and a^2 b + ab^2 = 84, what is the value of a^2 + b^2 ?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "12"
+    },
+    {
+     "id": "B",
+     "text": "25"
+    },
+    {
+     "id": "C",
+     "text": "37"
+    },
+    {
+     "id": "D",
+     "text": "49"
+    },
+    {
+     "id": "E",
+     "text": "73"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Factor the second equation: a^2 b + ab^2 = ab(a + b) = 7ab = 84, so ab = 12. Then use a^2 + b^2 = (a + b)^2 - 2ab = 49 - 24 = 25. (The numbers are 3 and 4, and 9 + 16 = 25.)"
+  },
+  {
+   "id": "GRE-Q-2018",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "The positive integer n leaves a remainder of 6 after division by 8. What remainder does 5n leave after division by 4?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "0"
+    },
+    {
+     "id": "B",
+     "text": "1"
+    },
+    {
+     "id": "C",
+     "text": "2"
+    },
+    {
+     "id": "D",
+     "text": "3"
+    },
+    {
+     "id": "E",
+     "text": "It cannot be determined from the information given."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Write n = 8k + 6. Then 5n = 40k + 30. Since 40k is a multiple of 4 and 30 = 7 x 4 + 2, the remainder is 2 for every k. Quick check: n = 6 gives 30, and n = 14 gives 70 = 17 x 4 + 2."
+  },
+  {
+   "id": "GRE-Q-0093",
+   "section": "Quantitative Reasoning",
+   "topic": "Data Analysis",
+   "stem": "A data set has mean 40 and standard deviation 6. Each value in the data set is multiplied by 3, and then 5 is subtracted from each result. What are the mean and standard deviation of the new data set?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Mean 115, standard deviation 13"
+    },
+    {
+     "id": "B",
+     "text": "Mean 115, standard deviation 18"
+    },
+    {
+     "id": "C",
+     "text": "Mean 120, standard deviation 18"
+    },
+    {
+     "id": "D",
+     "text": "Mean 115, standard deviation 54"
+    },
+    {
+     "id": "E",
+     "text": "Mean 120, standard deviation 13"
+    }
+   ],
+   "answer": "B",
+   "explanation": "The mean follows the same operations: 3(40) - 5 = 115. The standard deviation is multiplied by 3 (spread scales) but is not affected by subtracting 5 (a shift), so it becomes 18."
+  },
+  {
+   "id": "GRE-Q-2519",
+   "section": "Quantitative Reasoning",
+   "topic": "Geometry",
+   "stem": "In a circle of radius 9, a sector has an arc length of 4pi. What is the area of the sector?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "4pi"
+    },
+    {
+     "id": "B",
+     "text": "9pi"
+    },
+    {
+     "id": "C",
+     "text": "18pi"
+    },
+    {
+     "id": "D",
+     "text": "36pi"
+    },
+    {
+     "id": "E",
+     "text": "81pi"
+    }
+   ],
+   "answer": "C",
+   "explanation": "The full circumference is 18pi, so the arc is 4pi/18pi = 2/9 of the circle. The sector is the same fraction of the area: (2/9)(81pi) = 18pi. A shortcut: sector area = (1/2)(radius)(arc length) = (1/2)(9)(4pi) = 18pi."
+  },
+  {
+   "id": "GRE-Q-3311",
+   "section": "Verbal Reasoning",
+   "topic": "Reading Comprehension",
+   "stem": "Gardener Yusuf Demir noticed that tomato plants growing beside basil had fewer hornworms (caterpillars that eat tomato leaves) than tomato plants growing elsewhere in his garden. He hypothesizes that the scent of basil repels the moths that lay hornworm eggs.\n\nWhich of the following, if true, most strengthens Demir's hypothesis?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Basil and tomatoes grow best in similar soil and sunlight conditions."
+    },
+    {
+     "id": "B",
+     "text": "Moths in a lab test laid far fewer eggs on tomato plants sprayed with basil oil than on unsprayed plants."
+    },
+    {
+     "id": "C",
+     "text": "Hornworms feed on peppers and eggplants as well as on tomatoes."
+    },
+    {
+     "id": "D",
+     "text": "The tomato plants beside the basil were planted two weeks later than the other tomato plants in the garden."
+    },
+    {
+     "id": "E",
+     "text": "Basil plants themselves are almost never eaten by hornworms."
+    }
+   ],
+   "answer": "B",
+   "explanation": "The hypothesis names a specific mechanism: basil scent deters the egg-laying moths. A controlled test in which basil scent alone sharply cuts egg-laying isolates exactly that mechanism and rules out other differences between parts of the garden."
+  },
+  {
+   "id": "GRE-Q-0071",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "In a sequence, a_1 = 3 and each term after the first is 1 less than twice the preceding term. What is a_6?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "17"
+    },
+    {
+     "id": "B",
+     "text": "33"
+    },
+    {
+     "id": "C",
+     "text": "63"
+    },
+    {
+     "id": "D",
+     "text": "64"
+    },
+    {
+     "id": "E",
+     "text": "65"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Generate the terms: 3, 5, 9, 17, 33, 65. The sixth term is 65. (In general a_n = 2^n + 1.)"
+  },
+  {
+   "id": "GRE-Q-2122",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "Printer A, working alone at its constant rate, finishes a print job in 12 minutes. Printers A and B, working together at their constant rates, finish the same job in 4 minutes. How many minutes would printer B, working alone, take to finish the job?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "3"
+    },
+    {
+     "id": "B",
+     "text": "6"
+    },
+    {
+     "id": "C",
+     "text": "8"
+    },
+    {
+     "id": "D",
+     "text": "10"
+    },
+    {
+     "id": "E",
+     "text": "16"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Work with rates in jobs per minute. Together the printers do 1/4 of the job per minute and A alone does 1/12, so B does 1/4 - 1/12 = 3/12 - 1/12 = 2/12 = 1/6 of the job per minute. B alone therefore takes 6 minutes."
+  },
+  {
+   "id": "GRE-Q-2723",
+   "section": "Quantitative Reasoning",
+   "topic": "Data Analysis",
+   "stem": "Six friends, including Amara and Bao, are to sit in a row of 6 chairs. In how many of the possible seating arrangements are Amara and Bao NOT sitting next to each other?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "240"
+    },
+    {
+     "id": "B",
+     "text": "360"
+    },
+    {
+     "id": "C",
+     "text": "480"
+    },
+    {
+     "id": "D",
+     "text": "600"
+    },
+    {
+     "id": "E",
+     "text": "720"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Count the total and subtract the arrangements you do not want. Total: 6! = 720. To count arrangements with Amara and Bao together, glue them into one block: 5 units can be arranged in 5! = 120 ways, and the pair can sit in 2 orders, giving 240. So 720 - 240 = 480 arrangements keep them apart."
+  },
+  {
+   "id": "GRE-Q-0085",
+   "section": "Quantitative Reasoning",
+   "topic": "Geometry",
+   "stem": "Line k is perpendicular to the line y = 2x + 1 and passes through the point (4, 3). What is the y-intercept of line k?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "-5"
+    },
+    {
+     "id": "B",
+     "text": "1"
+    },
+    {
+     "id": "C",
+     "text": "3"
+    },
+    {
+     "id": "D",
+     "text": "4"
+    },
+    {
+     "id": "E",
+     "text": "5"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Perpendicular slopes are negative reciprocals, so line k has slope -1/2. Substitute (4, 3): 3 = (-1/2)(4) + b = -2 + b, so b = 5."
+  },
+  {
+   "id": "GRE-Q-3331",
+   "section": "Verbal Reasoning",
+   "topic": "Reading Comprehension",
+   "stem": "An agricultural survey covered every farm in the Velasquez Valley. It found that 60 percent of the valley's farms grow avocados and that 50 percent of the valley's farms grow citrus fruit. The survey did not ask about any other crops.\n\nIf the statements above are true, which of the following must also be true?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Exactly 10 percent of the farms in the valley grow both crops."
+    },
+    {
+     "id": "B",
+     "text": "Some farms in the valley grow neither avocados nor citrus fruit."
+    },
+    {
+     "id": "C",
+     "text": "Most farms that grow citrus fruit also grow avocados."
+    },
+    {
+     "id": "D",
+     "text": "At least one farm in the valley grows both avocados and citrus fruit."
+    },
+    {
+     "id": "E",
+     "text": "More farms in the valley grow both crops than grow citrus fruit alone."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Two groups that together cover 60 + 50 = 110 percent of the farms must overlap by at least 10 percent, since no group of farms can exceed 100 percent. So some farms grow both. How large the overlap is, and whether some farms grow neither, cannot be determined."
+  },
+  {
+   "id": "GRE-Q-2320",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "For all nonzero numbers x and y, the expression (x^3 y^(-2))^2 / (x^(-1) y^3) is equal to which of the following?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "x^5 / y"
+    },
+    {
+     "id": "B",
+     "text": "x^5 / y^7"
+    },
+    {
+     "id": "C",
+     "text": "x^7 / y"
+    },
+    {
+     "id": "D",
+     "text": "x^7 y^7"
+    },
+    {
+     "id": "E",
+     "text": "x^7 / y^7"
+    }
+   ],
+   "answer": "E",
+   "explanation": "First square the numerator by doubling each exponent: x^6 y^(-4). Then divide by subtracting exponents: x^(6 - (-1)) = x^7 and y^(-4 - 3) = y^(-7). A negative exponent moves the factor to the denominator, giving x^7 / y^7."
+  },
+  {
+   "id": "GRE-Q-2017",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "How many prime numbers are greater than 40 and less than 70?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "7"
+    },
+    {
+     "id": "B",
+     "text": "8"
+    },
+    {
+     "id": "C",
+     "text": "9"
+    },
+    {
+     "id": "D",
+     "text": "10"
+    },
+    {
+     "id": "E",
+     "text": "12"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Only odd numbers not ending in 5 can be prime here, so test 41, 43, 47, 49, 51, 53, 57, 59, 61, 63, 67 and 69 for divisibility by 3 and 7 (since sqrt(70) < 9). Remove 49 = 7 x 7, 51 = 3 x 17, 57 = 3 x 19, 63 = 9 x 7 and 69 = 3 x 23. That leaves 41, 43, 47, 53, 59, 61 and 67: seven primes."
+  },
+  {
+   "id": "GRE-Q-0092",
+   "section": "Quantitative Reasoning",
+   "topic": "Data Analysis",
+   "stem": "A committee of 3 people is to be chosen from 5 women and 4 men. How many different committees include at least one man?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "40"
+    },
+    {
+     "id": "B",
+     "text": "64"
+    },
+    {
+     "id": "C",
+     "text": "74"
+    },
+    {
+     "id": "D",
+     "text": "80"
+    },
+    {
+     "id": "E",
+     "text": "84"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Count all committees and subtract those with no men: C(9,3) - C(5,3) = 84 - 10 = 74."
+  },
+  {
+   "id": "GRE-Q-2520",
+   "section": "Quantitative Reasoning",
+   "topic": "Geometry",
+   "stem": "A cylindrical jug with an inside radius of 3 inches and an inside height of 14 inches is completely full of water. All of the water is poured into an empty tank shaped like a rectangular box whose base measures 10 inches by 12 inches. To the nearest hundredth of an inch, how deep is the water in the tank?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1.05"
+    },
+    {
+     "id": "B",
+     "text": "1.10"
+    },
+    {
+     "id": "C",
+     "text": "3.30"
+    },
+    {
+     "id": "D",
+     "text": "6.60"
+    },
+    {
+     "id": "E",
+     "text": "13.19"
+    }
+   ],
+   "answer": "C",
+   "explanation": "The water's volume does not change. In the jug it is pi r^2 h = pi(3^2)(14) = 126pi, about 395.8 cubic inches. In the tank, volume = base area x depth = 120 x depth. So depth = 126pi/120 = 1.05pi, about 3.30 inches."
+  },
+  {
+   "id": "GRE-Q-3308",
+   "section": "Verbal Reasoning",
+   "topic": "Reading Comprehension",
+   "stem": "Historian: Letters written in the port city of Valdessa during the 1700s mention spices far more often, per letter, than do Valdessan letters surviving from the 1600s. This shows that the spice trade became much more important to Valdessa's economy during the 1700s.\n\nWhich of the following, if true, most seriously weakens the historian's argument?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Spices were among the most costly goods traded in the region during both centuries."
+    },
+    {
+     "id": "B",
+     "text": "Valdessa's population roughly doubled during the 1700s as the port attracted workers from the countryside."
+    },
+    {
+     "id": "C",
+     "text": "Some letters from the 1700s complain about new taxes on imported spices."
+    },
+    {
+     "id": "D",
+     "text": "Letters from both centuries were written mainly in the same regional dialect."
+    },
+    {
+     "id": "E",
+     "text": "Most surviving 1600s letters were kept by families; most 1700s ones come from trading-house archives."
+    }
+   ],
+   "answer": "E",
+   "explanation": "The argument treats the surviving letters as a fair sample of each century's concerns. If the earlier letters are mostly family correspondence and the later ones mostly business records, the later letters would mention spices more often in any case, so the shift may reflect which documents survived rather than a change in the economy."
+  },
+  {
+   "id": "GRE-Q-0070",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "If x + 1/x = 5, what is the value of x^2 + 1/x^2?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "23"
+    },
+    {
+     "id": "B",
+     "text": "24"
+    },
+    {
+     "id": "C",
+     "text": "25"
+    },
+    {
+     "id": "D",
+     "text": "26"
+    },
+    {
+     "id": "E",
+     "text": "27"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Square both sides: (x + 1/x)^2 = x^2 + 2 + 1/x^2 = 25. Subtract 2 to get x^2 + 1/x^2 = 23."
+  },
+  {
+   "id": "GRE-Q-2123",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "Which of the following is closest to (0.0021 x 398,000) / 41.2 ?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "0.2"
+    },
+    {
+     "id": "B",
+     "text": "2"
+    },
+    {
+     "id": "C",
+     "text": "20"
+    },
+    {
+     "id": "D",
+     "text": "200"
+    },
+    {
+     "id": "E",
+     "text": "2,000"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Round to friendly numbers: 0.002 x 400,000 = 800, and 800 / 40 = 20. The answer choices differ by factors of 10, so the rounding cannot change which choice is closest. The exact value is about 20.3."
+  },
+  {
+   "id": "GRE-Q-2725",
+   "section": "Quantitative Reasoning",
+   "topic": "Data Analysis",
+   "stem": "Of the 90 members of a hiking club, 48 have climbed Mount Ilsa, 37 have climbed Mount Tarn, and 15 have climbed both. How many members have climbed neither mountain?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "20"
+    },
+    {
+     "id": "B",
+     "text": "22"
+    },
+    {
+     "id": "C",
+     "text": "33"
+    },
+    {
+     "id": "D",
+     "text": "55"
+    },
+    {
+     "id": "E",
+     "text": "70"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Members who climbed at least one mountain: 48 + 37 - 15 = 70, since the 15 who climbed both were counted twice. The rest climbed neither: 90 - 70 = 20."
+  },
+  {
+   "id": "GRE-Q-0084",
+   "section": "Quantitative Reasoning",
+   "topic": "Geometry",
+   "stem": "In triangle ABC, point D lies on side AB and point E lies on side AC so that segment DE is parallel to side BC. If AD = 4, DB = 6 and DE = 6, what is the length of BC?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "9"
+    },
+    {
+     "id": "B",
+     "text": "10"
+    },
+    {
+     "id": "C",
+     "text": "12"
+    },
+    {
+     "id": "D",
+     "text": "15"
+    },
+    {
+     "id": "E",
+     "text": "18"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Because DE is parallel to BC, triangle ADE is similar to triangle ABC. The scale factor is AD/AB = 4/(4 + 6) = 2/5, so DE/BC = 2/5 and BC = 6 x 5/2 = 15."
+  },
+  {
+   "id": "GRE-Q-3332",
+   "section": "Verbal Reasoning",
+   "topic": "Reading Comprehension",
+   "stem": "In the province of Tobruna, the proportion of adults who hold a university degree is higher among city residents than among residents of rural areas. Nevertheless, more than half of the province's adults who hold university degrees live in rural areas. Every adult in Tobruna lives either in a city or in a rural area.\n\nIf the statements above are true, which of the following must also be true?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Most rural adults in Tobruna hold university degrees."
+    },
+    {
+     "id": "B",
+     "text": "Most adults who live in Tobruna's cities hold university degrees."
+    },
+    {
+     "id": "C",
+     "text": "Some adults with degrees moved from Tobruna's cities to its rural areas."
+    },
+    {
+     "id": "D",
+     "text": "Tobruna's universities are located mainly in its rural areas."
+    },
+    {
+     "id": "E",
+     "text": "More than half of Tobruna's adults live in rural areas."
+    }
+   ],
+   "answer": "E",
+   "explanation": "Rural areas have a lower degree rate but more degree holders. A lower rate can yield a bigger count only if it is applied to a bigger population, so the rural adult population must be larger than the city adult population. Since everyone lives in one or the other, rural adults are more than half of all adults."
+  },
+  {
+   "id": "GRE-Q-2321",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "If x^(-1/2) = 1/4, what is the value of x^(3/2) ?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1/64"
+    },
+    {
+     "id": "B",
+     "text": "8"
+    },
+    {
+     "id": "C",
+     "text": "16"
+    },
+    {
+     "id": "D",
+     "text": "64"
+    },
+    {
+     "id": "E",
+     "text": "256"
+    }
+   ],
+   "answer": "D",
+   "explanation": "x^(-1/2) = 1/sqrt(x), so 1/sqrt(x) = 1/4 and sqrt(x) = 4, which makes x = 16. Then x^(3/2) = (sqrt(x))^3 = 4^3 = 64."
+  },
+  {
+   "id": "GRE-Q-0073",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "If 40% of a number is 18, what is 60% of the same number?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "24"
+    },
+    {
+     "id": "B",
+     "text": "27"
+    },
+    {
+     "id": "C",
+     "text": "30"
+    },
+    {
+     "id": "D",
+     "text": "36"
+    },
+    {
+     "id": "E",
+     "text": "45"
+    }
+   ],
+   "answer": "B",
+   "explanation": "60% is 1.5 times 40%, so 60% of the number is 1.5 x 18 = 27. (The number itself is 45.)"
+  },
+  {
+   "id": "GRE-Q-0091",
+   "section": "Quantitative Reasoning",
+   "topic": "Data Analysis",
+   "stem": "Two different cards are drawn at random, without replacement, from five cards numbered 1, 2, 3, 4 and 5. What is the probability that the sum of the two numbers is even?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "2/5"
+    },
+    {
+     "id": "B",
+     "text": "12/25"
+    },
+    {
+     "id": "C",
+     "text": "1/2"
+    },
+    {
+     "id": "D",
+     "text": "13/25"
+    },
+    {
+     "id": "E",
+     "text": "3/5"
+    }
+   ],
+   "answer": "A",
+   "explanation": "There are C(5,2) = 10 equally likely pairs. The sum is even when both numbers are odd (C(3,2) = 3 pairs) or both are even (C(2,2) = 1 pair). So the probability is 4/10 = 2/5."
+  },
+  {
+   "id": "GRE-Q-2521",
+   "section": "Quantitative Reasoning",
+   "topic": "Geometry",
+   "stem": "A rectangular block of wood has three faces that meet at one corner, with areas 24, 32 and 48 square centimeters. What is the volume of the block, in cubic centimeters?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "18"
+    },
+    {
+     "id": "B",
+     "text": "104"
+    },
+    {
+     "id": "C",
+     "text": "192"
+    },
+    {
+     "id": "D",
+     "text": "208"
+    },
+    {
+     "id": "E",
+     "text": "384"
+    }
+   ],
+   "answer": "C",
+   "explanation": "If the edges are a, b and c, the three face areas are ab, ac and bc. Their product is (abc)^2 = 24 x 32 x 48 = 36,864, so abc = sqrt(36,864) = 192. You can also spot the edges directly: 4 x 6 = 24, 4 x 8 = 32 and 6 x 8 = 48, so the volume is 4 x 6 x 8 = 192."
+  },
+  {
+   "id": "GRE-Q-3307",
+   "section": "Verbal Reasoning",
+   "topic": "Reading Comprehension",
+   "stem": "The Tamsin Valley school district plans to raise its third-graders' reading scores by giving every third-grader an e-reader loaded with 200 children's books. District officials reason that children read more when more books are available to them, and that children who read more become better readers.\n\nWhich of the following, if true, most seriously calls into question the plan's likely effectiveness?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Buying e-readers costs the district less per student than buying 200 printed books would."
+    },
+    {
+     "id": "B",
+     "text": "Some parents in the district worry that their children already spend too much of each day looking at screens."
+    },
+    {
+     "id": "C",
+     "text": "The books loaded on the e-readers include both fiction and nonfiction titles."
+    },
+    {
+     "id": "D",
+     "text": "Reading scores among the district's third-graders rose slightly over the past year."
+    },
+    {
+     "id": "E",
+     "text": "Most district classrooms already hold over 200 children's books that students may borrow but seldom do."
+    }
+   ],
+   "answer": "E",
+   "explanation": "The plan works only if a shortage of available books is what keeps children from reading more. If plenty of books are already within reach and mostly go unused, adding 200 more on a device is unlikely to change how much, or how well, the children read."
+  },
+  {
+   "id": "GRE-Q-0069",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "How many integers x satisfy |2x - 3| <= 7?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "4"
+    },
+    {
+     "id": "B",
+     "text": "5"
+    },
+    {
+     "id": "C",
+     "text": "6"
+    },
+    {
+     "id": "D",
+     "text": "7"
+    },
+    {
+     "id": "E",
+     "text": "8"
+    }
+   ],
+   "answer": "E",
+   "explanation": "Rewrite as -7 <= 2x - 3 <= 7. Add 3: -4 <= 2x <= 10. Divide by 2: -2 <= x <= 5. The integers -2, -1, 0, 1, 2, 3, 4, 5 give 8 values."
+  },
+  {
+   "id": "GRE-Q-2124",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "In a sequence of numbers, each term after the first is 7 greater than the term before it. If the 12th term is 85, what is the sum of the first 12 terms?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "504"
+    },
+    {
+     "id": "B",
+     "text": "510"
+    },
+    {
+     "id": "C",
+     "text": "516"
+    },
+    {
+     "id": "D",
+     "text": "540"
+    },
+    {
+     "id": "E",
+     "text": "558"
+    }
+   ],
+   "answer": "E",
+   "explanation": "From the 1st term to the 12th there are 11 steps of 7, so the 1st term is 85 - 77 = 8. The sum of an arithmetic sequence is (number of terms) x (first + last) / 2 = 12 x (8 + 85) / 2 = 6 x 93 = 558."
+  },
+  {
+   "id": "GRE-Q-2727",
+   "section": "Quantitative Reasoning",
+   "topic": "Data Analysis",
+   "stem": "The 5 letters of the word ORBIT are arranged in a row at random. What is the probability that the arrangement both begins and ends with a consonant?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "6/25"
+    },
+    {
+     "id": "B",
+     "text": "3/10"
+    },
+    {
+     "id": "C",
+     "text": "9/25"
+    },
+    {
+     "id": "D",
+     "text": "1/2"
+    },
+    {
+     "id": "E",
+     "text": "3/5"
+    }
+   ],
+   "answer": "B",
+   "explanation": "ORBIT has 3 consonants (R, B, T) and 2 vowels. The first letter is a consonant with probability 3/5. Given that, 2 of the remaining 4 letters are consonants, so the last letter is a consonant with probability 2/4. Multiply: (3/5)(1/2) = 3/10."
+  },
+  {
+   "id": "GRE-Q-0083",
+   "section": "Quantitative Reasoning",
+   "topic": "Geometry",
+   "stem": "A square is inscribed in a circle whose area is 50pi. What is the area of the square?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "50"
+    },
+    {
+     "id": "B",
+     "text": "50sqrt(2)"
+    },
+    {
+     "id": "C",
+     "text": "100"
+    },
+    {
+     "id": "D",
+     "text": "100sqrt(2)"
+    },
+    {
+     "id": "E",
+     "text": "200"
+    }
+   ],
+   "answer": "C",
+   "explanation": "pi r^2 = 50pi gives r^2 = 50. The square's diagonal is the circle's diameter, 2r, and a square's area is (diagonal)^2/2 = 4r^2/2 = 2r^2 = 100."
+  },
+  {
+   "id": "GRE-Q-3333",
+   "section": "Verbal Reasoning",
+   "topic": "Reading Comprehension",
+   "stem": "Economist: In the country of Lorvana last year, every industry that received a government subsidy increased its exports. Some industries that increased their exports also reduced the size of their workforce. No industry that reduced its workforce received a government subsidy.\n\nIf the economist's statements are true, which of the following must also be true?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Every industry that increased its exports last year received a government subsidy."
+    },
+    {
+     "id": "B",
+     "text": "Every industry that received no subsidy last year reduced its workforce."
+    },
+    {
+     "id": "C",
+     "text": "Some industries that increased their exports last year did not receive a government subsidy."
+    },
+    {
+     "id": "D",
+     "text": "Some industries that reduced their workforce last year did not increase their exports."
+    },
+    {
+     "id": "E",
+     "text": "Most industries that increased their exports last year reduced their workforce."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Take the industries that both raised exports and cut their workforce (some exist). The third statement says no industry that cut its workforce got a subsidy, so these industries got none. They therefore are export-raising industries without a subsidy, which is exactly the correct choice."
+  },
+  {
+   "id": "GRE-Q-2322",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "If 9^n + 9^n + 9^n = 3^15, what is the value of n ?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "5/2"
+    },
+    {
+     "id": "B",
+     "text": "5"
+    },
+    {
+     "id": "C",
+     "text": "7"
+    },
+    {
+     "id": "D",
+     "text": "15/2"
+    },
+    {
+     "id": "E",
+     "text": "14"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Three equal terms add to 3 x 9^n. Write everything in base 3: 3 x 9^n = 3^1 x 3^(2n) = 3^(2n + 1). Setting 2n + 1 = 15 gives n = 7."
+  },
+  {
+   "id": "GRE-Q-0058",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "An account earns 5% interest compounded annually. If $2,000 is deposited and no other deposits or withdrawals are made, how much interest is earned over 2 years?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "$200"
+    },
+    {
+     "id": "B",
+     "text": "$205"
+    },
+    {
+     "id": "C",
+     "text": "$210"
+    },
+    {
+     "id": "D",
+     "text": "$2,205"
+    },
+    {
+     "id": "E",
+     "text": "$2,210"
+    }
+   ],
+   "answer": "B",
+   "explanation": "After year 1: 2,000 x 1.05 = 2,100. After year 2: 2,100 x 1.05 = 2,205. Interest earned is 2,205 - 2,000 = $205. The extra $5 over simple interest is interest on the first year's interest."
+  },
+  {
+   "id": "GRE-Q-0090",
+   "section": "Quantitative Reasoning",
+   "topic": "Data Analysis",
+   "stem": "How many three-digit positive integers have only odd digits?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "60"
+    },
+    {
+     "id": "B",
+     "text": "100"
+    },
+    {
+     "id": "C",
+     "text": "120"
+    },
+    {
+     "id": "D",
+     "text": "125"
+    },
+    {
+     "id": "E",
+     "text": "450"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Each of the three digits can be 1, 3, 5, 7 or 9: 5 choices each. By the multiplication principle there are 5 x 5 x 5 = 125. The hundreds digit has no zero issue because 0 is even."
+  },
+  {
+   "id": "GRE-Q-2522",
+   "section": "Quantitative Reasoning",
+   "topic": "Geometry",
+   "stem": "A garden bed is shaped like a rectangle measuring 100 feet by 60 feet with a semicircle attached to each of its two 60-foot sides, the diameter of each semicircle being that side. A fence runs around the outer edge of the whole bed. What is the length of the fence, in feet?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "200 + 30pi"
+    },
+    {
+     "id": "B",
+     "text": "200 + 60pi"
+    },
+    {
+     "id": "C",
+     "text": "320 + 30pi"
+    },
+    {
+     "id": "D",
+     "text": "320 + 60pi"
+    },
+    {
+     "id": "E",
+     "text": "200 + 120pi"
+    }
+   ],
+   "answer": "B",
+   "explanation": "The outer edge is made of the two straight 100-foot sides plus the two semicircular arcs. The 60-foot sides are covered by the semicircles, so they are not part of the fence. Two semicircles of diameter 60 make one full circle with circumference 60pi. The fence is 200 + 60pi feet."
+  },
+  {
+   "id": "GRE-Q-3306",
+   "section": "Verbal Reasoning",
+   "topic": "Reading Comprehension",
+   "stem": "To cut household water use by 15 percent, the city of Kestrava will double the price of every cubic meter of water a household uses beyond 20 cubic meters per month. City officials expect the higher price to lead heavy users to cut back sharply.\n\nWhich of the following, if true, most strongly suggests that the plan will fail to achieve its goal?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Water prices in Kestrava are currently lower than in most of the surrounding cities."
+    },
+    {
+     "id": "B",
+     "text": "Most of the water used by Kestrava's heaviest users goes to watering lawns, gardens and private swimming pools."
+    },
+    {
+     "id": "C",
+     "text": "The extra revenue from the price increase will pay for repairs to leaking water mains."
+    },
+    {
+     "id": "D",
+     "text": "Use above 20 cubic meters a month makes up only about 4 percent of Kestrava's household water use."
+    },
+    {
+     "id": "E",
+     "text": "Several residents spoke against the price increase at a recent city council hearing."
+    }
+   ],
+   "answer": "D",
+   "explanation": "The goal is a 15 percent cut in total household use, but the price change affects only water used above the 20-cubic-meter threshold. If that water is only about 4 percent of the total, even eliminating all of it could not produce a 15 percent reduction. With plans, check whether the lever is big enough to reach the target."
+  },
+  {
+   "id": "GRE-Q-0066",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "A woman is 4 times as old as her son. In 20 years she will be twice as old as her son. How old is the woman now?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "30"
+    },
+    {
+     "id": "B",
+     "text": "36"
+    },
+    {
+     "id": "C",
+     "text": "40"
+    },
+    {
+     "id": "D",
+     "text": "44"
+    },
+    {
+     "id": "E",
+     "text": "50"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Let the son be s, so the woman is 4s. In 20 years: 4s + 20 = 2(s + 20), so 4s + 20 = 2s + 40, giving s = 10. The woman is 40."
+  },
+  {
+   "id": "GRE-Q-2125",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "In a sequence, the first term is 5 and each term after the first is -2 times the term before it. What is the sum of the first 8 terms of the sequence?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "-640"
+    },
+    {
+     "id": "B",
+     "text": "-425"
+    },
+    {
+     "id": "C",
+     "text": "215"
+    },
+    {
+     "id": "D",
+     "text": "425"
+    },
+    {
+     "id": "E",
+     "text": "640"
+    }
+   ],
+   "answer": "B",
+   "explanation": "The terms are 5, -10, 20, -40, 80, -160, 320, -640. Pairing them, (5 - 10) + (20 - 40) + (80 - 160) + (320 - 640) = -5 - 20 - 80 - 320 = -425. Equivalently, the geometric sum is 5(1 - (-2)^8) / (1 - (-2)) = 5(1 - 256) / 3 = -425."
+  },
+  {
+   "id": "GRE-Q-0082",
+   "section": "Quantitative Reasoning",
+   "topic": "Geometry",
+   "stem": "Cylinder P has radius 3 and height 8. Cylinder Q has twice the radius of P and half the height of P. What is the ratio of the volume of Q to the volume of P?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1 : 2"
+    },
+    {
+     "id": "B",
+     "text": "1 : 1"
+    },
+    {
+     "id": "C",
+     "text": "2 : 1"
+    },
+    {
+     "id": "D",
+     "text": "4 : 1"
+    },
+    {
+     "id": "E",
+     "text": "8 : 1"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Volume = pi r^2 h. Doubling the radius multiplies volume by 4; halving the height multiplies it by 1/2. Net factor 4 x 1/2 = 2, so the ratio is 2 : 1."
+  },
+  {
+   "id": "GRE-Q-3334",
+   "section": "Verbal Reasoning",
+   "topic": "Reading Comprehension",
+   "stem": "Records of the Imbari glacier over the past century show that its front retreated in every decade in which the region's average summer temperature was above 14 degrees Celsius. The front advanced only in decades whose average summer temperature was below 12 degrees. In some decades the front neither advanced nor retreated.\n\nIf the statements above are true, which of the following must also be true?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Every decade in which the front neither advanced nor retreated averaged 14 degrees or less in summer."
+    },
+    {
+     "id": "B",
+     "text": "The front advanced in every decade whose average summer temperature was below 12 degrees."
+    },
+    {
+     "id": "C",
+     "text": "The front retreated in every decade whose average summer temperature was between 12 and 14 degrees Celsius."
+    },
+    {
+     "id": "D",
+     "text": "No decade in which the front retreated had an average summer temperature below 12 degrees."
+    },
+    {
+     "id": "E",
+     "text": "The front retreated in more decades of the past century than it advanced."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Use the contrapositive of the first statement: if the front did not retreat, the decade was not above 14 degrees. A decade in which the front neither advanced nor retreated did not retreat, so its average was 14 degrees or lower. The 'only' statement tells you what advancing requires, not what a cool decade guarantees."
+  },
+  {
+   "id": "GRE-Q-2324",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "In the xy-plane, the points (-2, 7) and (4, -2) both lie on line t. At what value of y does line t cross the y-axis?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "-3/2"
+    },
+    {
+     "id": "B",
+     "text": "8/3"
+    },
+    {
+     "id": "C",
+     "text": "4"
+    },
+    {
+     "id": "D",
+     "text": "17/3"
+    },
+    {
+     "id": "E",
+     "text": "10"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Slope = (-2 - 7)/(4 - (-2)) = -9/6 = -3/2. Moving from x = -2 to x = 0 is a run of 2, so y changes by 2 x (-3/2) = -3. Starting at 7, the y-intercept is 7 - 3 = 4."
+  },
+  {
+   "id": "GRE-Q-0055",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "The average (arithmetic mean) of 5 numbers is 18. When a sixth number is added, the average of the 6 numbers is 20. What is the sixth number?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "30"
+    },
+    {
+     "id": "B",
+     "text": "32"
+    },
+    {
+     "id": "C",
+     "text": "40"
+    },
+    {
+     "id": "D",
+     "text": "90"
+    },
+    {
+     "id": "E",
+     "text": "120"
+    }
+   ],
+   "answer": "A",
+   "explanation": "The original sum is 5 x 18 = 90. The new sum is 6 x 20 = 120. The sixth number is 120 - 90 = 30."
+  },
+  {
+   "id": "GRE-Q-2523",
+   "section": "Quantitative Reasoning",
+   "topic": "Geometry",
+   "stem": "An equilateral triangle is inscribed in a circle of radius 6. What is the area of the region inside the circle but outside the triangle?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "36pi - 54sqrt(3)"
+    },
+    {
+     "id": "B",
+     "text": "36pi - 27sqrt(3)"
+    },
+    {
+     "id": "C",
+     "text": "36pi - 9sqrt(3)"
+    },
+    {
+     "id": "D",
+     "text": "36pi + 27sqrt(3)"
+    },
+    {
+     "id": "E",
+     "text": "144pi - 108sqrt(3)"
+    }
+   ],
+   "answer": "B",
+   "explanation": "The circle's area is 36pi. In an equilateral triangle the center of the circle lies two-thirds of the way down each altitude, so the altitude is (3/2)(6) = 9. The altitude of an equilateral triangle is (sqrt(3)/2) times the side, so the side is 18/sqrt(3) = 6sqrt(3), and the area is (1/2)(6sqrt(3))(9) = 27sqrt(3). The region outside the triangle has area 36pi - 27sqrt(3)."
+  },
+  {
+   "id": "GRE-Q-3305",
+   "section": "Verbal Reasoning",
+   "topic": "Reading Comprehension",
+   "stem": "Over the past decade, the number of ochre herons wintering in the Sundari estuary has fallen by 40 percent. During the same decade, a large shrimp farm began releasing wastewater into the estuary. Conservationists conclude that the wastewater has reduced the herons' food supply and driven the birds away.\n\nWhich of the following, if true, most seriously weakens the conservationists' conclusion?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Ochre heron numbers fell by a similar share over the decade in distant estuaries with no shrimp-farm wastewater."
+    },
+    {
+     "id": "B",
+     "text": "The farm's wastewater carries nutrients that can trigger algal blooms and lower oxygen in shallow water."
+    },
+    {
+     "id": "C",
+     "text": "Ochre herons feed mainly on small fish that live in the estuary's shallow channels."
+    },
+    {
+     "id": "D",
+     "text": "The shrimp farm is one of the largest employers in the region around the estuary."
+    },
+    {
+     "id": "E",
+     "text": "Ochre herons tend to return to the same wintering grounds year after year."
+    }
+   ],
+   "answer": "A",
+   "explanation": "The argument pins a local decline on a local cause. If herons declined just as much in estuaries with no shrimp farm, a broader factor (for example, conditions on their breeding grounds) is a likelier cause, and the wastewater explanation loses its support."
+  },
+  {
+   "id": "GRE-Q-0065",
+   "section": "Quantitative Reasoning",
+   "topic": "Algebra",
+   "stem": "If 2^a = 5, what is the value of 4^(a + 1)?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "20"
+    },
+    {
+     "id": "B",
+     "text": "25"
+    },
+    {
+     "id": "C",
+     "text": "50"
+    },
+    {
+     "id": "D",
+     "text": "100"
+    },
+    {
+     "id": "E",
+     "text": "400"
+    }
+   ],
+   "answer": "D",
+   "explanation": "4^(a + 1) = 4^a x 4 = (2^a)^2 x 4 = 25 x 4 = 100. Rewrite 4 as 2^2 so the given value 2^a can be substituted."
+  },
+  {
+   "id": "GRE-Q-2126",
+   "section": "Quantitative Reasoning",
+   "topic": "Arithmetic",
+   "stem": "In a certain town, 60% of the adults own a car, 45% own a bicycle, and 20% own neither a car nor a bicycle. What percent of the adults own a car but not a bicycle?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "25%"
+    },
+    {
+     "id": "B",
+     "text": "30%"
+    },
+    {
+     "id": "C",
+     "text": "35%"
+    },
+    {
+     "id": "D",
+     "text": "40%"
+    },
+    {
+     "id": "E",
+     "text": "45%"
+    }
+   ],
+   "answer": "C",
+   "explanation": "80% own at least one of the two. Since 60% + 45% = 105% counts the owners of both twice, the overlap is 105% - 80% = 25%. Car but not bicycle is 60% - 25% = 35%."
+  }
+ ]
+}

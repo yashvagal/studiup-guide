@@ -1,0 +1,3128 @@
+{
+ "exam": "nclex",
+ "source": "studiup-app supabase/seed/nclex.json (read-only export)",
+ "exported_at": "2026-12-05",
+ "filter": "single choice, no passage or figure, difficulty 2-4, short stems",
+ "items": [
+  {
+   "id": "NCLEX-Q-3109",
+   "section": "Physiological Integrity",
+   "topic": "Basic Care and Comfort",
+   "stem": "Mr. Ibrahim has been on bed rest for 2 weeks after a stroke. Which nursing action helps prevent plantar flexion contracture (footdrop)?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Place a pillow under the knees to keep them bent"
+    },
+    {
+     "id": "B",
+     "text": "Tuck the top sheet tightly over the client's feet"
+    },
+    {
+     "id": "C",
+     "text": "Place a trochanter roll along the outer thigh"
+    },
+    {
+     "id": "D",
+     "text": "Apply ankle splints that hold the feet at 90 degrees"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Footdrop develops when the feet rest in plantar flexion for long periods and the calf muscles shorten. Splints, boots or high-top sneakers hold the ankles in a neutral 90-degree position; they are removed on schedule to check the skin and to do range-of-motion exercises. Loose top covers or a bed cradle keep sheets from pressing the feet down."
+  },
+  {
+   "id": "NCLEX-Q-2906",
+   "section": "Health Promotion and Maintenance",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "On postpartum day 3, a breastfeeding client reports that both breasts are hard, warm, and tender. Her temperature is 37.6 C (99.7 F). Which instruction should the nurse give?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Skip feedings for a day so the breasts can rest"
+    },
+    {
+     "id": "B",
+     "text": "Breastfeed often, and use cold packs between feedings"
+    },
+    {
+     "id": "C",
+     "text": "Wear a tight binder and avoid all nipple stimulation"
+    },
+    {
+     "id": "D",
+     "text": "Call the provider to start an antibiotic for mastitis"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Hard, warm, tender breasts on both sides around days 3-5 point to engorgement as milk comes in, and a low-grade temperature can accompany it. The fix is to remove milk often: breastfeed 8-12 times a day, hand express a little to soften the areola for latch, and apply cold packs between feedings to reduce swelling. Ask whether the problem is bilateral and diffuse (engorgement) or one-sided and localized (mastitis)."
+  },
+  {
+   "id": "NCLEX-Q-2615",
+   "section": "Safe and Effective Care Environment",
+   "topic": "Management of Care",
+   "stem": "Which situation contains all four elements needed to prove nursing malpractice?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A nurse did not report a potassium of 6.9 mEq/L, and the client later had a cardiac arrest."
+    },
+    {
+     "id": "B",
+     "text": "A nurse forgot to raise the bed rails as ordered, and the client slept safely through the night."
+    },
+    {
+     "id": "C",
+     "text": "A client fell and broke a hip even though the nurse followed every fall-prevention measure."
+    },
+    {
+     "id": "D",
+     "text": "A nurse gave acetaminophen 1 hour late, and the client's mild headache resolved as expected."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Malpractice requires duty, breach of duty, causation and damages. Failing to report a critical potassium level is a breach, and the resulting cardiac arrest is harm caused by that breach. Check every option for all four elements; missing any one means malpractice cannot be proven."
+  },
+  {
+   "id": "NCLEX-Q-3216",
+   "section": "Physiological Integrity",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with asthma is starting montelukast 10 mg each evening. Which instruction should the nurse include?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Take a dose at the first sign of an asthma attack"
+    },
+    {
+     "id": "B",
+     "text": "Stop your inhaled steroid once montelukast takes effect"
+    },
+    {
+     "id": "C",
+     "text": "Take montelukast only on days when you have symptoms"
+    },
+    {
+     "id": "D",
+     "text": "Report nightmares, agitation, or changes in your mood"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Montelukast is a leukotriene receptor antagonist taken daily for long-term control. It carries a boxed warning for neuropsychiatric effects such as sleep disturbances, agitation, depression and suicidal thoughts, so clients and families report these promptly. It does not relieve an acute attack; a short-acting beta2 agonist does."
+  },
+  {
+   "id": "NCLEX-Q-3511",
+   "section": "Physiological Integrity",
+   "topic": "Physiological Adaptation",
+   "stem": "A client with metastatic breast cancer is newly confused and urinating often. Serum calcium is 13.6 mg/dL. Which prescription should the nurse anticipate first?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "IV calcium gluconate"
+    },
+    {
+     "id": "B",
+     "text": "IV 0.9% sodium chloride infusion"
+    },
+    {
+     "id": "C",
+     "text": "Oral hydrochlorothiazide 25 mg daily"
+    },
+    {
+     "id": "D",
+     "text": "Oral vitamin D supplement"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Normal total calcium is about 8.6-10.2 mg/dL, so 13.6 mg/dL is significant hypercalcemia, a common complication of cancer. High calcium causes polyuria and dehydration, which concentrates calcium further. The first treatment is generous IV isotonic saline to restore volume and help the kidneys excrete calcium, often followed by calcitonin and a bisphosphonate."
+  },
+  {
+   "id": "NCLEX-Q-2928",
+   "section": "Psychosocial Integrity",
+   "topic": "Psychosocial Integrity",
+   "stem": "A client arrives in the emergency department 3 hours after being sexually assaulted. She says, \"I just want to go home and shower.\" Which response by the nurse is best?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\"Go ahead and shower here first, and then we will do the exam.\""
+    },
+    {
+     "id": "B",
+     "text": "\"You can't shower yet, because the police need the evidence.\""
+    },
+    {
+     "id": "C",
+     "text": "\"Showering may wash away evidence. Can it wait until after the exam?\""
+    },
+    {
+     "id": "D",
+     "text": "\"Let's wait for your family to get here before we talk about this.\""
+    }
+   ],
+   "answer": "C",
+   "explanation": "Care after sexual assault is trauma-informed: the client regains control by making informed choices. The nurse explains that bathing, changing clothes, eating, or urinating can remove evidence, then asks whether she is willing to wait, making clear she can decline any part of the exam. A forensic exam is most useful soon after the assault, ideally within 72-120 hours."
+  },
+  {
+   "id": "NCLEX-Q-3410",
+   "section": "Physiological Integrity",
+   "topic": "Reduction of Risk Potential",
+   "stem": "On postoperative day 1, a client's orthostatic vital signs are: lying, BP 128/76 mm Hg and HR 78/min; after 3 minutes standing, BP 104/70 mm Hg and HR 101/min, and the client feels lightheaded. How should the nurse interpret these findings?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A normal response, since the heart rate rises on standing"
+    },
+    {
+     "id": "B",
+     "text": "Orthostatic hypotension suggesting low circulating volume"
+    },
+    {
+     "id": "C",
+     "text": "A vasovagal reaction caused by anxiety about standing"
+    },
+    {
+     "id": "D",
+     "text": "No orthostatic change, since the diastolic barely changed"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Orthostatic hypotension is a drop of 20 mm Hg or more in systolic pressure (or 10 or more in diastolic) within 3 minutes of standing. Here systolic falls 24 mm Hg and the heart rate rises 23/min with symptoms, which suggests volume depletion, such as from blood loss or poor intake. The nurse returns the client to bed, keeps the client safe from a fall, and reports the findings."
+  },
+  {
+   "id": "NCLEX-Q-2814",
+   "section": "Safe and Effective Care Environment",
+   "topic": "Safety and Infection Prevention and Control",
+   "stem": "A parent asks when to turn a 2-year-old's convertible car seat to face forward. The child weighs 12 kg (26 lb), and the seat allows rear-facing use up to 18 kg (40 lb). What should the nurse advise?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Turn the seat forward now, because the child has turned 2 years old"
+    },
+    {
+     "id": "B",
+     "text": "Keep it rear-facing until the child reaches the seat's rear-facing limit"
+    },
+    {
+     "id": "C",
+     "text": "Turn the seat forward once the child's feet touch the vehicle's seat back"
+    },
+    {
+     "id": "D",
+     "text": "Move the child to a forward-facing belt-positioning booster seat"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Current pediatric guidance is to keep children rear-facing as long as possible, until they reach the highest height or weight the seat allows for rear-facing. A rear-facing seat spreads crash forces across the child's back and supports the head and neck. This child has 6 kg left before the seat's limit, so the seat stays rear-facing."
+  },
+  {
+   "id": "NCLEX-Q-3108",
+   "section": "Physiological Integrity",
+   "topic": "Basic Care and Comfort",
+   "stem": "While the nurse is digitally removing a fecal impaction, Mrs. Abernathy, 84, says she feels lightheaded. Her heart rate has fallen from 76/min to 48/min. What should the nurse do first?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Stop the procedure and stay with the client"
+    },
+    {
+     "id": "B",
+     "text": "Ask her to bear down to help pass the stool"
+    },
+    {
+     "id": "C",
+     "text": "Apply more lubricant and continue more slowly"
+    },
+    {
+     "id": "D",
+     "text": "Elevate her legs and finish removing the stool"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Digital stimulation of the rectum can trigger a vagal response that slows the heart and drops blood pressure. A new symptomatic bradycardia means the nurse stops the procedure at once, stays with the client, rechecks vital signs and notifies the provider. Removal can be resumed later only if the client is stable and policy allows."
+  },
+  {
+   "id": "NCLEX-Q-2907",
+   "section": "Health Promotion and Maintenance",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "A client who gave birth vaginally 11 days ago calls the clinic. Which report requires the nurse to arrange a prompt evaluation?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A small amount of creamy, yellowish-white discharge"
+    },
+    {
+     "id": "B",
+     "text": "Pinkish-brown discharge that is lighter than last week"
+    },
+    {
+     "id": "C",
+     "text": "A brief gush of discharge when she first stands up"
+    },
+    {
+     "id": "D",
+     "text": "Bright red bleeding has returned after it had turned pale"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Lochia should progress in one direction: rubra (red) for about 3 days, serosa (pinkish-brown) until about day 10, then alba (yellowish-white). A return to bright red bleeding after the flow has lightened suggests subinvolution of the uterus or retained placental fragments, which can cause late postpartum hemorrhage. The key question is whether the discharge is moving forward or going backward."
+  },
+  {
+   "id": "NCLEX-Q-2614",
+   "section": "Safe and Effective Care Environment",
+   "topic": "Management of Care",
+   "stem": "An off-duty nurse stops to help a jogger who collapsed in a park and gives CPR until paramedics arrive. Which statement about the nurse's legal protection is accurate?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The nurse is protected from any lawsuit no matter how the care was given."
+    },
+    {
+     "id": "B",
+     "text": "The nurse is protected only if a physician directed the care that was given."
+    },
+    {
+     "id": "C",
+     "text": "The nurse is generally protected if care is reasonable and given without pay."
+    },
+    {
+     "id": "D",
+     "text": "The nurse is not protected because nurses are held to a higher legal standard."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Good Samaritan laws protect people who give emergency care in good faith, without payment, and within their training. They do not protect gross negligence or willful misconduct. Once the nurse starts care, the nurse should continue until someone equally or more qualified takes over."
+  },
+  {
+   "id": "NCLEX-Q-3215",
+   "section": "Physiological Integrity",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with COPD takes extended-release theophylline and started ciprofloxacin 3 days ago. Today the client has vomited twice, feels jittery and has a heart rate of 124/min. The serum theophylline level is 24 mcg/mL (lab range 5-15 mcg/mL). What should the nurse do first?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Give the scheduled theophylline dose with food to ease nausea"
+    },
+    {
+     "id": "B",
+     "text": "Hold the next theophylline dose and notify the provider"
+    },
+    {
+     "id": "C",
+     "text": "Give a prescribed antiemetic and recheck the level in 4 hours"
+    },
+    {
+     "id": "D",
+     "text": "Stop the ciprofloxacin and give theophylline on schedule"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Ciprofloxacin slows theophylline metabolism, and the level is now above range with GI upset, nervousness and tachycardia, which are early signs of toxicity. Higher levels can cause dysrhythmias and seizures. The nurse holds further theophylline and notifies the provider, who decides on dosing and on the antibiotic."
+  },
+  {
+   "id": "NCLEX-Q-3512",
+   "section": "Physiological Integrity",
+   "topic": "Physiological Adaptation",
+   "stem": "A client has pneumonia confined to the right lung. To improve oxygenation, which position should the nurse use when turning the client to the side?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Right side-lying, with the affected lung down"
+    },
+    {
+     "id": "B",
+     "text": "Supine, with the head of the bed flat"
+    },
+    {
+     "id": "C",
+     "text": "Trendelenburg, with the legs raised"
+    },
+    {
+     "id": "D",
+     "text": "Left side-lying, with the healthy lung down"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Gravity sends more blood flow to the dependent lung. Placing the healthy lung down matches the best-ventilated lung with the most blood flow, which improves gas exchange. The memory aid is 'good lung down'; an exception is a lung abscess or bleeding, where the affected side may be kept down so drainage does not spill into the healthy lung."
+  },
+  {
+   "id": "NCLEX-Q-2926",
+   "section": "Psychosocial Integrity",
+   "topic": "Psychosocial Integrity",
+   "stem": "A client who speaks only Amharic needs teaching about a new prescription for warfarin. Which approach should the nurse use?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Arrange for a trained medical interpreter by phone or video"
+    },
+    {
+     "id": "B",
+     "text": "Ask the client's 14-year-old grandson to interpret for her"
+    },
+    {
+     "id": "C",
+     "text": "Speak slowly and give her a teaching sheet printed in English"
+    },
+    {
+     "id": "D",
+     "text": "Ask a housekeeper who speaks Amharic to help translate"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Clients with limited English proficiency have a right to a qualified medical interpreter, available in person, by phone, or by video. Accuracy matters most for high-risk teaching like anticoagulants, where errors can cause bleeding or clots. The nurse speaks directly to the client, uses short phrases, and uses teach-back through the interpreter."
+  },
+  {
+   "id": "NCLEX-Q-3411",
+   "section": "Physiological Integrity",
+   "topic": "Reduction of Risk Potential",
+   "stem": "A client has had nasogastric suction for 4 days for a small bowel obstruction. Arterial blood gas: pH 7.50, PaCO2 48 mm Hg, HCO3 34 mEq/L. How should the nurse interpret these results?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Respiratory alkalosis with metabolic compensation"
+    },
+    {
+     "id": "B",
+     "text": "Metabolic acidosis with respiratory compensation"
+    },
+    {
+     "id": "C",
+     "text": "Metabolic alkalosis with partial respiratory compensation"
+    },
+    {
+     "id": "D",
+     "text": "Respiratory acidosis with full metabolic compensation"
+    }
+   ],
+   "answer": "C",
+   "explanation": "A pH above 7.45 means alkalosis. The bicarbonate is high (34, normal 22-26), so the cause is metabolic, which fits the loss of stomach acid through suction. The PaCO2 is also high (48, normal 35-45) because the lungs are holding CO2 to compensate, but the pH is still abnormal, so compensation is partial."
+  },
+  {
+   "id": "NCLEX-Q-2812",
+   "section": "Safe and Effective Care Environment",
+   "topic": "Safety and Infection Prevention and Control",
+   "stem": "A client in the emergency department is pacing, shouting at staff, and clenching both fists. The nurse goes to talk with the client. Where should the nurse stand?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Directly in front of the client, close enough to touch the client's arm"
+    },
+    {
+     "id": "B",
+     "text": "Between the client and the doorway so that the client cannot leave"
+    },
+    {
+     "id": "C",
+     "text": "At an angle, beyond arm's length, with a clear path to the door"
+    },
+    {
+     "id": "D",
+     "text": "Inside the client's room with the door closed to give privacy"
+    }
+   ],
+   "answer": "C",
+   "explanation": "With an escalating client, the nurse protects both people's space. Standing at an angle and beyond arm's length looks less threatening and gives time to react. Neither the nurse's nor the client's path out should be blocked, and other staff should be nearby and aware."
+  },
+  {
+   "id": "NCLEX-Q-3110",
+   "section": "Physiological Integrity",
+   "topic": "Basic Care and Comfort",
+   "stem": "A client receiving continuous nasogastric tube feeding at 55 mL/h has a gastric residual volume of 170 mL. The abdomen is soft and not distended, and the client denies nausea. What should the nurse do?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Return the aspirate and continue the feeding at 55 mL/h"
+    },
+    {
+     "id": "B",
+     "text": "Discard the aspirate and hold the feeding for 1 hour"
+    },
+    {
+     "id": "C",
+     "text": "Return the aspirate and cut the feeding rate by half"
+    },
+    {
+     "id": "D",
+     "text": "Hold the feeding and request a prokinetic medication"
+    }
+   ],
+   "answer": "A",
+   "explanation": "A residual of 170 mL with a soft abdomen and no nausea does not show feeding intolerance. Current enteral nutrition guidance advises against holding feedings for residuals under 500 mL when there are no other signs of intolerance, because unnecessary holds cause underfeeding. The aspirate is usually returned to avoid fluid and electrolyte loss, and the nurse keeps watching for distention, vomiting and discomfort."
+  },
+  {
+   "id": "NCLEX-Q-2905",
+   "section": "Health Promotion and Maintenance",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "A client in labor who is dilated 5 cm tells the nurse, \"I think my water just broke.\" What should the nurse do first?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Assess the fetal heart rate"
+    },
+    {
+     "id": "B",
+     "text": "Check the client's temperature"
+    },
+    {
+     "id": "C",
+     "text": "Test the fluid with nitrazine paper"
+    },
+    {
+     "id": "D",
+     "text": "Note the color and odor of the fluid"
+    }
+   ],
+   "answer": "A",
+   "explanation": "When membranes rupture, the umbilical cord can be swept down ahead of the presenting part and compressed. Checking the fetal heart rate right away detects cord compression (variable decelerations or bradycardia) that needs immediate action. After that, the nurse notes the time, amount, color and odor of the fluid and monitors temperature for infection."
+  },
+  {
+   "id": "NCLEX-Q-2616",
+   "section": "Safe and Effective Care Environment",
+   "topic": "Management of Care",
+   "stem": "Which client can legally sign the consent form for the client's own surgery?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A 15-year-old who has a part-time job and lives at home with both parents"
+    },
+    {
+     "id": "B",
+     "text": "A 40-year-old who received IV midazolam for sedation 30 minutes ago"
+    },
+    {
+     "id": "C",
+     "text": "A 68-year-old whose court-appointed guardian manages health decisions"
+    },
+    {
+     "id": "D",
+     "text": "A 17-year-old who is married and lives with a spouse in their own home"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Valid consent requires a person who is legally able to consent and mentally able to understand. A married minor is considered emancipated in US law generally, so the minor can consent for personal care. Sedation, a court-appointed guardian, or being a non-emancipated minor means someone else must consent or the consent must wait."
+  },
+  {
+   "id": "NCLEX-Q-3217",
+   "section": "Physiological Integrity",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client who started methimazole 6 weeks ago calls the clinic with a sore throat and a temperature of 101.6 F (38.7 C). What should the nurse tell the client?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Gargle with warm salt water and keep taking methimazole"
+    },
+    {
+     "id": "B",
+     "text": "Drink extra fluids and call back if the fever lasts 2 days"
+    },
+    {
+     "id": "C",
+     "text": "Hold methimazole and come in today for a blood count"
+    },
+    {
+     "id": "D",
+     "text": "Take the next dose with food to ease the throat pain"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Agranulocytosis is a rare but serious adverse effect of methimazole, most often in the first months of therapy. Fever with sore throat is the classic warning sign, so the client stops the drug and has a CBC with differential the same day. If the neutrophil count is very low, the client may need urgent treatment for infection."
+  },
+  {
+   "id": "NCLEX-Q-3510",
+   "section": "Physiological Integrity",
+   "topic": "Physiological Adaptation",
+   "stem": "An 84-year-old client receiving 0.9% sodium chloride at 150 mL/h becomes short of breath. The nurse notes crackles in both lung bases, distended neck veins, BP 168/94 mm Hg and SpO2 89%. What should the nurse do first?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Call the provider to report the new lung findings"
+    },
+    {
+     "id": "B",
+     "text": "Give furosemide 40 mg IV from floor stock"
+    },
+    {
+     "id": "C",
+     "text": "Slow the infusion and raise the head of the bed"
+    },
+    {
+     "id": "D",
+     "text": "Encourage the client to cough and deep breathe"
+    }
+   ],
+   "answer": "C",
+   "explanation": "These findings point to fluid volume excess from the IV infusion, a risk for older adults whose heart and kidneys handle volume less well. The first steps are the ones within nursing scope that stop the cause and ease breathing right away: slow the infusion to a keep-vein-open rate and sit the client upright. Then the nurse applies oxygen as needed, notifies the provider and anticipates a diuretic."
+  },
+  {
+   "id": "NCLEX-Q-2929",
+   "section": "Psychosocial Integrity",
+   "topic": "Psychosocial Integrity",
+   "stem": "A man in the emergency department waiting room is shouting at staff about the long wait. His fists are clenched and he is pacing. What should the nurse do first?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Walk up close and place a reassuring hand on his shoulder"
+    },
+    {
+     "id": "B",
+     "text": "Speak calmly from a safe distance, with a clear path to the exit"
+    },
+    {
+     "id": "C",
+     "text": "Tell him security will remove him unless he sits down now"
+    },
+    {
+     "id": "D",
+     "text": "Ignore him until he calms down so the behavior is not rewarded"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Clenched fists, pacing, and shouting are warning signs that aggression may escalate. De-escalation starts with a calm, low voice, a nonthreatening posture, and acknowledging his frustration, while the nurse keeps a safe distance and an unblocked exit. If verbal de-escalation fails, the nurse calls for help according to policy."
+  },
+  {
+   "id": "NCLEX-Q-3408",
+   "section": "Physiological Integrity",
+   "topic": "Reduction of Risk Potential",
+   "stem": "A client with normal kidney function has a serum potassium of 6.3 mEq/L. Yesterday it was 4.1 mEq/L. The lab notes the specimen was hemolyzed, and the cardiac monitor shows normal sinus rhythm with normal T waves. What should the nurse do?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Restrict potassium-rich foods on the client's meal trays"
+    },
+    {
+     "id": "B",
+     "text": "Document the result as the client's new baseline value"
+    },
+    {
+     "id": "C",
+     "text": "Prepare to give IV calcium gluconate right away"
+    },
+    {
+     "id": "D",
+     "text": "Arrange for a repeat potassium specimen to be drawn"
+    }
+   ],
+   "answer": "D",
+   "explanation": "When red cells break in the tube, they release potassium and the result is falsely high (pseudohyperkalemia). A sudden jump from a normal value, a hemolyzed specimen, and no ECG changes all point to a sampling problem. The nurse arranges a prompt redraw (avoiding a long tourniquet time, fist clenching and a small needle) and informs the provider, rather than treating a number that may not be real."
+  },
+  {
+   "id": "NCLEX-Q-2816",
+   "section": "Safe and Effective Care Environment",
+   "topic": "Safety and Infection Prevention and Control",
+   "stem": "A handwritten order reads: insulin regular 6U subcut before meals. What should the nurse do?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Give 6 units, because the intended dose is clear from context"
+    },
+    {
+     "id": "B",
+     "text": "Ask another nurse to interpret the order and then co-sign the dose given"
+    },
+    {
+     "id": "C",
+     "text": "Hold the insulin and recheck the glucose in 4 hours"
+    },
+    {
+     "id": "D",
+     "text": "Call the prescriber to clarify and get it rewritten with 'units'"
+    }
+   ],
+   "answer": "D",
+   "explanation": "'U' for units is on the Joint Commission's Do Not Use list because it is easily mistaken for a zero or a four, turning 6U into 60 or 64 units. The nurse contacts the prescriber to confirm the dose and get a corrected order with 'units' written out. Clarifying unsafe or unclear orders is part of verifying the accuracy of every order."
+  },
+  {
+   "id": "NCLEX-Q-3107",
+   "section": "Physiological Integrity",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse is teaching Mr. Takahashi about his new ileostomy. Which statement shows the need for further teaching?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\"I will empty the pouch when it is about one-third full.\""
+    },
+    {
+     "id": "B",
+     "text": "\"I will drink extra fluids, especially in hot weather.\""
+    },
+    {
+     "id": "C",
+     "text": "\"I will irrigate my stoma each morning to regulate it.\""
+    },
+    {
+     "id": "D",
+     "text": "\"I will chew foods like corn and nuts very thoroughly.\""
+    }
+   ],
+   "answer": "C",
+   "explanation": "Ileostomy output is continuous and liquid to mushy, so it cannot be regulated and is never irrigated. Irrigation is an option only for some descending or sigmoid colostomies, where stool is formed. The client should empty the pouch often, replace fluids and electrolytes, and chew fibrous foods well."
+  },
+  {
+   "id": "NCLEX-Q-2911",
+   "section": "Health Promotion and Maintenance",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "A 15-year-old is hospitalized for 6 days after spinal fusion surgery for scoliosis. Which stressor should the nurse expect to be most significant for her?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Separation from friends and worry about how she looks"
+    },
+    {
+     "id": "B",
+     "text": "Separation from parents and fear of being left alone"
+    },
+    {
+     "id": "C",
+     "text": "Belief that the surgery is punishment for misbehaving"
+    },
+    {
+     "id": "D",
+     "text": "Fear of strangers and of unfamiliar hospital equipment"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Adolescents are working on identity versus role confusion, and their peer group and body image are central to that work. Hospitalization cuts them off from friends, and surgery or braces can threaten how they see their bodies. The nurse supports visits or contact with friends, privacy, and involvement in decisions."
+  },
+  {
+   "id": "NCLEX-Q-2613",
+   "section": "Safe and Effective Care Environment",
+   "topic": "Management of Care",
+   "stem": "A medical-surgical nurse with no neonatal experience is floated to the neonatal intensive care unit and assigned a ventilated preterm infant. What should the nurse do?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Accept the assignment and look up neonatal ventilator care as questions come up"
+    },
+    {
+     "id": "B",
+     "text": "Tell the charge nurse about the skills gap and ask for tasks within competence"
+    },
+    {
+     "id": "C",
+     "text": "Refuse to go to the unit and return to the medical-surgical unit for the shift"
+    },
+    {
+     "id": "D",
+     "text": "Accept the assignment but ask the parents to report any changes they notice"
+    }
+   ],
+   "answer": "B",
+   "explanation": "A nurse is legally accountable for accepting only assignments that match the nurse's competence. The right move is to go to the unit, explain the specific skills gap to the charge nurse, and ask for work the nurse can do safely, such as helping with tasks under an experienced NICU nurse. Speaking up protects the infant and the nurse's license."
+  },
+  {
+   "id": "NCLEX-Q-3214",
+   "section": "Physiological Integrity",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with asthma is prescribed albuterol 2 puffs and fluticasone 2 puffs every morning. Which instruction about using the inhalers is correct?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Use albuterol first, wait 5 minutes, then fluticasone"
+    },
+    {
+     "id": "B",
+     "text": "Use fluticasone first, then albuterol after 5 minutes"
+    },
+    {
+     "id": "C",
+     "text": "Take all four puffs back to back without any pause"
+    },
+    {
+     "id": "D",
+     "text": "Rinse your mouth after albuterol but not fluticasone"
+    }
+   ],
+   "answer": "A",
+   "explanation": "The bronchodilator goes first to open the airways, so the inhaled corticosteroid reaches deeper into the lungs. A wait of about 5 minutes between the two medications is commonly taught. The client rinses and spits after the corticosteroid to lower the risk of oral thrush."
+  },
+  {
+   "id": "NCLEX-Q-3514",
+   "section": "Physiological Integrity",
+   "topic": "Physiological Adaptation",
+   "stem": "A client is admitted with chest pain. Which statement by the client is most consistent with acute pericarditis?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The pain eases when I sit up and lean forward."
+    },
+    {
+     "id": "B",
+     "text": "The pain spreads down my left arm and won't stop."
+    },
+    {
+     "id": "C",
+     "text": "The pain starts when I climb stairs and stops at rest."
+    },
+    {
+     "id": "D",
+     "text": "The pain is in my calf, and my leg is warm and swollen."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Pericarditis causes sharp chest pain that worsens when lying flat or breathing deeply and improves when sitting up and leaning forward, which takes pressure off the inflamed pericardium. A pericardial friction rub and widespread ST elevation are other classic findings. Recognizing the pattern helps separate it from ischemic pain."
+  },
+  {
+   "id": "NCLEX-Q-2925",
+   "section": "Psychosocial Integrity",
+   "topic": "Psychosocial Integrity",
+   "stem": "A 17-year-old is seen at an urgent care clinic for a urinary tract infection. Which finding should most concern the nurse about possible human trafficking?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "She avoids eye contact with the male provider during the exam"
+    },
+    {
+     "id": "B",
+     "text": "An older companion holds her ID and answers every question"
+    },
+    {
+     "id": "C",
+     "text": "She asks whether her parents will be told about this visit"
+    },
+    {
+     "id": "D",
+     "text": "She has several ear piercings and brightly dyed hair"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Control by another person is a hallmark of trafficking: someone else keeps the client's identification, money, or documents, speaks for her, and will not leave her alone. Other indicators include scripted or inconsistent answers and not knowing her address. The nurse should try to interview the client privately and follow the facility's protocol, which includes mandatory reporting for a minor."
+  },
+  {
+   "id": "NCLEX-Q-3412",
+   "section": "Physiological Integrity",
+   "topic": "Reduction of Risk Potential",
+   "stem": "While the nurse is advancing a nasogastric tube, the client begins coughing forcefully, cannot speak, and the lips look dusky. What should the nurse do first?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Have the client sip water to help guide the tube down"
+    },
+    {
+     "id": "B",
+     "text": "Pull the tube back out and let the client recover"
+    },
+    {
+     "id": "C",
+     "text": "Advance the tube quickly to get past the larynx"
+    },
+    {
+     "id": "D",
+     "text": "Aspirate through the tube to check its position"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Coughing, inability to speak, and cyanosis during insertion mean the tube has likely entered the larynx or trachea. The nurse withdraws the tube right away and lets the client breathe and recover before trying again. Continuing or giving fluid risks airway obstruction and aspiration."
+  },
+  {
+   "id": "NCLEX-Q-2811",
+   "section": "Safe and Effective Care Environment",
+   "topic": "Safety and Infection Prevention and Control",
+   "stem": "A nurse on a pediatric unit answers a phone call. The caller says a bomb will go off in the building. What should the nurse do?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Hang up at once and call the local police from a personal cell phone"
+    },
+    {
+     "id": "B",
+     "text": "Start evacuating all the children from the unit right away"
+    },
+    {
+     "id": "C",
+     "text": "Search the unit for any suspicious packages and carry them outside"
+    },
+    {
+     "id": "D",
+     "text": "Keep the caller talking and note the words, voice, and background noise"
+    }
+   ],
+   "answer": "D",
+   "explanation": "With a bomb threat by phone, the person who takes the call is the best source of information. The nurse keeps the caller on the line as long as possible, writes down exact wording, voice traits, and background sounds, and signals a coworker to notify security per the facility plan. Leadership then decides on searching or evacuation."
+  },
+  {
+   "id": "NCLEX-Q-3111",
+   "section": "Physiological Integrity",
+   "topic": "Basic Care and Comfort",
+   "stem": "Mrs. Nakamura has left-sided hemiparesis after a stroke and is ready to move from her bed to a wheelchair. Where should the nurse position the wheelchair?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "On her left side, parallel to the bed, brakes locked"
+    },
+    {
+     "id": "B",
+     "text": "On her right side, angled about 45 degrees, brakes locked"
+    },
+    {
+     "id": "C",
+     "text": "On her right side, facing the foot of the bed, brakes off"
+    },
+    {
+     "id": "D",
+     "text": "At the foot of the bed, facing her, brakes locked"
+    }
+   ],
+   "answer": "B",
+   "explanation": "For a transfer, the chair goes on the client's strong side so she can stand and pivot on the stronger leg. Angling the chair about 30-45 degrees to the bed shortens the turn, and locked brakes keep it from moving. The nurse also uses a gait belt and swings the footrests out of the way."
+  },
+  {
+   "id": "NCLEX-Q-2904",
+   "section": "Health Promotion and Maintenance",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "A client in active labor has a fetal heart rate baseline of 135/min with moderate variability. With each contraction, the rate slows gradually to 120/min, reaches its lowest point at the peak of the contraction, and returns to baseline as the contraction ends. What should the nurse do?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Reposition the client and stop any oxytocin infusion"
+    },
+    {
+     "id": "B",
+     "text": "Notify the provider to prepare for an immediate cesarean birth"
+    },
+    {
+     "id": "C",
+     "text": "Prepare for amnioinfusion to relieve cord compression"
+    },
+    {
+     "id": "D",
+     "text": "Continue routine monitoring and document the pattern"
+    }
+   ],
+   "answer": "D",
+   "explanation": "A gradual slowing that mirrors the contraction, with the lowest point at the contraction peak, is an early deceleration. It is caused by fetal head compression and is benign, especially with a normal baseline and moderate variability. The nurse keeps monitoring and documents. Use timing to tell decelerations apart: early mirrors the contraction, late starts after the peak (uteroplacental insufficiency), and variable drops abruptly (cord compression)."
+  },
+  {
+   "id": "NCLEX-Q-2620",
+   "section": "Safe and Effective Care Environment",
+   "topic": "Management of Care",
+   "stem": "A client with heart failure who lives alone has been readmitted three times in 2 months. The client says, \"I can't afford all these pills, so I take them every other day.\" Which referral is the priority?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A social worker to explore medication assistance programs"
+    },
+    {
+     "id": "B",
+     "text": "A dietitian to plan a sodium-restricted meal pattern"
+    },
+    {
+     "id": "C",
+     "text": "A physical therapist to build activity tolerance at home"
+    },
+    {
+     "id": "D",
+     "text": "A chaplain to provide support for spiritual distress"
+    }
+   ],
+   "answer": "A",
+   "explanation": "The client has named the cause of the readmissions: skipping doses because of cost. A social worker can connect the client with assistance programs, lower-cost options and community resources that remove the barrier. Match each referral to the actual problem the client states."
+  },
+  {
+   "id": "NCLEX-Q-3218",
+   "section": "Physiological Integrity",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with type 2 diabetes takes metformin 1,000 mg twice daily and has an eGFR of 42 mL/min/1.73 m2. A CT scan with IV iodinated contrast is scheduled tomorrow. Following the FDA labeling for metformin, what does the nurse anticipate?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Continue metformin as usual, since the eGFR is above 30"
+    },
+    {
+     "id": "B",
+     "text": "Hold it from the scan until the eGFR is rechecked 48 hours later"
+    },
+    {
+     "id": "C",
+     "text": "Stop metformin permanently, since it cannot be used with contrast"
+    },
+    {
+     "id": "D",
+     "text": "Hold only the morning metformin dose and resume it that evening"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Iodinated contrast can cause acute kidney injury, and metformin that builds up in poorly functioning kidneys can cause lactic acidosis. The FDA labeling says that for an eGFR of 30-60, metformin is stopped at the time of or before an iodinated contrast study, and the eGFR is re-evaluated 48 hours afterward. It is restarted only if renal function is stable."
+  },
+  {
+   "id": "NCLEX-Q-3509",
+   "section": "Physiological Integrity",
+   "topic": "Physiological Adaptation",
+   "stem": "A client waiting for surgery is breathing at 32/min and reports lightheadedness and tingling around the mouth and fingers. ABG: pH 7.51, PaCO2 28 mm Hg, HCO3 23 mEq/L. Which action should the nurse take?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Stay with the client and coach slow breathing"
+    },
+    {
+     "id": "B",
+     "text": "Prepare to give IV sodium bicarbonate"
+    },
+    {
+     "id": "C",
+     "text": "Have the client cough and deep breathe every hour"
+    },
+    {
+     "id": "D",
+     "text": "Lay the client flat and increase the IV rate"
+    }
+   ],
+   "answer": "A",
+   "explanation": "The high pH with a low PaCO2 and normal HCO3 is an uncompensated respiratory alkalosis caused by anxiety-driven hyperventilation. Blowing off CO2 lowers ionized calcium, which causes the tingling and lightheadedness. Staying with the client, reducing anxiety and coaching slow, controlled breathing lets CO2 build back up and corrects the problem."
+  },
+  {
+   "id": "NCLEX-Q-2930",
+   "section": "Psychosocial Integrity",
+   "topic": "Psychosocial Integrity",
+   "stem": "A client recovering from a myocardial infarction says, \"I guess I won't be able to do anything I enjoy anymore.\" Which response by the nurse is most therapeutic?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\"Cardiac rehab will have you back to your old self soon.\""
+    },
+    {
+     "id": "B",
+     "text": "\"Let's focus on getting stronger before we talk about that.\""
+    },
+    {
+     "id": "C",
+     "text": "\"Your doctor can tell you which activities are still safe.\""
+    },
+    {
+     "id": "D",
+     "text": "\"Which activities are you most worried about giving up?\""
+    }
+   ],
+   "answer": "D",
+   "explanation": "The client is expressing a sense of loss and hopelessness, so the nurse first explores what he means. An open-ended question about specific activities invites him to share his fears and gives the nurse what is needed to plan teaching about cardiac rehabilitation and safe activity. Information and referrals come after the concern is understood, not in place of it."
+  },
+  {
+   "id": "NCLEX-Q-3407",
+   "section": "Physiological Integrity",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is to obtain a swab culture from an open leg wound that is covered with thick yellow drainage. Which technique gives the most accurate result?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Swab the yellow drainage pooled on the surface before rinsing"
+    },
+    {
+     "id": "B",
+     "text": "Rinse with saline, then press and rotate the swab on clean tissue"
+    },
+    {
+     "id": "C",
+     "text": "Swab the dry crust along the wound edges after rinsing it"
+    },
+    {
+     "id": "D",
+     "text": "Swab the drainage soaked into the dressing just removed"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Surface drainage, crust and old dressings are full of colonizing bacteria that do not reflect what is infecting the tissue. The nurse first rinses the wound with sterile saline, then presses the swab firmly on clean, viable tissue and rotates it over about 1 square centimeter so fluid from the tissue is absorbed (the Levine technique). This gives the lab the organism actually invading the wound."
+  },
+  {
+   "id": "NCLEX-Q-2817",
+   "section": "Safe and Effective Care Environment",
+   "topic": "Safety and Infection Prevention and Control",
+   "stem": "While inserting an indwelling urinary catheter in a female client, the nurse realizes that the catheter has entered the vagina. What should the nurse do?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Withdraw the catheter and then reinsert that same catheter into the urethra"
+    },
+    {
+     "id": "B",
+     "text": "Leave it in place and insert a new sterile catheter into the urethra"
+    },
+    {
+     "id": "C",
+     "text": "Withdraw it, wipe it with antiseptic, and then reinsert it"
+    },
+    {
+     "id": "D",
+     "text": "Inflate the balloon and notify the provider of the anatomy"
+    }
+   ],
+   "answer": "B",
+   "explanation": "A catheter that touches the vagina is no longer sterile. Leaving it in place temporarily marks the vaginal opening so the nurse does not enter it again. The nurse then uses a new sterile catheter (and new gloves if they were contaminated) for the urethra and removes the misplaced one afterward."
+  },
+  {
+   "id": "NCLEX-Q-3106",
+   "section": "Physiological Integrity",
+   "topic": "Basic Care and Comfort",
+   "stem": "Ms. Lindqvist, who has multiple sclerosis and a neurogenic bladder, is learning clean intermittent self-catheterization for use at home. Which statement shows correct understanding?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\"I will catheterize myself only when I feel the urge to go.\""
+    },
+    {
+     "id": "B",
+     "text": "\"I will catheterize on a schedule, about every 4 to 6 hours.\""
+    },
+    {
+     "id": "C",
+     "text": "\"I need sterile gloves and a sterile field every time at home.\""
+    },
+    {
+     "id": "D",
+     "text": "\"I will drink less than 1 liter a day so I catheterize less.\""
+    }
+   ],
+   "answer": "B",
+   "explanation": "Clean intermittent catheterization is done on a regular schedule, commonly every 4-6 hours, so the bladder never holds a large volume (often kept under about 400-500 mL). Regular emptying prevents overdistention, reflux and infection. At home clean technique is used, and adequate fluid intake (often about 1.5-2 L a day unless restricted) helps flush the urinary tract."
+  },
+  {
+   "id": "NCLEX-Q-2912",
+   "section": "Health Promotion and Maintenance",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "At 1 minute after birth, a newborn has a heart rate of 108/min, slow and irregular respirations with a weak cry, some flexion of the extremities, a grimace when the nares are suctioned, and a pink body with bluish hands and feet. What is the 1-minute Apgar score?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "5"
+    },
+    {
+     "id": "B",
+     "text": "6"
+    },
+    {
+     "id": "C",
+     "text": "7"
+    },
+    {
+     "id": "D",
+     "text": "8"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Score each of the five Apgar signs 0, 1, or 2. Heart rate above 100/min = 2; slow, irregular breathing with a weak cry = 1; some flexion = 1; grimace = 1; pink body with blue extremities = 1. The total is 2 + 1 + 1 + 1 + 1 = 6. A score of 4-6 means the newborn needs some help, such as stimulation and airway support, and the score is repeated at 5 minutes."
+  },
+  {
+   "id": "NCLEX-Q-2612",
+   "section": "Safe and Effective Care Environment",
+   "topic": "Management of Care",
+   "stem": "At 0215 the nurse finds a client sitting on the floor next to the bed. Which entry should the nurse make in the client's medical record?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Client fell out of bed because the UAP left the side rails down. Occurrence report filed."
+    },
+    {
+     "id": "B",
+     "text": "Client apparently became confused and fell out of bed while trying to walk alone. No injury noted."
+    },
+    {
+     "id": "C",
+     "text": "Occurrence report completed for this fall. Provider and charge nurse were both informed."
+    },
+    {
+     "id": "D",
+     "text": "Found on floor beside bed. States, \"I slid reaching for water.\" No injury seen. Provider notified."
+    }
+   ],
+   "answer": "D",
+   "explanation": "Charting should be factual and objective: what the nurse saw, what the client said in the client's own words, the assessment, and who was notified. The occurrence (incident) report is a separate quality document and is not mentioned in the medical record. The chart should not blame staff or guess about causes the nurse did not witness."
+  },
+  {
+   "id": "NCLEX-Q-3213",
+   "section": "Physiological Integrity",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A hemodynamically stable client with supraventricular tachycardia at 196/min receives adenosine 6 mg rapid IV push with a saline flush. The monitor shows about 5 seconds of asystole, then sinus rhythm at 84/min. The client is alert. What should the nurse do next?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Begin chest compressions and call the rapid response team"
+    },
+    {
+     "id": "B",
+     "text": "Give atropine 1 mg IV to prevent another pause"
+    },
+    {
+     "id": "C",
+     "text": "Continue monitoring, since a brief pause is expected"
+    },
+    {
+     "id": "D",
+     "text": "Prepare the 12-mg dose of adenosine to give right away"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Adenosine briefly blocks conduction through the AV node, so a few seconds of asystole before the return of sinus rhythm is an expected effect. Its half-life is under 10 seconds, so the pause resolves on its own. The SVT has converted, so the nurse keeps monitoring the rhythm and vital signs and documents the response."
+  },
+  {
+   "id": "NCLEX-Q-3515",
+   "section": "Physiological Integrity",
+   "topic": "Physiological Adaptation",
+   "stem": "A tall, thin 22-year-old has sudden right-sided chest pain and shortness of breath. A spontaneous pneumothorax is suspected. Which finding should the nurse expect over the right chest?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Dullness to percussion with bronchial breath sounds"
+    },
+    {
+     "id": "B",
+     "text": "Hyperresonance with diminished breath sounds"
+    },
+    {
+     "id": "C",
+     "text": "Coarse crackles that clear after coughing"
+    },
+    {
+     "id": "D",
+     "text": "A trachea pulled toward the right side"
+    }
+   ],
+   "answer": "B",
+   "explanation": "In a pneumothorax, air collects in the pleural space and the lung partly collapses. Air-filled space sounds hyperresonant when percussed, and breath sounds are diminished or absent because the lung beneath is not moving air. If the trachea shifts at all, it moves away from the affected side, which is a warning sign of tension pneumothorax."
+  },
+  {
+   "id": "NCLEX-Q-2924",
+   "section": "Psychosocial Integrity",
+   "topic": "Psychosocial Integrity",
+   "stem": "A 2-month-old is brought to the emergency department with a spiral fracture of the femur. The parent says the infant rolled off the couch onto a carpeted floor. What should the nurse do?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Ask the parent to explain why the story does not fit the injury"
+    },
+    {
+     "id": "B",
+     "text": "Wait to report until a skeletal survey confirms the abuse"
+    },
+    {
+     "id": "C",
+     "text": "Report the suspected abuse to child protective services"
+    },
+    {
+     "id": "D",
+     "text": "Teach the parent how to prevent falls from furniture"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Two red flags point to abuse. A 2-month-old cannot roll over yet (rolling usually begins around 4 months), and a spiral fracture comes from a twisting force, not a short fall. Nurses are mandated reporters, so reasonable suspicion is enough to report to child protective services, and the nurse documents the history and findings objectively in the caregiver's own words."
+  },
+  {
+   "id": "NCLEX-Q-3413",
+   "section": "Physiological Integrity",
+   "topic": "Reduction of Risk Potential",
+   "stem": "A client has a double-lumen gastric sump tube on low continuous suction. The nurse finds gastric fluid leaking out of the blue air vent lumen. What is the nurse's best action?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Clamp the blue vent lumen so the leakage stops"
+    },
+    {
+     "id": "B",
+     "text": "Connect the blue vent lumen to the suction source"
+    },
+    {
+     "id": "C",
+     "text": "Turn the suction off until the leaking stops on its own"
+    },
+    {
+     "id": "D",
+     "text": "Flush the vent with air and keep it above the stomach"
+    }
+   ],
+   "answer": "D",
+   "explanation": "The blue vent lets air into the stomach so the main lumen can suction without pulling the stomach lining against the holes. Fluid in the vent usually means the main lumen is blocked or the vent is below stomach level. The nurse injects a small bolus of air into the vent, positions it above the level of the stomach, and checks that the main lumen and suction are working."
+  },
+  {
+   "id": "NCLEX-Q-2809",
+   "section": "Safe and Effective Care Environment",
+   "topic": "Safety and Infection Prevention and Control",
+   "stem": "Before hanging an IV bag, the nurse notices that pharmacy labeled it with the wrong client's name. The nurse does not hang it. What should the nurse do about reporting?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Report the near miss in the facility's event reporting system"
+    },
+    {
+     "id": "B",
+     "text": "No report is needed because the client was not harmed"
+    },
+    {
+     "id": "C",
+     "text": "Tell the pharmacist privately so that no formal record is made"
+    },
+    {
+     "id": "D",
+     "text": "Describe the near miss in the client's nursing progress notes"
+    }
+   ],
+   "answer": "A",
+   "explanation": "A near miss is an error caught before it reaches the client. Reporting it lets the facility find and fix the system problem, here a labeling process, before someone is harmed. A just culture treats these reports as learning, not punishment."
+  },
+  {
+   "id": "NCLEX-Q-3114",
+   "section": "Physiological Integrity",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse totals intake for an 8-hour shift. The client drank 240 mL of tea and 180 mL of broth, had 200 mL of ice chips and 120 mL of gelatin. IV 0.9% sodium chloride ran at 75 mL/h all shift, and two 50-mL IV antibiotic piggybacks were given. What intake should the nurse record?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1,220 mL"
+    },
+    {
+     "id": "B",
+     "text": "1,240 mL"
+    },
+    {
+     "id": "C",
+     "text": "1,340 mL"
+    },
+    {
+     "id": "D",
+     "text": "1,440 mL"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Oral fluids: 240 + 180 + 120 (gelatin) + 100 (ice chips count as half their volume) = 640 mL. Parenteral fluids: 75 mL/h x 8 h = 600 mL, plus 2 x 50 mL piggybacks = 100 mL. Total intake = 640 + 600 + 100 = 1,340 mL. Anything liquid at room or body temperature counts, and every IV source, including piggybacks and flushes, is added in."
+  },
+  {
+   "id": "NCLEX-Q-2903",
+   "section": "Health Promotion and Maintenance",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "A client at 28 weeks of gestation is Rh-negative, and her antibody screen (indirect Coombs test) is negative. The Rh type of the father of the baby is unknown. Which action should the nurse anticipate?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "No treatment, because the negative antibody screen shows no risk"
+    },
+    {
+     "id": "B",
+     "text": "Give Rho(D) immune globulin IM now as prescribed"
+    },
+    {
+     "id": "C",
+     "text": "Wait to give Rho(D) immune globulin until the newborn is typed"
+    },
+    {
+     "id": "D",
+     "text": "Plan to give Rho(D) immune globulin to the newborn after birth"
+    }
+   ],
+   "answer": "B",
+   "explanation": "An Rh-negative client who is not yet sensitized (negative antibody screen) receives Rho(D) immune globulin at about 28 weeks, unless the father is known to be Rh-negative. It prevents her immune system from making anti-D antibodies if fetal Rh-positive cells cross into her blood. She receives another dose within 72 hours after birth if the newborn is Rh-positive. Once a client is sensitized (positive screen), the immune globulin no longer helps."
+  },
+  {
+   "id": "NCLEX-Q-2621",
+   "section": "Safe and Effective Care Environment",
+   "topic": "Management of Care",
+   "stem": "A medical unit has had six client falls during night shifts in the past month. The nurse joins the quality improvement team. What should the team do first?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Require bed alarms for every client admitted to the unit"
+    },
+    {
+     "id": "B",
+     "text": "Collect data on the times, locations and clients involved"
+    },
+    {
+     "id": "C",
+     "text": "Write a new policy requiring hourly rounding during nights"
+    },
+    {
+     "id": "D",
+     "text": "Remind the night staff that all falls are reportable events"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Quality improvement models such as Plan-Do-Study-Act begin by understanding the problem with data. Knowing when, where and to whom the falls happened lets the team find patterns (for example, toileting at 0300) and choose targeted interventions. Jumping to a solution before analysis wastes effort and may miss the real cause."
+  },
+  {
+   "id": "NCLEX-Q-3220",
+   "section": "Physiological Integrity",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client who has taken prednisone 20 mg daily for 8 months for rheumatoid arthritis is NPO for a bowel resection this morning. The preoperative orders do not mention the prednisone. What should the nurse do?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Omit the dose because the client is NPO, and document why"
+    },
+    {
+     "id": "B",
+     "text": "Hold the prednisone for 3 days to support wound healing"
+    },
+    {
+     "id": "C",
+     "text": "Plan to give a double dose tomorrow to make up for today"
+    },
+    {
+     "id": "D",
+     "text": "Contact the provider about IV corticosteroid coverage"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Months of daily prednisone suppress the hypothalamic-pituitary-adrenal axis, so the adrenal glands cannot raise cortisol for the stress of surgery. Simply missing doses can trigger adrenal crisis with hypotension and shock. The nurse alerts the provider so steroid coverage, often IV hydrocortisone, can be ordered for the perioperative period."
+  },
+  {
+   "id": "NCLEX-Q-3507",
+   "section": "Physiological Integrity",
+   "topic": "Physiological Adaptation",
+   "stem": "Three hours after a cardiac catheterization through the right femoral artery, a client reports new, severe pain in the lower back and right flank. HR 118/min, BP 88/54 mm Hg. The groin dressing is dry with no hematoma. What is the most likely cause?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Muscle strain from lying flat for several hours"
+    },
+    {
+     "id": "B",
+     "text": "A kidney stone passing into the ureter"
+    },
+    {
+     "id": "C",
+     "text": "Bleeding into the retroperitoneal space"
+    },
+    {
+     "id": "D",
+     "text": "Kidney injury caused by the contrast dye"
+    }
+   ],
+   "answer": "C",
+   "explanation": "A femoral puncture can bleed backward into the retroperitoneal space, where blood collects out of sight. The dressing stays dry, but the client develops back or flank pain along with tachycardia and hypotension from blood loss. The nurse keeps the client flat, notifies the provider at once, and anticipates fluids, a hemoglobin check and a CT scan."
+  },
+  {
+   "id": "NCLEX-Q-2931",
+   "section": "Psychosocial Integrity",
+   "topic": "Psychosocial Integrity",
+   "stem": "A client on an inpatient psychiatric unit says, \"I'll tell you something important, but only if you promise not to tell anyone else.\" Which response by the nurse is best?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\"I can't promise that if it affects your safety, but I want to hear it.\""
+    },
+    {
+     "id": "B",
+     "text": "\"I promise. Anything you tell me will stay just between the two of us.\""
+    },
+    {
+     "id": "C",
+     "text": "\"Then it would be better to tell your doctor instead of me.\""
+    },
+    {
+     "id": "D",
+     "text": "\"Why would you want to hide something from your care team?\""
+    }
+   ],
+   "answer": "A",
+   "explanation": "The nurse cannot agree to keep secrets, because information about safety or treatment must be shared with the treatment team. Saying so honestly, while still inviting the client to talk, protects trust and keeps the door open. Clients often test whether staff are trustworthy, and honesty about limits is part of a therapeutic relationship."
+  },
+  {
+   "id": "NCLEX-Q-3406",
+   "section": "Physiological Integrity",
+   "topic": "Reduction of Risk Potential",
+   "stem": "Ms. Lindqvist has a temperature of 39.2 C (102.6 F) and new prescriptions for two sets of blood cultures and IV cefepime. Which action by the nurse is correct?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Give the first cefepime dose, then draw both culture sets"
+    },
+    {
+     "id": "B",
+     "text": "Draw both culture sets through her existing peripheral IV"
+    },
+    {
+     "id": "C",
+     "text": "Draw each culture set from a separate venipuncture site"
+    },
+    {
+     "id": "D",
+     "text": "Wait until her temperature falls before drawing cultures"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Blood cultures are drawn before the first antibiotic dose, without delaying it, so the drug does not suppress growth. Each set comes from a separate venipuncture site: if a skin organism grows in only one set it is likely a contaminant, while growth in both points to true bacteremia. Existing peripheral IV lines are not used because they raise contamination rates."
+  },
+  {
+   "id": "NCLEX-Q-2818",
+   "section": "Safe and Effective Care Environment",
+   "topic": "Safety and Infection Prevention and Control",
+   "stem": "The nurse has put on the first sterile glove. How should the nurse pick up the second glove?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Slide the gloved fingers under the folded cuff of the second glove"
+    },
+    {
+     "id": "B",
+     "text": "Grasp the inside of the second glove's cuff with the gloved hand"
+    },
+    {
+     "id": "C",
+     "text": "Pick up the second glove by its palm with the gloved hand"
+    },
+    {
+     "id": "D",
+     "text": "Use the ungloved hand to pull open the outer cuff of the second glove"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Sterile touches sterile. With open gloving, the bare hand touches only the inside surface of the first glove's folded cuff. The gloved hand then slides under the outer fold of the second cuff, which is sterile, and holds the glove open while the bare hand slips in."
+  },
+  {
+   "id": "NCLEX-Q-3105",
+   "section": "Physiological Integrity",
+   "topic": "Basic Care and Comfort",
+   "stem": "Mr. Haddad's indwelling urinary catheter was removed at 0600 after hip surgery. At 1400 he has not voided and reports lower abdominal fullness. What should the nurse do first?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Insert a straight catheter to drain the bladder"
+    },
+    {
+     "id": "B",
+     "text": "Encourage him to drink 1,000 mL of fluid now"
+    },
+    {
+     "id": "C",
+     "text": "Notify the provider that urinary retention is present"
+    },
+    {
+     "id": "D",
+     "text": "Scan the bladder with a portable bladder scanner"
+    }
+   ],
+   "answer": "D",
+   "explanation": "A client usually voids within 6-8 hours after catheter removal. When he has not voided and feels full, the nurse first assesses: a portable bladder scan measures the volume noninvasively. The result guides the next step, such as voiding measures, straight catheterization per protocol, or calling the provider with a specific volume."
+  },
+  {
+   "id": "NCLEX-Q-3001",
+   "section": "Health Promotion and Maintenance",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "A 36-year-old client with no history of abnormal cervical screening results had primary high-risk HPV testing today, and the result is negative. If results stay normal, when is her next routine cervical cancer screening due?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "In 1 year"
+    },
+    {
+     "id": "B",
+     "text": "In 3 years"
+    },
+    {
+     "id": "C",
+     "text": "In 5 years"
+    },
+    {
+     "id": "D",
+     "text": "No further screening is needed"
+    }
+   ],
+   "answer": "C",
+   "explanation": "For average-risk clients aged 30-65, the USPSTF accepts three strategies: cytology alone every 3 years, primary high-risk HPV testing every 5 years, or HPV and cytology cotesting every 5 years. Because this client had primary HPV testing with a negative result, the interval is 5 years. Match the interval to the test that was done, not to the old habit of a yearly Pap."
+  },
+  {
+   "id": "NCLEX-Q-2610",
+   "section": "Safe and Effective Care Environment",
+   "topic": "Management of Care",
+   "stem": "A 42-year-old client with a hemoglobin of 6.8 g/dL is alert and oriented and refuses a prescribed blood transfusion because of religious beliefs. The client's sister asks the nurse to give the blood anyway. What should the nurse do?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Give the transfusion, since a hemoglobin this low can become life-threatening"
+    },
+    {
+     "id": "B",
+     "text": "Ask the sister to sign the transfusion consent on the client's behalf instead"
+    },
+    {
+     "id": "C",
+     "text": "Confirm the client understands the risks and notify the provider of refusal"
+    },
+    {
+     "id": "D",
+     "text": "Ask the chaplain to visit and persuade the client to accept the transfusion"
+    }
+   ],
+   "answer": "C",
+   "explanation": "An adult with decision-making capacity has the legal right to refuse any treatment, even lifesaving treatment. The nurse makes sure the refusal is informed (the client understands the likely consequences), notifies the provider so alternatives acceptable to the client can be explored, and documents. Family members cannot override a capable client's decision."
+  },
+  {
+   "id": "NCLEX-Q-3212",
+   "section": "Physiological Integrity",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client has taken oral amiodarone for ventricular tachycardia for 14 months. During a clinic visit, which report should the nurse address first?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A blue-gray tint to the skin of the face and hands"
+    },
+    {
+     "id": "B",
+     "text": "Sunburn after only brief time outdoors last weekend"
+    },
+    {
+     "id": "C",
+     "text": "Mild constipation since the dose was last adjusted"
+    },
+    {
+     "id": "D",
+     "text": "A new dry cough and breathlessness climbing stairs"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Pulmonary toxicity (pneumonitis that can progress to fibrosis) is the most dangerous long-term adverse effect of amiodarone. A new cough with exertional dyspnea needs prompt evaluation with a chest x-ray and pulmonary function tests. Skin discoloration and photosensitivity are real adverse effects too, but they are not life-threatening, so they rank lower."
+  },
+  {
+   "id": "NCLEX-Q-3516",
+   "section": "Physiological Integrity",
+   "topic": "Physiological Adaptation",
+   "stem": "A client in hypertensive emergency has a BP of 226/132 mm Hg at 1300, and an IV nicardipine infusion is started. Which BP at 1400 shows the pressure is falling too quickly and should be reported?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "192/114 mm Hg"
+    },
+    {
+     "id": "B",
+     "text": "182/108 mm Hg"
+    },
+    {
+     "id": "C",
+     "text": "176/106 mm Hg"
+    },
+    {
+     "id": "D",
+     "text": "134/86 mm Hg"
+    }
+   ],
+   "answer": "D",
+   "explanation": "In hypertensive emergency (without aortic dissection or certain strokes), blood pressure is lowered by no more than about 25% in the first hour, then toward 160/100-110 over the next 2-6 hours. Brain, heart and kidney blood flow has adapted to the high pressure, so a rapid drop can cause stroke, MI or kidney injury. A 25% drop from 226 is about 170 mm Hg systolic; 134 mm Hg is a 41% drop and must be reported so the infusion can be adjusted."
+  },
+  {
+   "id": "NCLEX-Q-2923",
+   "section": "Psychosocial Integrity",
+   "topic": "Psychosocial Integrity",
+   "stem": "A college student comes to the campus health center 2 days after her roommate was killed in a car crash. She is tearful, says she has not slept, and states, \"I can't stop shaking.\" What should the nurse do first?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Tell her these feelings usually pass within about a week"
+    },
+    {
+     "id": "B",
+     "text": "Book a grief counseling session for later this month"
+    },
+    {
+     "id": "C",
+     "text": "Encourage her to return to her classes to stay busy"
+    },
+    {
+     "id": "D",
+     "text": "Ask whether she has had any thoughts of harming herself"
+    }
+   ],
+   "answer": "D",
+   "explanation": "In any crisis, the first step is to assess safety, including thoughts of suicide or of harming others. Asking directly does not plant the idea; it opens the door to honest disclosure. After safety, the nurse explores her perception of the event, her supports, and coping skills that have worked before."
+  },
+  {
+   "id": "NCLEX-Q-3414",
+   "section": "Physiological Integrity",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse is removing a nasogastric tube that is no longer needed. After flushing the tube and removing the tape, what should the nurse ask the client to do as the tube is withdrawn?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Take a deep breath and hold it as the tube comes out"
+    },
+    {
+     "id": "B",
+     "text": "Swallow repeatedly while the tube is being pulled back"
+    },
+    {
+     "id": "C",
+     "text": "Breathe in slowly while the tube is being withdrawn"
+    },
+    {
+     "id": "D",
+     "text": "Cough forcefully just as the tip of the tube exits"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Holding a deep breath closes the glottis, so any fluid dripping from the tube as it passes the throat cannot enter the airway. The nurse then withdraws the tube smoothly and quickly in one motion, gives mouth care, and notes the amount of drainage."
+  },
+  {
+   "id": "NCLEX-Q-2808",
+   "section": "Safe and Effective Care Environment",
+   "topic": "Safety and Infection Prevention and Control",
+   "stem": "A nurse gives a client 25 mg of metoprolol tartrate that was ordered for the roommate. After assessing the client and notifying the provider, what belongs in the client's medical record?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A note that an incident report was filed and placed in the client's chart"
+    },
+    {
+     "id": "B",
+     "text": "A statement that the error happened because the unit was short-staffed"
+    },
+    {
+     "id": "C",
+     "text": "The drug given, the client's assessment, and the provider notification"
+    },
+    {
+     "id": "D",
+     "text": "A full account of which coworker caused the medication mix-up"
+    }
+   ],
+   "answer": "C",
+   "explanation": "The medical record holds objective facts about the client's care: what was given, when, the client's response and assessment, and who was notified. The separate incident report goes to risk management and is never referenced in the chart. Opinions, blame, and causes are explored through the facility's review process."
+  },
+  {
+   "id": "NCLEX-Q-3115",
+   "section": "Physiological Integrity",
+   "topic": "Basic Care and Comfort",
+   "stem": "The nurse teaches foot care to a client with diabetes and peripheral neuropathy. Which instruction is appropriate?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Soak your feet in warm water for 20 minutes each day."
+    },
+    {
+     "id": "B",
+     "text": "Use a heating pad on your feet when they feel cold."
+    },
+    {
+     "id": "C",
+     "text": "Apply lotion to your feet but not between the toes."
+    },
+    {
+     "id": "D",
+     "text": "Trim your toenails in a rounded curve at the corners."
+    }
+   ],
+   "answer": "C",
+   "explanation": "Lotion keeps the skin of the feet from drying and cracking, but moisture between the toes promotes fungal infection and skin breakdown. Other key teaching: inspect the feet daily with a mirror, test water temperature with the hand or a thermometer, dry carefully between the toes, cut nails straight across (or see a podiatrist), and never go barefoot."
+  },
+  {
+   "id": "NCLEX-Q-2902",
+   "section": "Health Promotion and Maintenance",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "At 28 weeks of gestation, a client's fundal height measures 22 cm. Which interpretation is correct?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Within the expected range for 28 weeks of gestation"
+    },
+    {
+     "id": "B",
+     "text": "Larger than expected; it suggests excess amniotic fluid"
+    },
+    {
+     "id": "C",
+     "text": "Smaller than expected; report it for further evaluation"
+    },
+    {
+     "id": "D",
+     "text": "Not useful, since fundal height is checked after 36 weeks"
+    }
+   ],
+   "answer": "C",
+   "explanation": "From about 20 to 36 weeks, fundal height in centimeters roughly equals the weeks of gestation, give or take 2 cm. At 28 weeks the expected range is about 26-30 cm, so 22 cm is 6 cm short. Size smaller than dates can mean fetal growth restriction, low amniotic fluid, or a dating error, so the nurse reports it and anticipates an ultrasound."
+  },
+  {
+   "id": "NCLEX-Q-2622",
+   "section": "Safe and Effective Care Environment",
+   "topic": "Management of Care",
+   "stem": "The nurse in a family practice clinic is returning phone messages. Which caller should the nurse call back first?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A client taking warfarin who forgot yesterday's dose and asks what to do today"
+    },
+    {
+     "id": "B",
+     "text": "A parent of a 2-year-old with a temperature of 38.4 C (101.1 F) who is drinking well"
+    },
+    {
+     "id": "C",
+     "text": "A client 5 days after giving birth who is soaking a pad each hour and passing large clots"
+    },
+    {
+     "id": "D",
+     "text": "A client taking lisinopril who reports a dry, tickling cough for the past 2 weeks"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Soaking a pad every hour with large clots 5 days after birth suggests secondary (late) postpartum hemorrhage, which can quickly lead to hypovolemic shock. This caller needs immediate direction to emergency care. The other calls involve stable situations that can be handled after the urgent one."
+  },
+  {
+   "id": "NCLEX-Q-3221",
+   "section": "Physiological Integrity",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client has been taking semaglutide by weekly injection for type 2 diabetes for 2 months. Which client report requires the most prompt follow-up?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Mild nausea after eating larger meals"
+    },
+    {
+     "id": "B",
+     "text": "Losing about 1 kg of weight each month"
+    },
+    {
+     "id": "C",
+     "text": "Severe upper abdominal pain into the back"
+    },
+    {
+     "id": "D",
+     "text": "Faint redness at the injection site for a day"
+    }
+   ],
+   "answer": "C",
+   "explanation": "GLP-1 receptor agonists such as semaglutide have been linked to acute pancreatitis. Severe, persistent epigastric pain that radiates to the back, with or without vomiting, needs prompt evaluation, and the drug is stopped if pancreatitis is suspected. Mild GI upset and gradual weight loss are expected effects."
+  },
+  {
+   "id": "NCLEX-Q-3506",
+   "section": "Physiological Integrity",
+   "topic": "Physiological Adaptation",
+   "stem": "A client's monitor shows sinus bradycardia at 36/min. The client is lightheaded, the BP is 76/48 mm Hg, and the skin is cool. Which medication should the nurse prepare to give first?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Atropine 1 mg IV"
+    },
+    {
+     "id": "B",
+     "text": "Adenosine 6 mg rapid IV push"
+    },
+    {
+     "id": "C",
+     "text": "Metoprolol 5 mg IV"
+    },
+    {
+     "id": "D",
+     "text": "Amiodarone 150 mg IV"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Bradycardia with signs of poor perfusion (hypotension, lightheadedness, cool skin) is symptomatic and needs treatment. Atropine blocks vagal input to the SA node and is the first-line drug, given as 1 mg IV and repeated every 3-5 minutes up to 3 mg. If atropine does not work, the team moves to transcutaneous pacing or an epinephrine or dopamine infusion."
+  },
+  {
+   "id": "NCLEX-Q-3021",
+   "section": "Psychosocial Integrity",
+   "topic": "Psychosocial Integrity",
+   "stem": "On day 4 of a residential alcohol treatment program, a client says, \"I only drink beer, never hard liquor, so I can't really be an alcoholic.\" Which response by the nurse is most therapeutic?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\"You're right that beer is a safer choice than hard liquor.\""
+    },
+    {
+     "id": "B",
+     "text": "\"A beer has about as much alcohol as a shot. What has drinking cost you?\""
+    },
+    {
+     "id": "C",
+     "text": "\"Why do you keep refusing to admit that you have a problem?\""
+    },
+    {
+     "id": "D",
+     "text": "\"Treatment can't really help you until you accept that you're an alcoholic.\""
+    }
+   ],
+   "answer": "B",
+   "explanation": "The client is using denial (minimizing) to avoid facing the drinking problem. The nurse counters denial with calm facts, not argument or labels: a 12-oz beer, 5 oz of wine, and 1.5 oz of liquor contain about the same amount of alcohol. Following the fact with an open question about consequences keeps the focus on the client's own experience and moves the conversation forward."
+  },
+  {
+   "id": "NCLEX-Q-3405",
+   "section": "Physiological Integrity",
+   "topic": "Reduction of Risk Potential",
+   "stem": "The nurse observes an assistive personnel (AP) obtaining a capillary blood glucose. Which action by the AP requires the nurse to intervene?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Squeezes the fingertip firmly to get a large drop of blood"
+    },
+    {
+     "id": "B",
+     "text": "Has the client wash both hands with warm water before the test"
+    },
+    {
+     "id": "C",
+     "text": "Punctures the side of the fingertip rather than the pad"
+    },
+    {
+     "id": "D",
+     "text": "Lets the alcohol dry completely before the puncture"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Squeezing or milking the finger hard pushes tissue fluid into the sample, diluting it and giving a falsely low reading. Warm water improves blood flow, the side of the fingertip has fewer nerve endings, and letting alcohol dry prevents it from mixing with the blood. If blood flow is poor, the AP can hold the hand down or massage gently toward the fingertip without squeezing hard at the site."
+  },
+  {
+   "id": "NCLEX-Q-2819",
+   "section": "Safe and Effective Care Environment",
+   "topic": "Safety and Infection Prevention and Control",
+   "stem": "The nurse is observing a new graduate change the dressing on a client's subclavian central venous catheter. Which action requires correction?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Wearing a mask and sterile gloves for the dressing change"
+    },
+    {
+     "id": "B",
+     "text": "Scrubbing the insertion site with chlorhexidine for 30 seconds"
+    },
+    {
+     "id": "C",
+     "text": "Blotting the chlorhexidine dry with sterile gauze right away"
+    },
+    {
+     "id": "D",
+     "text": "Labeling the new transparent dressing with the date"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Chlorhexidine-alcohol must air-dry completely to kill organisms and to keep the dressing from sitting on a wet site. Blotting or fanning removes the antiseptic before it has worked. The rest of the steps, including a mask, sterile gloves, a 30-second scrub, and a dated dressing, follow central line bundle practice."
+  },
+  {
+   "id": "NCLEX-Q-3103",
+   "section": "Physiological Integrity",
+   "topic": "Basic Care and Comfort",
+   "stem": "Amara, 9, had a long-arm fiberglass cast applied 6 hours ago for a forearm fracture. Which finding should the nurse report to the provider immediately?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Itching under the cast near the elbow"
+    },
+    {
+     "id": "B",
+     "text": "Mild finger swelling that eases with elevation"
+    },
+    {
+     "id": "C",
+     "text": "Severe pain when the fingers are passively extended"
+    },
+    {
+     "id": "D",
+     "text": "Capillary refill of 2 seconds in the fingernails"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Pain that is out of proportion to the injury and gets worse when the muscles are passively stretched is the earliest and most reliable sign of compartment syndrome. Pressure inside the cast can cut off blood flow to muscles and nerves within hours, so the nurse reports it right away (the cast may need to be split or removed). Late signs such as pallor, pulselessness and paralysis mean damage may already be occurring, so the nurse does not wait for them."
+  },
+  {
+   "id": "NCLEX-Q-3003",
+   "section": "Health Promotion and Maintenance",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "A 58-year-old client who had shingles 2 years ago asks whether she still needs a shingles vaccine. Which response by the nurse is accurate?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\"Yes. You should get the 2-dose recombinant zoster vaccine.\""
+    },
+    {
+     "id": "B",
+     "text": "\"No. Having shingles once gives you lifelong immunity to it.\""
+    },
+    {
+     "id": "C",
+     "text": "\"Yes. You need one dose of the live zoster vaccine instead.\""
+    },
+    {
+     "id": "D",
+     "text": "\"No. The shingles vaccine is not offered until age 65.\""
+    }
+   ],
+   "answer": "A",
+   "explanation": "The CDC recommends 2 doses of recombinant zoster vaccine, given 2-6 months apart, for adults aged 50 and older. A past episode of shingles does not prevent recurrence, so these clients are still vaccinated once the rash has resolved. The recombinant vaccine is non-live and is the only zoster vaccine used in the United States."
+  },
+  {
+   "id": "NCLEX-Q-2608",
+   "section": "Safe and Effective Care Environment",
+   "topic": "Management of Care",
+   "stem": "A nurse who usually works on an adult surgical unit is floated to the pediatric unit for the shift. Which client should the charge nurse assign to this nurse?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A 15-year-old 2 days after laparoscopic appendectomy who is walking and taking oral analgesics"
+    },
+    {
+     "id": "B",
+     "text": "A 5-month-old with bronchiolitis on high-flow nasal cannula whose work of breathing is rising"
+    },
+    {
+     "id": "C",
+     "text": "A 4-year-old with newly diagnosed type 1 diabetes whose parents need initial teaching today"
+    },
+    {
+     "id": "D",
+     "text": "A 9-year-old in sickle cell crisis with a PCA pump who reports new chest pain and a cough"
+    }
+   ],
+   "answer": "A",
+   "explanation": "A float nurse should receive stable clients whose care is close to the nurse's usual practice. An adolescent recovering normally from a laparoscopic appendectomy needs the same postoperative care the surgical nurse gives every day. The infant with worsening respiratory effort and the child with possible acute chest syndrome are unstable, and initial diabetes teaching for a family needs a nurse experienced in pediatric education."
+  },
+  {
+   "id": "NCLEX-Q-3209",
+   "section": "Physiological Integrity",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with type 1 diabetes is starting propranolol to prevent migraines. Which teaching about low blood glucose should the nurse include?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Expect higher glucose readings, so add 2 units to each insulin dose"
+    },
+    {
+     "id": "B",
+     "text": "Eat an extra carbohydrate snack before every propranolol dose"
+    },
+    {
+     "id": "C",
+     "text": "A racing heartbeat may not warn you, so check your glucose often"
+    },
+    {
+     "id": "D",
+     "text": "Stop the propranolol if your pulse drops below 70 beats per minute"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Nonselective beta blockers such as propranolol blunt the adrenergic warning signs of hypoglycemia, especially tachycardia, palpitations and tremor. Sweating is usually preserved. Clients with insulin-treated diabetes should check glucose more often and treat lows promptly. They can also delay recovery from hypoglycemia."
+  },
+  {
+   "id": "NCLEX-Q-3601",
+   "section": "Physiological Integrity",
+   "topic": "Physiological Adaptation",
+   "stem": "Obinna Eze, 67, is in the emergency department with pneumonia. Blood cultures were drawn and piperacillin-tazobactam is infusing. After 30 mL/kg of lactated Ringer's over 3 hours, his BP is 82/46 mm Hg (MAP 58), HR 124/min and lactate 4.4 mmol/L. Which prescription should the nurse anticipate next?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Furosemide 40 mg IV to move fluid out of the lungs"
+    },
+    {
+     "id": "B",
+     "text": "Norepinephrine infusion titrated to a MAP of 65 or higher"
+    },
+    {
+     "id": "C",
+     "text": "Sodium bicarbonate infusion to clear the lactic acid quickly"
+    },
+    {
+     "id": "D",
+     "text": "Dobutamine infusion as the first drug to raise the BP"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Hypotension that persists during or after the initial 30 mL/kg crystalloid bolus defines septic shock, and the next step is a vasopressor. Norepinephrine is the first-choice vasopressor; it constricts the dilated vessels and is titrated to a MAP of at least 65 mm Hg so organs stay perfused. The nurse gives it through a reliable line (ideally central), watches the site closely and keeps reassessing lactate, urine output and mentation."
+  },
+  {
+   "id": "NCLEX-Q-2921",
+   "section": "Psychosocial Integrity",
+   "topic": "Psychosocial Integrity",
+   "stem": "A client scheduled for a mastectomy tomorrow says, \"I keep wondering how my husband will look at me after this.\" Which response by the nurse is most therapeutic?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\"Your husband loves you, so I'm sure he won't mind at all.\""
+    },
+    {
+     "id": "B",
+     "text": "\"Why do you think he would see you any differently after this?\""
+    },
+    {
+     "id": "C",
+     "text": "\"You're worried about how he'll react to the change in your body.\""
+    },
+    {
+     "id": "D",
+     "text": "\"Most women feel that way before surgery, and it passes with time.\""
+    }
+   ],
+   "answer": "C",
+   "explanation": "Reflecting the feeling behind the statement shows the nurse heard her and invites her to say more about her body image fears. Good therapeutic responses keep the focus on the client's feelings without judging, fixing, or reassuring. Watch for common blockers in the choices: false reassurance, why questions, and generalizing."
+  },
+  {
+   "id": "NCLEX-Q-3415",
+   "section": "Physiological Integrity",
+   "topic": "Reduction of Risk Potential",
+   "stem": "Four days after a percutaneous endoscopic gastrostomy (PEG) tube was placed, Mrs. Abubakar's tube is found lying in the bed, completely out of the stoma. What should the nurse do?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Gently reinsert the same tube and secure it with tape"
+    },
+    {
+     "id": "B",
+     "text": "Insert a urinary catheter into the stoma to keep it open"
+    },
+    {
+     "id": "C",
+     "text": "Cover the stoma with a dry dressing and notify the provider"
+    },
+    {
+     "id": "D",
+     "text": "Restart the feeding through a nasogastric tube instead"
+    }
+   ],
+   "answer": "C",
+   "explanation": "A new gastrostomy tract takes several weeks to mature, so in the first days the stomach may separate from the abdominal wall. Pushing any tube back in blindly can place it in the peritoneal cavity, and feeding through it causes peritonitis. The nurse covers the site, holds feedings, and notifies the provider so the tube can be replaced under guidance."
+  },
+  {
+   "id": "NCLEX-Q-2806",
+   "section": "Safe and Effective Care Environment",
+   "topic": "Safety and Infection Prevention and Control",
+   "stem": "An 81-year-old client with delirium on day 1 after hip surgery keeps reaching for the IV catheter in the left forearm, which is infusing an antibiotic. What should the nurse do first?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Cover the IV site with a stockinette sleeve and hide the tubing"
+    },
+    {
+     "id": "B",
+     "text": "Apply a soft wrist restraint to the left arm and then request an order"
+    },
+    {
+     "id": "C",
+     "text": "Ask the provider for a PRN dose of haloperidol for the agitation"
+    },
+    {
+     "id": "D",
+     "text": "Remove the IV catheter and plan to give the antibiotic by mouth"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Before any restraint, the nurse tries the least restrictive alternative that keeps the client safe. Covering the site and hiding the tubing removes the visual cue that draws a confused client's hands to the line. Other alternatives include reorientation, a family member at the bedside, and placing the client near the station."
+  },
+  {
+   "id": "NCLEX-Q-3116",
+   "section": "Physiological Integrity",
+   "topic": "Basic Care and Comfort",
+   "stem": "Mr. Petrov, who has moderate Alzheimer disease, becomes agitated and strikes out each morning when helped into the shower. Which approach should the nurse take?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Have two staff members hold him so the shower is brief"
+    },
+    {
+     "id": "B",
+     "text": "Remind him firmly that a shower is required every morning"
+    },
+    {
+     "id": "C",
+     "text": "Request a sedative to give 1 hour before each shower"
+    },
+    {
+     "id": "D",
+     "text": "Offer a warm towel bath in his room, keeping him covered"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Bathing distress in dementia is often triggered by cold, exposure, the noise of a shower and loss of control. A person-centered approach changes the task: a towel or sponge bath in a familiar room, keeping the client warm and covered, and offering simple choices. The goal is clean, safe care without force."
+  },
+  {
+   "id": "NCLEX-Q-2901",
+   "section": "Health Promotion and Maintenance",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "At a well-child visit, the nurse assesses a healthy-appearing 9-month-old infant. Which finding requires further evaluation?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A full Moro reflex is still present"
+    },
+    {
+     "id": "B",
+     "text": "The infant cries when the parent leaves"
+    },
+    {
+     "id": "C",
+     "text": "The infant pulls to stand at furniture"
+    },
+    {
+     "id": "D",
+     "text": "The infant is not yet walking alone"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Primitive reflexes fade as the brain matures. The Moro (startle) reflex normally disappears by about 4-6 months, so a full Moro reflex at 9 months suggests a possible neurologic problem and needs evaluation. To spot the abnormal finding, compare each item with the expected age range: separation anxiety, pulling to stand, and not yet walking all fit a 9-month-old."
+  },
+  {
+   "id": "NCLEX-Q-2623",
+   "section": "Safe and Effective Care Environment",
+   "topic": "Management of Care",
+   "stem": "The charge nurse on a neurology unit reviews the status of four clients. Which client needs to be seen first?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A client with multiple sclerosis who reports new blurred vision in one eye since this morning"
+    },
+    {
+     "id": "B",
+     "text": "A client with Parkinson disease whose 0900 carbidopa-levodopa dose is 30 minutes late"
+    },
+    {
+     "id": "C",
+     "text": "A client 2 days after an ischemic stroke who has right-sided weakness and expressive aphasia"
+    },
+    {
+     "id": "D",
+     "text": "A client with Guillain-Barre syndrome who now has a weak cough and trouble swallowing saliva"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Guillain-Barre syndrome causes ascending paralysis that can reach the respiratory and swallowing muscles. A weak cough plus trouble handling saliva signals threatened airway protection and possible impending respiratory failure. The nurse assesses this client first and prepares for respiratory support. Airway beats all other needs."
+  },
+  {
+   "id": "NCLEX-Q-3301",
+   "section": "Physiological Integrity",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client admitted after a seizure has a peripheral IV with D5W infusing at 50 mL/h. The provider prescribes phenytoin 1,000 mg IV as a loading dose. Which action by the nurse is correct?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Push the dose at up to 100 mg/min so the seizure risk falls quickly"
+    },
+    {
+     "id": "B",
+     "text": "Flush the IV line with 0.9% sodium chloride before and after the dose"
+    },
+    {
+     "id": "C",
+     "text": "Dilute the dose in 100 mL of D5W to lessen irritation of the vein"
+    },
+    {
+     "id": "D",
+     "text": "Give the dose IM in two divided sites if the IV line is not patent"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Phenytoin is compatible only with 0.9% sodium chloride; it forms crystals in dextrose solutions, so the line is flushed with saline before and after and any dilution uses saline. The adult IV rate must not exceed 50 mg/min because faster rates cause hypotension and dysrhythmias, so the client stays on a cardiac monitor. Phenytoin is very alkaline and irritating, which is why IM use and infiltration are avoided."
+  },
+  {
+   "id": "NCLEX-Q-3505",
+   "section": "Physiological Integrity",
+   "topic": "Physiological Adaptation",
+   "stem": "A client is 2 days after an anterior wall myocardial infarction. Which finding should the nurse report to the provider immediately?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Temperature of 37.9 C (100.2 F) on the second morning"
+    },
+    {
+     "id": "B",
+     "text": "Urine output of 20 mL/h for 2 hours with cool, clammy skin"
+    },
+    {
+     "id": "C",
+     "text": "Fatigue after walking to the bathroom and back to bed"
+    },
+    {
+     "id": "D",
+     "text": "Anxiety about when it will be safe to return to work"
+    }
+   ],
+   "answer": "B",
+   "explanation": "A large anterior MI can damage enough left ventricle to cause cardiogenic shock. Falling urine output (below 0.5 mL/kg/h, or about 30 mL/h for most adults) and cool, clammy skin show that the kidneys and skin are being underperfused because cardiac output is dropping. These are early warning signs that need immediate evaluation. The other findings are common and expected after an MI."
+  },
+  {
+   "id": "NCLEX-Q-3023",
+   "section": "Psychosocial Integrity",
+   "topic": "Psychosocial Integrity",
+   "stem": "A client with borderline personality disorder tells the day nurse, \"You're the only one here who gets me. The night nurses are cruel and won't let me do anything.\" Which action by the nurse is best?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Share the client's comments with the team so all staff respond consistently"
+    },
+    {
+     "id": "B",
+     "text": "Agree to be the client's only nurse so that the client feels safe on the unit"
+    },
+    {
+     "id": "C",
+     "text": "Speak to the night nurses about being kinder and more flexible with the client"
+    },
+    {
+     "id": "D",
+     "text": "Tell the client that complaining about staff will lead to a loss of privileges"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Praising one staff member while devaluing others is splitting, a common pattern in borderline personality disorder that can divide the team. The best response is to recognize it and bring it to the treatment team so everyone applies the same limits and expectations. Consistency across staff and shifts reduces manipulation and helps the client learn more stable ways of relating."
+  },
+  {
+   "id": "NCLEX-Q-3403",
+   "section": "Physiological Integrity",
+   "topic": "Reduction of Risk Potential",
+   "stem": "Three hours after an upper endoscopy with dilation of an esophageal stricture, which finding should the nurse report to the provider immediately?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Mild sore throat and a hoarse voice when swallowing"
+    },
+    {
+     "id": "B",
+     "text": "New chest pain and crackling under the skin of the neck"
+    },
+    {
+     "id": "C",
+     "text": "Bloating and frequent belching from air used during the scope"
+    },
+    {
+     "id": "D",
+     "text": "Drowsiness that clears when the client is spoken to"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Esophageal perforation is the most serious complication of endoscopy, especially after dilation. Air escaping from the tear tracks into the tissues of the neck and chest, so new chest pain with subcutaneous emphysema (crackling under the skin) is a red flag. Fever, tachycardia and trouble swallowing may follow; the nurse keeps the client NPO and reports at once."
+  },
+  {
+   "id": "NCLEX-Q-2820",
+   "section": "Safe and Effective Care Environment",
+   "topic": "Safety and Infection Prevention and Control",
+   "stem": "A client is scheduled for abdominal surgery, and hair at the incision site must be removed. Which approach should the nurse expect?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Shaving the area with a razor the night before"
+    },
+    {
+     "id": "B",
+     "text": "Shaving the area with a new razor in the OR"
+    },
+    {
+     "id": "C",
+     "text": "Clipping the hair on the unit 2 days before"
+    },
+    {
+     "id": "D",
+     "text": "Clipping the hair just before the surgery"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Hair is removed only if it will interfere with the operation. When it must be removed, clippers are used immediately before surgery. Razors cause microscopic cuts that increase surgical site infection rates, and earlier removal gives organisms time to grow."
+  },
+  {
+   "id": "NCLEX-Q-3102",
+   "section": "Physiological Integrity",
+   "topic": "Basic Care and Comfort",
+   "stem": "Ms. Ferreira has walked with axillary crutches for 3 days and now reports numbness and tingling in both hands and along her inner arms. Which instruction should the nurse give?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Support your weight on the handgrips, not on the armpit pads."
+    },
+    {
+     "id": "B",
+     "text": "Lower the handgrips so your elbows are fully straight."
+    },
+    {
+     "id": "C",
+     "text": "Raise the crutches so the pads press firmly into your armpits."
+    },
+    {
+     "id": "D",
+     "text": "Take short, quick steps to spend less time on the crutches."
+    }
+   ],
+   "answer": "A",
+   "explanation": "Numbness and tingling in the hands and inner arms after crutch use suggest pressure on the brachial plexus from leaning on the axillary pads (crutch palsy). Body weight should be carried on the hands through the handgrips with the elbows slightly bent. The top of the crutch should sit about 2-3 finger widths (1.5-2 inches) below the armpit, and the nurse should recheck the crutch fit."
+  },
+  {
+   "id": "NCLEX-Q-3004",
+   "section": "Health Promotion and Maintenance",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "A client at 20 weeks of gestation in her third pregnancy says she received Tdap vaccine during her last pregnancy 2 years ago. What should the nurse tell her?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "She does not need it again because her last dose was within 10 years"
+    },
+    {
+     "id": "B",
+     "text": "She should get Tdap again in this pregnancy, ideally at 27-36 weeks"
+    },
+    {
+     "id": "C",
+     "text": "She should get Tdap today because it works best before 24 weeks"
+    },
+    {
+     "id": "D",
+     "text": "She should wait and get Tdap after the birth to protect the fetus"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Tdap is recommended during every pregnancy, regardless of when the last dose was given, ideally in the early part of weeks 27-36. Giving it then lets the pregnant client make antibodies that cross the placenta and protect the newborn from pertussis in the first months, before the infant can be vaccinated. The 10-year booster rule applies to nonpregnant adults."
+  },
+  {
+   "id": "NCLEX-Q-2607",
+   "section": "Safe and Effective Care Environment",
+   "topic": "Management of Care",
+   "stem": "The RN in a long-term care facility is making assignments for the shift. Which task is appropriate to assign to the LPN/LVN?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Completing the initial assessment of a resident admitted from the hospital today"
+    },
+    {
+     "id": "B",
+     "text": "Evaluating a resident who fell earlier and now reports new pain in the left hip"
+    },
+    {
+     "id": "C",
+     "text": "Developing the care plan for a resident newly diagnosed with heart failure"
+    },
+    {
+     "id": "D",
+     "text": "Giving a scheduled bolus feeding through an established gastrostomy tube"
+    }
+   ],
+   "answer": "D",
+   "explanation": "LPNs/LVNs may perform procedures and give medications and feedings for stable residents with predictable needs, such as a bolus feeding through an established gastrostomy tube. Initial assessment, assessment after a change in condition, and care planning require RN judgment. Look for the stable client and the routine, well-defined task."
+  },
+  {
+   "id": "NCLEX-Q-3207",
+   "section": "Physiological Integrity",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client who takes dabigatran for atrial fibrillation arrives with a life-threatening GI bleed. Which reversal agent should the nurse anticipate?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Protamine sulfate"
+    },
+    {
+     "id": "B",
+     "text": "Idarucizumab"
+    },
+    {
+     "id": "C",
+     "text": "Phytonadione"
+    },
+    {
+     "id": "D",
+     "text": "Andexanet alfa"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Idarucizumab is a monoclonal antibody fragment that binds dabigatran, a direct thrombin inhibitor, and reverses it within minutes. Match the reversal agent to the drug class: heparin uses protamine, warfarin uses vitamin K plus prothrombin complex concentrate, and the factor Xa inhibitors apixaban and rivaroxaban use andexanet alfa."
+  },
+  {
+   "id": "NCLEX-Q-3602",
+   "section": "Physiological Integrity",
+   "topic": "Physiological Adaptation",
+   "stem": "A client is admitted to the intensive care unit with a large upper gastrointestinal hemorrhage. Reference ranges: CVP 2-6 mm Hg, PAWP 8-12 mm Hg, cardiac output 4-8 L/min, SVR 800-1,200 dynes/sec/cm-5. Which set of values is most consistent with this client's condition?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "CVP 15, PAWP 25, cardiac output 2.7 L/min, SVR 1,850"
+    },
+    {
+     "id": "B",
+     "text": "CVP 4, PAWP 7, cardiac output 9.1 L/min, SVR 470"
+    },
+    {
+     "id": "C",
+     "text": "CVP 1, PAWP 4, cardiac output 2.9 L/min, SVR 1,900"
+    },
+    {
+     "id": "D",
+     "text": "CVP 17, PAWP 9, cardiac output 3.3 L/min, SVR 1,450"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Hemorrhage causes hypovolemic shock: too little volume returns to the heart, so the filling pressures (CVP and PAWP) fall, cardiac output falls, and the body clamps down its arteries, raising SVR. The pattern low CVP, low PAWP, low output, high SVR fits only choice C. Reading each profile in that order (preload, pump, resistance) lets you sort any shock state."
+  },
+  {
+   "id": "NCLEX-Q-0057",
+   "section": "Psychosocial Integrity",
+   "topic": "Psychosocial Integrity",
+   "stem": "A client is having a panic attack, breathing rapidly and saying, \"I'm going to die.\" What should the nurse do?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Teach the client a detailed relaxation technique right now"
+    },
+    {
+     "id": "B",
+     "text": "Stay with the client and use short, simple statements"
+    },
+    {
+     "id": "C",
+     "text": "Leave the client alone in a quiet room to calm down"
+    },
+    {
+     "id": "D",
+     "text": "Ask the client to explain what triggered the attack"
+    }
+   ],
+   "answer": "B",
+   "explanation": "At severe and panic levels of anxiety, perception narrows and the client cannot process complex information. The nurse stays with the client, speaks calmly in short sentences, reduces stimulation, and may guide slow breathing. Exploring causes and teaching coping skills come later."
+  },
+  {
+   "id": "NCLEX-Q-3416",
+   "section": "Physiological Integrity",
+   "topic": "Reduction of Risk Potential",
+   "stem": "Which client is at the highest risk for aspiration?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A client with a hip fracture who walks with a rolling walker"
+    },
+    {
+     "id": "B",
+     "text": "A client with heart failure on a 2-g sodium diet"
+    },
+    {
+     "id": "C",
+     "text": "A client with a colostomy who eats a regular diet"
+    },
+    {
+     "id": "D",
+     "text": "A client after a stroke who coughs when drinking water"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Coughing while drinking is a sign that liquid is entering the airway, a common problem after stroke because the swallow is weak or poorly coordinated. This client needs a swallow screen, an SLP referral, and aspiration precautions before taking more by mouth. The other clients have no sign of impaired swallowing."
+  },
+  {
+   "id": "NCLEX-Q-2805",
+   "section": "Safe and Effective Care Environment",
+   "topic": "Safety and Infection Prevention and Control",
+   "stem": "At 0210, a 34-year-old client in the emergency department is placed in four-point restraints after punching a security officer. Which requirement must be met by 0310?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Renewal of the restraint order for another 4-hour period"
+    },
+    {
+     "id": "B",
+     "text": "A face-to-face evaluation by a provider or a specially trained RN"
+    },
+    {
+     "id": "C",
+     "text": "Written consent for the restraints from the client's family"
+    },
+    {
+     "id": "D",
+     "text": "A 10-minute trial release of all four restraints at the same time"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Federal rules for restraint or seclusion used to manage violent or self-destructive behavior require a face-to-face evaluation within 1 hour of the start. A physician or other licensed practitioner, or a specially trained RN or PA, checks the client's physical and psychological status, reaction to the intervention, and whether the restraints are still needed. Orders are time-limited (4 hours for adults) and the restraints are removed as soon as the client is safe."
+  },
+  {
+   "id": "NCLEX-Q-3117",
+   "section": "Physiological Integrity",
+   "topic": "Basic Care and Comfort",
+   "stem": "Mrs. Hollis, 81, lives in a long-term care facility and asks for an over-the-counter sleep aid that contains diphenhydramine. Which response by the nurse is best?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "\"It is safe for you because it is sold without a prescription.\""
+    },
+    {
+     "id": "B",
+     "text": "\"It can cause confusion and falls at your age, so let's try other steps.\""
+    },
+    {
+     "id": "C",
+     "text": "\"Take it with warm milk so it starts working more quickly.\""
+    },
+    {
+     "id": "D",
+     "text": "\"I will ask for a double dose, since older adults clear it faster.\""
+    }
+   ],
+   "answer": "B",
+   "explanation": "Diphenhydramine is strongly anticholinergic and is on the Beers list of drugs to avoid in older adults because it causes confusion, urinary retention, constipation, next-day drowsiness and falls. The nurse explains this and starts with nondrug measures: a consistent bedtime routine, limiting daytime naps and evening caffeine, daytime activity and light, and a quiet, dark room. Persistent insomnia is reported to the provider."
+  },
+  {
+   "id": "NCLEX-Q-0048",
+   "section": "Health Promotion and Maintenance",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "Which finding indicates that a 1-week-old breastfed newborn is getting enough milk?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Sleeping 6 hours at a time between feedings"
+    },
+    {
+     "id": "B",
+     "text": "Six or more wet diapers in 24 hours"
+    },
+    {
+     "id": "C",
+     "text": "Current weight 12% below birth weight"
+    },
+    {
+     "id": "D",
+     "text": "Feeding about every 5 hours around the clock"
+    }
+   ],
+   "answer": "B",
+   "explanation": "By the end of the first week, a well-fed breastfed newborn has about 6 or more wet diapers and several stools a day, feeds 8-12 times in 24 hours, and is regaining toward birth weight by about 10-14 days. These output and weight measures are the practical signs of adequate intake."
+  },
+  {
+   "id": "NCLEX-Q-2624",
+   "section": "Safe and Effective Care Environment",
+   "topic": "Management of Care",
+   "stem": "A client enrolled in a drug study tells the nurse, \"I want to drop out, but I'm afraid the doctors will stop treating me if I quit.\" What should the nurse do?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Tell the client that leaving the study will not affect care, and notify the study team"
+    },
+    {
+     "id": "B",
+     "text": "Encourage the client to stay in the study until the final follow-up visit is completed"
+    },
+    {
+     "id": "C",
+     "text": "Explain that the signed consent form requires the client to finish the study protocol"
+    },
+    {
+     "id": "D",
+     "text": "Suggest the client talk it over with family before making any decision about the study"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Research participation is voluntary, and a participant may withdraw at any time without penalty or loss of usual care. The nurse acts as the client's advocate by correcting the misunderstanding and informing the research team so withdrawal is handled properly. The client's fear also suggests the original consent process may not have been clear."
+  },
+  {
+   "id": "NCLEX-Q-3302",
+   "section": "Physiological Integrity",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client who takes phenytoin for a seizure disorder has a total phenytoin level of 27 mcg/mL (therapeutic range 10-20 mcg/mL). Which findings should the nurse expect?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Horizontal nystagmus and an unsteady gait"
+    },
+    {
+     "id": "B",
+     "text": "Hyperreflexia and clonus in both ankles"
+    },
+    {
+     "id": "C",
+     "text": "Pinpoint pupils and slow, shallow breathing"
+    },
+    {
+     "id": "D",
+     "text": "A fine hand tremor and large urine volumes"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Phenytoin toxicity shows up first in the eyes and cerebellum. Nystagmus often appears once levels pass about 20 mcg/mL, and ataxia, slurred speech and confusion follow as levels climb. The nurse holds the next dose, assesses fall risk and notifies the provider."
+  },
+  {
+   "id": "NCLEX-Q-3504",
+   "section": "Physiological Integrity",
+   "topic": "Physiological Adaptation",
+   "stem": "A client with atrial fibrillation of unknown duration is scheduled for elective cardioversion after 3 weeks of apixaban. The client asks why the procedure had to wait. What is the nurse's best explanation?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The medication needs time to dissolve any clot that is already in the heart."
+    },
+    {
+     "id": "B",
+     "text": "The medication slows the heart rate so the shock is more likely to succeed."
+    },
+    {
+     "id": "C",
+     "text": "A clot formed in the quivering upper chamber could be pushed out once the rhythm returns."
+    },
+    {
+     "id": "D",
+     "text": "The medication prevents clots from forming in the leg veins during the sedation."
+    }
+   ],
+   "answer": "C",
+   "explanation": "In atrial fibrillation the atria quiver instead of contracting, so blood pools and clots can form, mostly in the left atrial appendage. When cardioversion restores organized atrial contraction, a clot can be ejected and travel to the brain, causing a stroke. For AF lasting 48 hours or more (or of unknown duration), clients receive at least 3 weeks of therapeutic anticoagulation first, or a transesophageal echocardiogram rules out a clot."
+  },
+  {
+   "id": "NCLEX-Q-3024",
+   "section": "Psychosocial Integrity",
+   "topic": "Psychosocial Integrity",
+   "stem": "A newly admitted client with obsessive-compulsive disorder washes her hands for about 45 minutes every morning and has missed breakfast twice. Which intervention should the nurse implement first?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Lock the bathroom after 10 minutes to cut the ritual short"
+    },
+    {
+     "id": "B",
+     "text": "Explain to the client that the handwashing is unreasonable"
+    },
+    {
+     "id": "C",
+     "text": "Wake the client early enough to finish the ritual before breakfast"
+    },
+    {
+     "id": "D",
+     "text": "Tell the client that missing breakfast will mean losing privileges"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Rituals relieve severe anxiety, so blocking them abruptly early in treatment causes intense distress. At first the nurse allows time for the ritual while meeting basic needs, such as waking the client early so she can still eat. Once trust and other coping skills develop, the nurse and client gradually limit the time spent on the ritual."
+  },
+  {
+   "id": "NCLEX-Q-3402",
+   "section": "Physiological Integrity",
+   "topic": "Reduction of Risk Potential",
+   "stem": "Six hours after a lumbar puncture, Mr. Okonkwo reports a throbbing headache that gets much worse when he sits up and eases when he lies flat. What is the most likely cause?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Leakage of cerebrospinal fluid from the puncture site"
+    },
+    {
+     "id": "B",
+     "text": "Bleeding into the subarachnoid space from the spinal needle"
+    },
+    {
+     "id": "C",
+     "text": "Bacterial meningitis introduced during the procedure"
+    },
+    {
+     "id": "D",
+     "text": "A reaction to the local anesthetic used at the site"
+    }
+   ],
+   "answer": "A",
+   "explanation": "A headache that worsens upright and improves lying flat is the classic post-dural puncture headache. CSF leaks through the hole in the dura, the brain sags when the client is upright, and pain-sensitive structures are stretched. Care includes lying flat for comfort, fluids, caffeine if prescribed, and reporting it; a persistent headache may need an epidural blood patch."
+  },
+  {
+   "id": "NCLEX-Q-2822",
+   "section": "Safe and Effective Care Environment",
+   "topic": "Safety and Infection Prevention and Control",
+   "stem": "A client on airborne precautions for suspected pulmonary tuberculosis must go to radiology for a CT scan. Which measure is correct during transport?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "The client wears an N95 respirator"
+    },
+    {
+     "id": "B",
+     "text": "The client wears a surgical mask"
+    },
+    {
+     "id": "C",
+     "text": "Only the transporter wears a mask"
+    },
+    {
+     "id": "D",
+     "text": "No mask is needed if the trip is short"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Clients on airborne precautions leave the room only when needed. During transport, the client wears a surgical mask to contain coughed droplet nuclei at the source, and the receiving department is told in advance. Fit-tested N95 respirators are worn by staff in the client's room, not by the client."
+  },
+  {
+   "id": "NCLEX-Q-3101",
+   "section": "Physiological Integrity",
+   "topic": "Basic Care and Comfort",
+   "stem": "Mr. Okonkwo has weakness in his left leg after a knee injury and is using a standard (pickup) walker for the first time. Which action shows the client needs more teaching?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "He lifts the walker and sets it down about 6 inches (15 cm) ahead."
+    },
+    {
+     "id": "B",
+     "text": "He moves the walker forward while stepping with his left leg."
+    },
+    {
+     "id": "C",
+     "text": "He steps toward the walker with his left leg, then brings up the right."
+    },
+    {
+     "id": "D",
+     "text": "He keeps his elbows slightly bent as he grips the hand pieces."
+    }
+   ],
+   "answer": "B",
+   "explanation": "With a standard walker the client moves the walker first while both feet are planted, then steps into it with the weaker leg, then brings the stronger leg up. Moving the walker and a leg at the same time leaves only one leg and a walker in motion for support, which is when falls happen. The walker should be set down all four legs at once, a short distance ahead, with the elbows slightly bent."
+  },
+  {
+   "id": "NCLEX-Q-3005",
+   "section": "Health Promotion and Maintenance",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "A healthy 16-year-old who has never received HPV vaccine gets the first dose today. How many total doses will this client need to complete the series?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "1 dose"
+    },
+    {
+     "id": "B",
+     "text": "2 doses"
+    },
+    {
+     "id": "C",
+     "text": "3 doses"
+    },
+    {
+     "id": "D",
+     "text": "4 doses"
+    }
+   ],
+   "answer": "C",
+   "explanation": "The HPV schedule depends on the age at the first dose. Clients who start before their 15th birthday need 2 doses (0 and 6-12 months). Clients who start at age 15 or older, or who are immunocompromised, need 3 doses (0, 1-2, and 6 months). This client started at 16, so 3 doses are needed."
+  },
+  {
+   "id": "NCLEX-Q-2606",
+   "section": "Safe and Effective Care Environment",
+   "topic": "Management of Care",
+   "stem": "On rounds, the RN sees a UAP turning a client who had a posterior-approach total hip arthroplasty yesterday. The abduction pillow is out of the bed and the operative leg is crossed over the other leg. What should the RN do first?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Ask the charge nurse to reassign the UAP to a different group of clients"
+    },
+    {
+     "id": "B",
+     "text": "Complete an occurrence report describing the unsafe positioning"
+    },
+    {
+     "id": "C",
+     "text": "Step in now and reposition the client with the abduction pillow in place"
+    },
+    {
+     "id": "D",
+     "text": "Talk privately with the UAP about hip precautions once the turn is done"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Crossing the legs (adduction past midline) after a posterior hip replacement can dislocate the new joint, so the client is in danger right now. The RN protects the client first by correcting the position immediately. Afterward the RN gives the UAP private feedback, reviews hip precautions, and follows up on whether an injury occurred."
+  },
+  {
+   "id": "NCLEX-Q-3206",
+   "section": "Physiological Integrity",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with a mechanical mitral valve takes warfarin, and the INR has been stable at 3.0. The client is seen for a urinary tract infection. Which new prescription should the nurse question before the client leaves the clinic?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Trimethoprim-sulfamethoxazole twice daily for 3 days"
+    },
+    {
+     "id": "B",
+     "text": "Acetaminophen 500 mg every 6 hours as needed for pain"
+    },
+    {
+     "id": "C",
+     "text": "Docusate sodium 100 mg daily as needed for constipation"
+    },
+    {
+     "id": "D",
+     "text": "Famotidine 20 mg twice daily for heartburn symptoms"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Trimethoprim-sulfamethoxazole blocks the liver enzyme (CYP2C9) that clears warfarin and can raise the INR sharply within days, causing bleeding. The nurse clarifies the order so the provider can choose another antibiotic or plan closer INR checks. When a client takes warfarin, always screen new antibiotics, antifungals and antiarrhythmics for interactions."
+  },
+  {
+   "id": "NCLEX-Q-3603",
+   "section": "Physiological Integrity",
+   "topic": "Physiological Adaptation",
+   "stem": "A client has a radial arterial line. During a position change the pressure transducer slipped and now sits about 10 cm below the client's phlebostatic axis. How will this affect the displayed blood pressure?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "It will read falsely low until the transducer is releveled"
+    },
+    {
+     "id": "B",
+     "text": "It will read falsely high until the transducer is releveled"
+    },
+    {
+     "id": "C",
+     "text": "It will not change, because arterial pressures are so much higher"
+    },
+    {
+     "id": "D",
+     "text": "It will show a flat, dampened waveform with no numbers"
+    }
+   ],
+   "answer": "B",
+   "explanation": "The transducer must sit at the phlebostatic axis (fourth intercostal space, midaxillary line) so that it is level with the right atrium. When it is below that point, the weight of the fluid column adds pressure, so readings are falsely high (about 7 mm Hg per 10 cm); above the axis they are falsely low. The nurse relevels and zeroes the transducer and rechecks the reading before acting on it."
+  },
+  {
+   "id": "NCLEX-Q-0056",
+   "section": "Psychosocial Integrity",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse suspects intimate partner violence in a client whose partner stays in the room and answers questions for her. What should the nurse do?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Ask about abuse now so the partner hears the nurse's concern"
+    },
+    {
+     "id": "B",
+     "text": "Find a way to interview the client privately"
+    },
+    {
+     "id": "C",
+     "text": "Tell the partner the nurse suspects abuse"
+    },
+    {
+     "id": "D",
+     "text": "Document the suspicion and wait for the client to raise it"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Screening for intimate partner violence must happen privately, for example by taking the client to another area for a test or asking the partner to step out per policy. The nurse then asks direct, nonjudgmental questions, assesses immediate safety, and offers resources. The partner is not confronted."
+  },
+  {
+   "id": "NCLEX-Q-3417",
+   "section": "Physiological Integrity",
+   "topic": "Reduction of Risk Potential",
+   "stem": "Ms. Rahimi had a 4-hour gynecologic procedure in the lithotomy position. In the postanesthesia unit, which finding should the nurse report as a possible positioning injury?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A dull ache in the lower back after lying still"
+    },
+    {
+     "id": "B",
+     "text": "Inability to lift the front of one foot, with numbness"
+    },
+    {
+     "id": "C",
+     "text": "A scratchy sore throat after removal of the airway device"
+    },
+    {
+     "id": "D",
+     "text": "Shivering and feeling cold on arrival to the unit"
+    }
+   ],
+   "answer": "B",
+   "explanation": "In lithotomy, the outer knee can press against the stirrup and compress the common peroneal nerve where it wraps around the fibular head. Injury causes foot drop (cannot dorsiflex) and numbness over the top of the foot, and it must be reported and documented promptly. Mild back ache, a sore throat from the airway, and shivering from a cold operating room are common after anesthesia."
+  },
+  {
+   "id": "NCLEX-Q-2803",
+   "section": "Safe and Effective Care Environment",
+   "topic": "Safety and Infection Prevention and Control",
+   "stem": "Smoke and small flames are coming from the power cord of a bedside infusion pump. The client has been moved and the alarm pulled. Which extinguisher should the nurse use?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A Class C or multipurpose ABC extinguisher"
+    },
+    {
+     "id": "B",
+     "text": "A pressurized water (Class A) extinguisher"
+    },
+    {
+     "id": "C",
+     "text": "A Class K wet-chemical extinguisher"
+    },
+    {
+     "id": "D",
+     "text": "A basin of water from the client's sink"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Fire extinguishers are matched to the fuel: Class A for ordinary combustibles such as paper and linen, Class B for flammable liquids, and Class C for energized electrical equipment. Most hospitals stock multipurpose ABC extinguishers, which are safe on electrical fires. Never use water on an electrical fire."
+  },
+  {
+   "id": "NCLEX-Q-3118",
+   "section": "Physiological Integrity",
+   "topic": "Basic Care and Comfort",
+   "stem": "Mrs. Adeyemi has obstructive sleep apnea and uses CPAP at home. She is on the surgical unit after a laparoscopic hysterectomy and is receiving oxycodone for pain. Which nursing action is most important to promote safe sleep?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Apply her CPAP device whenever she sleeps, including naps"
+    },
+    {
+     "id": "B",
+     "text": "Hold her CPAP until she no longer needs opioid analgesics"
+    },
+    {
+     "id": "C",
+     "text": "Position her supine with a single pillow to open the airway"
+    },
+    {
+     "id": "D",
+     "text": "Wake her every hour through the night to check her breathing"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Opioids and anesthesia relax the upper airway and blunt the drive to breathe, so clients with obstructive sleep apnea are at high risk for apnea and hypoxemia after surgery. Using her own CPAP every time she sleeps keeps the airway open. The nurse also raises the head of the bed or uses side-lying, monitors oxygen saturation and sedation level, and reports oversedation."
+  },
+  {
+   "id": "NCLEX-Q-0047",
+   "section": "Health Promotion and Maintenance",
+   "topic": "Health Promotion and Maintenance",
+   "stem": "Which finding in a 78-year-old client is an expected age-related change?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Sudden confusion that began yesterday"
+    },
+    {
+     "id": "B",
+     "text": "New urinary incontinence during the past week"
+    },
+    {
+     "id": "C",
+     "text": "Unplanned weight loss of 5 kg (11 lb) in a month"
+    },
+    {
+     "id": "D",
+     "text": "Needing reading glasses to see small print"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Presbyopia, a gradual loss of near vision from a less flexible lens, is an expected change of aging. Sudden changes in cognition, continence, or weight are not normal aging and need prompt evaluation. Mistaking them for normal aging delays treatment."
+  },
+  {
+   "id": "NCLEX-Q-2701",
+   "section": "Safe and Effective Care Environment",
+   "topic": "Management of Care",
+   "stem": "Mrs. Okonkwo, 84, lives in an assisted living facility and is alert, oriented, and able to make her own decisions. Her son tells the nurse he has arranged for her to move to a nursing home next week. Mrs. Okonkwo tells the nurse privately that she does not want to move. What should the nurse do?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Arrange a care conference that includes the client so she can state her own wishes"
+    },
+    {
+     "id": "B",
+     "text": "Ask the son to explain to his mother why the move is in her best interest"
+    },
+    {
+     "id": "C",
+     "text": "Document the client's statement and proceed with the transfer as the son planned"
+    },
+    {
+     "id": "D",
+     "text": "Reassure the client that her son is acting out of love and knows her needs best"
+    }
+   ],
+   "answer": "A",
+   "explanation": "An adult with decision-making capacity has the right to decide where she lives, even when family members disagree. As an advocate, the nurse makes sure the client's own voice is heard by the people making the plan. A care conference that includes the client, her son, and the team brings her wishes into the decision and opens the door to compromise, such as added services where she is."
+  },
+  {
+   "id": "NCLEX-Q-3303",
+   "section": "Physiological Integrity",
+   "topic": "Pharmacological and Parenteral Therapies",
+   "stem": "A client with bipolar disorder has taken lithium for 3 years, and the latest level was 0.9 mEq/L. After a clinic visit for heartburn, a headache and a high blood pressure, the client has four new prescriptions. Which one should the nurse clarify with the provider?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Acetaminophen 650 mg PO every 6 hours as needed for headache"
+    },
+    {
+     "id": "B",
+     "text": "Famotidine 20 mg PO twice daily for heartburn"
+    },
+    {
+     "id": "C",
+     "text": "Docusate sodium 100 mg PO daily for hard stools"
+    },
+    {
+     "id": "D",
+     "text": "Hydrochlorothiazide 25 mg PO daily for blood pressure"
+    }
+   ],
+   "answer": "D",
+   "explanation": "Lithium is cleared by the kidneys and handled like sodium. Thiazide diuretics cause sodium loss, and the kidneys respond by reabsorbing more sodium and lithium, which can push a stable level into the toxic range. NSAIDs and ACE inhibitors raise lithium levels in a similar way, so the nurse clarifies these combinations and expects closer level checks if one is used."
+  },
+  {
+   "id": "NCLEX-Q-3503",
+   "section": "Physiological Integrity",
+   "topic": "Physiological Adaptation",
+   "stem": "A client with alcohol use disorder has a serum magnesium of 1.0 mg/dL. The nurse places the client on a cardiac monitor. Which dysrhythmia is this client at greatest risk for?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Torsades de pointes"
+    },
+    {
+     "id": "B",
+     "text": "Third-degree heart block"
+    },
+    {
+     "id": "C",
+     "text": "Sinus bradycardia"
+    },
+    {
+     "id": "D",
+     "text": "Asystole after a slow rhythm"
+    }
+   ],
+   "answer": "A",
+   "explanation": "Low magnesium makes cardiac cells irritable and prolongs the QT interval, which sets up polymorphic ventricular tachycardia called torsades de pointes. IV magnesium sulfate is the treatment of choice for torsades. Clients with alcohol use disorder often lose magnesium through poor intake and increased urinary loss, and low potassium often occurs with it."
+  },
+  {
+   "id": "NCLEX-Q-3025",
+   "section": "Psychosocial Integrity",
+   "topic": "Psychosocial Integrity",
+   "stem": "The nurse in a primary care clinic is talking with four bereaved clients. Which client should the nurse refer for evaluation of prolonged grief disorder?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A man whose wife died 4 weeks ago who cries daily and sleeps poorly"
+    },
+    {
+     "id": "B",
+     "text": "A woman whose son died 15 months ago who yearns for him intensely every day and cannot work"
+    },
+    {
+     "id": "C",
+     "text": "A woman whose husband died 8 months ago who has returned to work and talks to his photo at night"
+    },
+    {
+     "id": "D",
+     "text": "A man who felt sad for several days around the 1-year anniversary of his father's death"
+    }
+   ],
+   "answer": "B",
+   "explanation": "Prolonged grief disorder (DSM-5-TR) is diagnosed in adults when at least 12 months have passed since the death and intense yearning or preoccupation with the deceased occurs nearly every day, with other symptoms that impair daily functioning. The mother 15 months after her son's death with daily yearning and inability to work meets that picture. Crying and poor sleep early on, comforting rituals, and anniversary reactions are part of normal grief."
+  },
+  {
+   "id": "NCLEX-Q-3401",
+   "section": "Physiological Integrity",
+   "topic": "Reduction of Risk Potential",
+   "stem": "A client is receiving IV midazolam and fentanyl for moderate sedation during an outpatient colonoscopy. Which finding indicates the client has moved to a deeper level of sedation than intended?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "Speech is slurred and slow when the client answers questions"
+    },
+    {
+     "id": "B",
+     "text": "The client drifts off to sleep between instructions"
+    },
+    {
+     "id": "C",
+     "text": "The client responds only to repeated painful stimulation"
+    },
+    {
+     "id": "D",
+     "text": "Respiratory rate decreases from 18/min to 14/min"
+    }
+   ],
+   "answer": "C",
+   "explanation": "In moderate sedation the client still responds purposefully to voice or light touch and keeps the airway without help. Needing repeated or painful stimulation to get a response defines deep sedation, where airway protection and breathing can fail. The nurse stimulates the client, supports the airway, checks SpO2 and capnography, and prepares reversal agents as needed."
+  },
+  {
+   "id": "NCLEX-Q-2823",
+   "section": "Safe and Effective Care Environment",
+   "topic": "Safety and Infection Prevention and Control",
+   "stem": "A client with a normal immune system is admitted with shingles in one dermatome on the chest; the lesions are covered. Which staff member should the charge nurse avoid assigning?",
+   "choices": [
+    {
+     "id": "A",
+     "text": "A nurse who had chickenpox as a child and is 18 weeks pregnant"
+    },
+    {
+     "id": "B",
+     "text": "A nurse who received two doses of varicella vaccine as a teen"
+    },
+    {
+     "id": "C",
+     "text": "A nurse who has never had chickenpox or the varicella vaccine"
+    },
+    {
+     "id": "D",
+     "text": "A nurse who had an episode of shingles 3 years ago"
+    }
+   ],
+   "answer": "C",
+   "explanation": "Fluid from shingles lesions contains varicella-zoster virus and can cause chickenpox in a person who is not immune. Localized shingles in an immunocompetent client with covered lesions needs only standard precautions, but staff without evidence of immunity should not provide care. Pregnancy alone is not a barrier when the nurse is immune."
+  }
+ ]
+}
