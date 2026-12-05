@@ -12,7 +12,7 @@ A self-running exam news site for the LSAT, MCAT, GRE, GMAT, NCLEX and DAT. Fron
 
 ## The gates (both run before anything goes live)
 1. Frontpaged's own checks (writer, claim checker, Judge, source check).
-2. This repo: `bash build/cf-build.sh` is the Cloudflare Pages build command, and `.github/workflows/checks.yml` runs the same on every push and PR:
+2. This repo. `.github/workflows/checks.yml` runs on every push and PR; on main it records each value it confirmed on its official page in `data/state/verified.json`. `bash build/cf-build.sh` (the Cloudflare Pages build command) refuses to deploy any shown value that isn't in that list, so a post goes live only after the checks confirm it:
    - `check-content.mjs`: schema, approved kinds, StudiUp claim rules, one quote under 15 words, daily caps, official source domains, every $ amount in a post backed by a checked fact.
    - `check-sources.mjs`: opens each official page and confirms every changed date, deadline and fee appears on it. No match, no deploy.
    - `check-links.mjs`: internal links resolve.
