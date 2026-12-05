@@ -18,7 +18,8 @@
     "guide": "Self-updating guide (built from the facts file)",
     "news": "News post",
     "qotd": "Question of the day",
-    "about": "Editorial policy"
+    "about": "Editorial policy",
+    "book": "Book your test (official steps and links, checked dates and fees, planner)"
   },
   "limits": {
     "newsPerExamPerDay": 2,

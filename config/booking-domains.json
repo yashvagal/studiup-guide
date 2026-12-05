@@ -1,0 +1,26 @@
+{
+  "_note": "Domains allowed for links on the Book your test pages (official exam bodies and their test vendors). Changing this file needs Yash (CODEOWNERS).",
+  "lsat": [
+    "lsac.org",
+    "prometric.com"
+  ],
+  "mcat": [
+    "aamc.org"
+  ],
+  "gre": [
+    "ets.org"
+  ],
+  "gmat": [
+    "mba.com"
+  ],
+  "nclex": [
+    "nclex.com",
+    "ncsbn.org",
+    "pearsonvue.com"
+  ],
+  "dat": [
+    "ada.org",
+    "adadts.my.site.com",
+    "prometric.com"
+  ]
+}
