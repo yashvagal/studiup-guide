@@ -1,0 +1,59 @@
+name: upkeep
+# The upkeep agent. Daily just after midnight Eastern: re-check every fact against its official page,
+# check links, rebuild (new question of the day, fresh "coming up" dates). Mondays: weekly report to Yash.
+on:
+  schedule:
+    - cron: '10 5 * * *'   # 12:10 AM EST / 1:10 AM EDT
+    - cron: '0 13 * * 1'   # Monday 8 AM EST weekly report
+  workflow_dispatch:
+    inputs:
+      weekly:
+        description: 'Also post the weekly report'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  issues: write
+concurrency: upkeep
+jobs:
+  upkeep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: sudo apt-get install -y -q poppler-utils >/dev/null
+      - name: Re-check every fact (marks values that moved as "being re-checked")
+        run: node checks/check-sources.mjs --all --update
+      - name: Build and check links
+        run: |
+          node build/build.mjs
+          node checks/check-links.mjs --external
+      - name: Open or update the upkeep issue if something needs a look
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          body=$(node checks/upkeep-report.mjs --daily)
+          if [ -n "$body" ]; then
+            num=$(gh issue list --label upkeep --state open --json number --jq '.[0].number')
+            gh label create upkeep --color FBCA04 --description "Upkeep agent findings" 2>/dev/null || true
+            if [ -n "$num" ]; then gh issue comment "$num" --body "$body"; else gh issue create --title "Upkeep: values to re-check" --label upkeep --assignee yashvagal --body "$body"; fi
+          fi
+      - name: Weekly report
+        if: github.event.schedule == '0 13 * * 1' || inputs.weekly
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create report --color 0E8A16 --description "Weekly report" 2>/dev/null || true
+          node checks/upkeep-report.mjs --weekly > report.md
+          gh issue create --title "Weekly report: $(TZ=America/New_York date +'%b %-d, %Y')" --label report --assignee yashvagal --body-file report.md
+      - name: Save results and trigger the daily rebuild
+        run: |
+          git config user.name "studiup-guide-upkeep"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          date -u +%FT%TZ > data/state/last-upkeep.txt
+          git add data
+          git commit -m "Upkeep $(TZ=America/New_York date +%F)" || exit 0
+          git push
