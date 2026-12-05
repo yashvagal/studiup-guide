@@ -14,7 +14,7 @@ on:
 permissions:
   contents: write
   issues: write
-concurrency: upkeep
+concurrency: guide-state-refs/heads/main
 jobs:
   upkeep:
     runs-on: ubuntu-latest
@@ -51,9 +51,5 @@ jobs:
           gh issue create --title "Weekly report: $(TZ=America/New_York date +'%b %-d, %Y')" --label report --assignee yashvagal --body-file report.md
       - name: Save results and trigger the daily rebuild
         run: |
-          git config user.name "studiup-guide-upkeep"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           date -u +%FT%TZ > data/state/last-upkeep.txt
-          git add data
-          git commit -m "Upkeep $(TZ=America/New_York date +%F)" || exit 0
-          git pull --rebase -q && git push
+          bash checks/sync-push.sh "Upkeep $(TZ=America/New_York date +%F)"
