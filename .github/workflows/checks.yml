@@ -37,4 +37,5 @@ jobs:
         run: node checks/check-links.mjs
       - name: Record confirmed values (lets the Cloudflare build deploy them)
         if: github.ref == 'refs/heads/main' && github.event_name == 'push'
-        run: bash checks/sync-push.sh "Confirmed on official pages: $(git log -1 --pretty=%s | cut -c1-60)"
+        run: |
+          bash checks/sync-push.sh "Confirmed on official pages - $(git log -1 --pretty=%s | cut -c1-60)"
