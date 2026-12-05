@@ -1,6 +1,7 @@
 // Shared helpers for the build and the checks. No dependencies.
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
+import { createHash } from 'node:crypto';
 
 export const ROOT = new URL('..', import.meta.url).pathname;
 export const readJson = (p) => JSON.parse(readFileSync(join(ROOT, p), 'utf8'));
@@ -97,3 +98,12 @@ export function posts() {
 }
 export const domainOf = (u) => new URL(u).hostname.replace(/^www\./, '');
 export const domainAllowed = (u, allowed) => allowed.some((d) => domainOf(u) === d || domainOf(u).endsWith(`.${d}`));
+
+// A fact's fingerprint: what the source check confirmed (page, exact text, shown value).
+// data/state/verified.json lists fingerprints the GitHub source check confirmed; the Cloudflare build
+// only deploys facts whose fingerprint is in that list, so an unchecked value can never go live.
+export const fingerprint = (f) => createHash('sha256').update(`${f.source_url}|${f.match.join('|')}|${f.value}`).digest('hex').slice(0, 20);
+export function readVerified() {
+  const p = join(ROOT, 'data/state/verified.json');
+  return existsSync(p) ? JSON.parse(readFileSync(p, 'utf8')) : {};
+}
