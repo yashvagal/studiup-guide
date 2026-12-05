@@ -1,0 +1,8 @@
+[
+  { "slug": "lsat", "name": "LSAT", "full": "Law School Admission Test", "color": "#4C51BF", "dark": "#7B80F2", "body": "LSAC", "bodyUrl": "https://www.lsac.org/", "app": "StudiUp LSAT", "pal": "Lex" },
+  { "slug": "mcat", "name": "MCAT", "full": "Medical College Admission Test", "color": "#C8352E", "dark": "#F06C62", "body": "AAMC", "bodyUrl": "https://students-residents.aamc.org/", "app": "StudiUp MCAT", "pal": "Pip" },
+  { "slug": "gre", "name": "GRE", "full": "GRE General Test", "color": "#0B7580", "dark": "#2DB5C2", "body": "ETS", "bodyUrl": "https://www.ets.org/gre.html", "app": "StudiUp GRE", "pal": "Quill" },
+  { "slug": "gmat", "name": "GMAT", "full": "GMAT exam", "color": "#8B3FD9", "dark": "#B07CF5", "body": "GMAC", "bodyUrl": "https://www.mba.com/", "app": "StudiUp GMAT", "pal": "Tally" },
+  { "slug": "nclex", "name": "NCLEX", "full": "NCLEX-RN and NCLEX-PN", "color": "#9C5700", "dark": "#E39A34", "body": "NCSBN", "bodyUrl": "https://www.nclex.com/", "app": "StudiUp NCLEX", "pal": "Kit" },
+  { "slug": "dat", "name": "DAT", "full": "Dental Admission Test", "color": "#237A35", "dark": "#4CC069", "body": "ADA", "bodyUrl": "https://www.ada.org/education/testing/dental-admission-test", "app": "StudiUp DAT", "pal": "Mo" }
+]

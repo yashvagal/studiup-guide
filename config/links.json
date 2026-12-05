@@ -1,0 +1,10 @@
+{
+  "_note": "Where every app button goes. Only Yash changes this file (CODEOWNERS). The /go/ function refuses any exam or target not listed here.",
+  "lsat": { "web": "https://lsat.studiup.app/", "play": "https://play.google.com/store/apps/details?id=app.studiup.lsat" },
+  "mcat": { "web": "https://mcat.studiup.app/", "play": "https://play.google.com/store/apps/details?id=app.studiup.mcat" },
+  "gre": { "web": "https://gre.studiup.app/", "play": "https://play.google.com/store/apps/details?id=app.studiup.gre" },
+  "gmat": { "web": "https://gmat.studiup.app/", "play": "https://play.google.com/store/apps/details?id=app.studiup.gmat" },
+  "nclex": { "web": "https://nclex.studiup.app/", "play": "https://play.google.com/store/apps/details?id=app.studiup.nclex" },
+  "dat": { "web": "https://dat.studiup.app/", "play": "https://play.google.com/store/apps/details?id=app.studiup.dat" },
+  "home": { "web": "https://studiup.app/" }
+}

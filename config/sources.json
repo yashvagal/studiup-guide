@@ -1,0 +1,9 @@
+{
+  "_note": "The only domains accepted as the source for a date, deadline or fee. Changing this file needs Yash (CODEOWNERS).",
+  "lsat": ["lsac.org"],
+  "mcat": ["aamc.org"],
+  "gre": ["ets.org"],
+  "gmat": ["mba.com", "gmac.com"],
+  "nclex": ["nclex.com", "ncsbn.org"],
+  "dat": ["ada.org"]
+}

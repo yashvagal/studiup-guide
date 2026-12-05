@@ -1,0 +1,18 @@
+{
+  "_note": "Site switches. Only Yash changes live, approvedKinds and limits (CODEOWNERS). Agents never edit this file.",
+  "live": false,
+  "siteUrl": "https://guide.studiup.app",
+  "previewUrl": "https://studiup-guide.pages.dev",
+  "publishingPaused": false,
+  "approvedKinds": [],
+  "kinds": {
+    "home": "Home page",
+    "hub": "Exam hub",
+    "guide": "Self-updating guide (built from the facts file)",
+    "news": "News post",
+    "qotd": "Question of the day",
+    "about": "Editorial policy"
+  },
+  "limits": { "newsPerExamPerDay": 2, "quotesPerPage": 1, "quoteMaxWords": 14 },
+  "factMaxAgeDays": 30
+}
