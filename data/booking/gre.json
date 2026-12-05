@@ -1,0 +1,76 @@
+{
+ "intro": "You book the GRE General Test with your ETS account, at a test center or at home.",
+ "where": "Test center or at home with an online proctor.",
+ "dateMode": "pick",
+ "primary": {
+  "label": "Register on ETS",
+  "url": "https://ereg.ets.org/ereg/public/jump?_p=GRI"
+ },
+ "book": {
+  "label": "Book your GRE with ETS",
+  "url": "https://ereg.ets.org/ereg/public/jump?_p=GRI"
+ },
+ "steps": [
+  {
+   "title": "Create your free ETS account",
+   "text": "Your ETS account is where you book, change your appointment and send scores.",
+   "link": {
+    "label": "Register for the GRE",
+    "url": "https://www.ets.org/gre/test-takers/general-test/register.html"
+   }
+  },
+  {
+   "title": "Choose a test center or at home",
+   "text": "At home testing has computer, room and ID requirements. Check them before you pick it.",
+   "link": {
+    "label": "At home requirements",
+    "url": "https://www.ets.org/gre/test-takers/general-test/test-day/at-home-test-day.html"
+   }
+  },
+  {
+   "title": "Pick a date and time, then pay",
+   "text": "Choose the date, time and, for a test center, the location, then pay the registration fee.",
+   "link": {
+    "label": "Book on ETS",
+    "url": "https://ereg.ets.org/ereg/public/jump?_p=GRI"
+   }
+  },
+  {
+   "title": "Check your ID against your booking",
+   "text": "The name on your booking must match your ID exactly. The accepted IDs depend on where you test.",
+   "link": {
+    "label": "ID requirements",
+    "url": "https://www.ets.org/gre/test-takers/general-test/register/id-requirements.html"
+   }
+  },
+  {
+   "title": "Accommodations come first",
+   "text": "If you need accommodations, get them approved before you book.",
+   "link": {
+    "label": "Accommodations",
+    "url": "https://www.ets.org/gre/test-takers/general-test/register/disability-accommodations.html"
+   }
+  }
+ ],
+ "ready": [
+  "An ETS account",
+  "A payment card, or a fee reduction voucher",
+  "An accepted ID with the same name as your booking",
+  "For at home: a computer and room that meet the ETS requirements"
+ ],
+ "links": [
+  {
+   "label": "Fees and fee reductions",
+   "url": "https://www.ets.org/gre/test-takers/general-test/register/fees.html"
+  },
+  {
+   "label": "Test center test day",
+   "url": "https://www.ets.org/gre/test-takers/general-test/test-day/test-center-test-day.html"
+  }
+ ],
+ "source": {
+  "name": "ETS",
+  "url": "https://www.ets.org/gre/test-takers/general-test/register.html",
+  "checked_at": "2026-12-05"
+ }
+}

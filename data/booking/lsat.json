@@ -1,0 +1,93 @@
+{
+ "intro": "You register with LSAC first, then book your seat with Prometric when your scheduling window opens.",
+ "where": "Test center for most people. Remote testing only with an approved exception.",
+ "dateMode": "admin",
+ "deadlineLabel": "Registration deadline",
+ "primary": {
+  "label": "Register on LSAC",
+  "url": "https://www.lsac.org/lsat/register-lsat"
+ },
+ "book": {
+  "label": "Book your seat with Prometric",
+  "url": "https://proscheduler.prometric.com/"
+ },
+ "steps": [
+  {
+   "title": "Create your free LSAC account",
+   "text": "Your LSAC account (JD Services) is where you register, see your scheduling window and get your scores. LawHub uses the same login.",
+   "link": {
+    "label": "Sign in or create an account",
+    "url": "https://os.lsac.org/Logon/Access.aspx"
+   }
+  },
+  {
+   "title": "Register for a test and pay",
+   "text": "Pick an administration and register before its deadline. Scheduling windows go in registration order, so registering early gets you an earlier window.",
+   "link": {
+    "label": "Register for the LSAT",
+    "url": "https://www.lsac.org/lsat/register-lsat"
+   }
+  },
+  {
+   "title": "Wait for your scheduling window",
+   "text": "LSAC emails you when your window opens, and it also shows on your LSAT Status page.",
+   "link": {
+    "label": "Scheduling windows",
+    "url": "https://www.lsac.org/lsat-scheduling"
+   }
+  },
+  {
+   "title": "Book your day and time with Prometric",
+   "text": "Use the scheduling link on your LSAT Status page, or go to Prometric ProScheduler and enter your Eligibility Number and the first four letters of your last name. Pick a test center, date and time, then confirm.",
+   "link": {
+    "label": "Prometric ProScheduler",
+    "url": "https://proscheduler.prometric.com/"
+   }
+  },
+  {
+   "title": "Keep your confirmation",
+   "text": "Save the confirmation email. It can take a while to show in your LSAC account.",
+   "link": {
+    "label": "How LSAT scheduling works",
+    "url": "https://www.lsac.org/lsat/taking-lsat/how-schedule-your-lsat-testing-time"
+   }
+  },
+  {
+   "title": "Get ready for test day",
+   "text": "Arrive early with a physical government-issued photo ID, your Eligibility Number and your Prometric confirmation number.",
+   "link": {
+    "label": "Accepted ID",
+    "url": "https://www.lsac.org/lsat/taking-lsat/identification-accepted-lsat-admission"
+   }
+  }
+ ],
+ "ready": [
+  "An LSAC account",
+  "A payment card",
+  "A government-issued photo ID with the same name as your registration",
+  "Accommodation requests sent early, if you need them"
+ ],
+ "links": [
+  {
+   "label": "LSAT fees",
+   "url": "https://www.lsac.org/lsat/register-lsat/lsat-cas-fees"
+  },
+  {
+   "label": "Testing accommodations",
+   "url": "https://www.lsac.org/lsat/register-lsat/accommodations"
+  },
+  {
+   "label": "Remote testing exceptions",
+   "url": "https://www.lsac.org/lsat/about/lsat-remote-testing-distance-exceptions"
+  },
+  {
+   "label": "LSAT policies",
+   "url": "https://www.lsac.org/lsat/about/lsat-policies"
+  }
+ ],
+ "source": {
+  "name": "LSAC",
+  "url": "https://www.lsac.org/lsat/taking-lsat/how-schedule-your-lsat-testing-time",
+  "checked_at": "2026-12-05"
+ }
+}

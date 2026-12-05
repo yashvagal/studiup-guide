@@ -1,0 +1,80 @@
+{
+ "intro": "You apply to your nursing regulatory body, register with Pearson VUE, and book once you get your Authorization to Test.",
+ "where": "Pearson VUE test centers.",
+ "dateMode": "pick",
+ "primary": {
+  "label": "Start on NCLEX.com",
+  "url": "https://www.nclex.com/register.page"
+ },
+ "book": {
+  "label": "Book with Pearson VUE",
+  "url": "https://wsr.pearsonvue.com/testtaker/signin/SignInPage/NCLEXTESTING"
+ },
+ "steps": [
+  {
+   "title": "Apply to your nursing regulatory body",
+   "text": "Apply for licensure with the board in the state or province where you want your license. Ask for testing accommodations here, if you need them.",
+   "link": {
+    "label": "Find your board",
+    "url": "https://www.ncsbn.org/contact-bon.htm"
+   }
+  },
+  {
+   "title": "Register and pay with Pearson VUE",
+   "text": "Register online or by phone with the email address you check most. Pearson VUE emails you to confirm it got your registration.",
+   "link": {
+    "label": "Register with Pearson VUE",
+    "url": "https://wsr.pearsonvue.com/testtaker/signin/SignInPage/NCLEXTESTING"
+   }
+  },
+  {
+   "title": "Wait for your Authorization to Test",
+   "text": "Your board makes you eligible, then Pearson VUE emails your Authorization to Test (ATT). You need it to book."
+  },
+  {
+   "title": "Book your test with Pearson VUE",
+   "text": "Pick a test center, date and time. You must test within the dates on your ATT, and there are no extensions.",
+   "link": {
+    "label": "Scheduling",
+    "url": "https://www.nclex.com/scheduling.page"
+   }
+  },
+  {
+   "title": "Check your ID",
+   "text": "The name on your ID must match your registration exactly, or you have to register and pay again.",
+   "link": {
+    "label": "Acceptable ID",
+    "url": "https://www.nclex.com/acceptable-id.page"
+   }
+  },
+  {
+   "title": "Get your results",
+   "text": "Your official results come from your board."
+  }
+ ],
+ "ready": [
+  "Your application with your nursing regulatory body",
+  "A Pearson VUE account and a payment card",
+  "The email address you registered with (your ATT goes there)",
+  "A government ID with exactly the same name as your registration"
+ ],
+ "links": [
+  {
+   "label": "Fees and payment",
+   "url": "https://www.nclex.com/fees-payment.htm"
+  },
+  {
+   "label": "Testing locations",
+   "url": "https://www.nclex.com/testing-locations.page"
+  },
+  {
+   "label": "Registration options",
+   "url": "https://www.nclex.com/registration.htm"
+  }
+ ],
+ "source": {
+  "name": "NCSBN (NCLEX.com)",
+  "url": "https://www.nclex.com/register.page",
+  "checked_at": "2026-12-05"
+ }
+}
