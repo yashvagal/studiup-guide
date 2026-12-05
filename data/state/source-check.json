@@ -1,0 +1,16 @@
+{
+ "date": "2026-12-05",
+ "checked": 111,
+ "passed": 104,
+ "failed": [],
+ "unreachable": [
+  "data/facts/gre.json gre-fee: could not open the page (fetch failed)",
+  "data/facts/gre.json gre-reschedule: could not open the page (fetch failed)",
+  "data/facts/gre.json gre-total: could not open the page (fetch failed)",
+  "data/facts/gre.json gre-aw: could not open the page (fetch failed)",
+  "data/facts/gre.json gre-verbal: could not open the page (fetch failed)",
+  "data/facts/gre.json gre-quant: could not open the page (fetch failed)",
+  "data/facts/gre.json gre-order: could not open the page (fetch failed)"
+ ],
+ "updated": []
+}
