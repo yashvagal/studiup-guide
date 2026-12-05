@@ -16,6 +16,12 @@ export const qotdPool = (exam) => {
   return existsSync(p) ? JSON.parse(readFileSync(p, 'utf8')) : { items: [] };
 };
 
+export const booking = (exam) => {
+  const p = join(ROOT, `data/booking/${exam}.json`);
+  return existsSync(p) ? JSON.parse(readFileSync(p, 'utf8')) : null;
+};
+export const bookingDomains = () => readJson('config/booking-domains.json');
+
 export const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 // Today's date in Eastern Time as YYYY-MM-DD (the site's day turns over at midnight ET).
