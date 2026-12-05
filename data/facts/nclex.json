@@ -1,0 +1,79 @@
+{
+ "exam": "nclex",
+ "notes": {
+  "fees": "NCSBN: the date you register sets the fee, not the date you test. Your nursing regulatory body charges its own licensure fee."
+ },
+ "facts": [
+  {
+   "id": "nclex-fee",
+   "group": "fees",
+   "label": "Registration fee (U.S. licensure)",
+   "value": "$200",
+   "match": [
+    "$200"
+   ],
+   "source_url": "https://www.nclex.com/fees-payment.page",
+   "source_name": "NCSBN (nclex.com)",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "nclex-fee-2027",
+   "group": "fees",
+   "admin": "Fee change",
+   "kind": "deadline",
+   "label": "Registration fee from February 1, 2027",
+   "value": "$350",
+   "date": "2027-02-01",
+   "match": [
+    "Feb. 1, 2027",
+    "$350"
+   ],
+   "source_url": "https://www.nclex.com/fees-payment.page",
+   "source_name": "NCSBN (nclex.com)",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "nclex-fee-rule",
+   "group": "fees",
+   "label": "Which fee applies",
+   "value": "The registration date decides the fee, not the exam date",
+   "match": [
+    "The date of registration determines the fee, not the exam date"
+   ],
+   "source_url": "https://www.nclex.com/faqs.page",
+   "source_name": "NCSBN (nclex.com)",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "nclex-change-nrb",
+   "group": "fees",
+   "label": "Change nursing regulatory body after registering",
+   "value": "$50",
+   "match": [
+    "Change nursing regulatory body after registration fee",
+    "$50"
+   ],
+   "source_url": "https://www.nclex.com/fees-payment.page",
+   "source_name": "NCSBN (nclex.com)",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "nclex-change-type",
+   "group": "fees",
+   "label": "Change exam type (RN/PN) after registering",
+   "value": "$50",
+   "match": [
+    "Change exam type",
+    "$50"
+   ],
+   "source_url": "https://www.nclex.com/fees-payment.page",
+   "source_name": "NCSBN (nclex.com)",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  }
+ ]
+}

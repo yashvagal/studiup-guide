@@ -1,0 +1,109 @@
+{
+ "exam": "gre",
+ "notes": {
+  "fees": "ETS lists the fee under \"All other areas of the world\" (everywhere except China), effective August 1, 2026. In the United States, sales tax is added to the order.",
+  "format": "ETS: Analytical Writing is always first; Verbal and Quantitative sections can come in any order after it."
+ },
+ "facts": [
+  {
+   "id": "gre-fee",
+   "group": "fees",
+   "label": "Test fee",
+   "value": "$249",
+   "match": [
+    "All other areas of the world",
+    "$249",
+    "effective August 1, 2026"
+   ],
+   "source_url": "https://www.ets.org/gre/test-takers/general-test/register/fees.html",
+   "source_name": "ETS",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "gre-reschedule",
+   "group": "fees",
+   "label": "Rescheduling fee",
+   "value": "$55",
+   "match": [
+    "Rescheduling fee",
+    "$55"
+   ],
+   "source_url": "https://www.ets.org/gre/test-takers/general-test/register/fees.html",
+   "source_name": "ETS",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "gre-total",
+   "group": "format",
+   "label": "Total time",
+   "value": "About 1 hour and 58 minutes, five sections",
+   "match": [
+    "about 1 hour and 58 minutes",
+    "five sections"
+   ],
+   "source_url": "https://www.ets.org/gre/test-takers/general-test/prepare/test-structure.html",
+   "source_name": "ETS",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "gre-aw",
+   "group": "format",
+   "label": "Analytical Writing",
+   "value": "One \"Analyze an Issue\" task, 30 minutes",
+   "match": [
+    "Analyze an Issue",
+    "30 minutes"
+   ],
+   "source_url": "https://www.ets.org/gre/test-takers/general-test/prepare/test-structure.html",
+   "source_name": "ETS",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "gre-verbal",
+   "group": "format",
+   "label": "Verbal Reasoning",
+   "value": "Two sections: 12 questions in 18 minutes, then 15 questions in 23 minutes",
+   "match": [
+    "12 questions",
+    "15 questions",
+    "18 minutes",
+    "23 minutes"
+   ],
+   "source_url": "https://www.ets.org/gre/test-takers/general-test/prepare/test-structure.html",
+   "source_name": "ETS",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "gre-quant",
+   "group": "format",
+   "label": "Quantitative Reasoning",
+   "value": "Two sections: 12 questions in 21 minutes, then 15 questions in 26 minutes",
+   "match": [
+    "21 minutes",
+    "26 minutes"
+   ],
+   "source_url": "https://www.ets.org/gre/test-takers/general-test/prepare/test-structure.html",
+   "source_name": "ETS",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "gre-order",
+   "group": "format",
+   "label": "Section order",
+   "value": "Analytical Writing is always first",
+   "match": [
+    "The Analytical Writing section will always be first"
+   ],
+   "source_url": "https://www.ets.org/gre/test-takers/general-test/prepare/test-structure.html",
+   "source_name": "ETS",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  }
+ ]
+}

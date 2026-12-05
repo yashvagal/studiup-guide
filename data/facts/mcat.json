@@ -1,0 +1,1114 @@
+{
+ "exam": "mcat",
+ "notes": {
+  "dates": "From AAMC's 2027 U.S. testing calendar. The 10 Day Deadline is the last day to schedule, reschedule or cancel. Scheduling deadlines are 11:59 p.m. local test center time; scores are released by 5:00 p.m. ET. January 30 and May 14 are offered only at select U.S. test centers."
+ },
+ "facts": [
+  {
+   "id": "mcat-2027-01-15-test",
+   "group": "dates",
+   "admin": "January 15, 2027",
+   "kind": "test",
+   "label": "Test date",
+   "value": "January 15, 2027",
+   "date": "2027-01-15",
+   "match": [
+    "January 15"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-01-15-deadline",
+   "group": "dates",
+   "admin": "January 15, 2027",
+   "kind": "deadline",
+   "label": "Last day to schedule, reschedule or cancel (10 Day Deadline)",
+   "value": "January 5, 2027",
+   "date": "2027-01-05",
+   "match": [
+    "Jan. 5"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-01-15-scores",
+   "group": "dates",
+   "admin": "January 15, 2027",
+   "kind": "scores",
+   "label": "Score release",
+   "value": "February 16, 2027",
+   "date": "2027-02-16",
+   "match": [
+    "Feb. 16"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-01-16-test",
+   "group": "dates",
+   "admin": "January 16, 2027",
+   "kind": "test",
+   "label": "Test date",
+   "value": "January 16, 2027",
+   "date": "2027-01-16",
+   "match": [
+    "January 16"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-01-16-deadline",
+   "group": "dates",
+   "admin": "January 16, 2027",
+   "kind": "deadline",
+   "label": "Last day to schedule, reschedule or cancel (10 Day Deadline)",
+   "value": "January 6, 2027",
+   "date": "2027-01-06",
+   "match": [
+    "Jan. 6"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-01-16-scores",
+   "group": "dates",
+   "admin": "January 16, 2027",
+   "kind": "scores",
+   "label": "Score release",
+   "value": "February 16, 2027",
+   "date": "2027-02-16",
+   "match": [
+    "Feb. 16"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-01-21-test",
+   "group": "dates",
+   "admin": "January 21, 2027",
+   "kind": "test",
+   "label": "Test date",
+   "value": "January 21, 2027",
+   "date": "2027-01-21",
+   "match": [
+    "January 21"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-01-21-deadline",
+   "group": "dates",
+   "admin": "January 21, 2027",
+   "kind": "deadline",
+   "label": "Last day to schedule, reschedule or cancel (10 Day Deadline)",
+   "value": "January 11, 2027",
+   "date": "2027-01-11",
+   "match": [
+    "Jan. 11"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-01-21-scores",
+   "group": "dates",
+   "admin": "January 21, 2027",
+   "kind": "scores",
+   "label": "Score release",
+   "value": "February 23, 2027",
+   "date": "2027-02-23",
+   "match": [
+    "Feb. 23"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-01-29-test",
+   "group": "dates",
+   "admin": "January 29, 2027",
+   "kind": "test",
+   "label": "Test date",
+   "value": "January 29, 2027",
+   "date": "2027-01-29",
+   "match": [
+    "January 29"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-01-29-deadline",
+   "group": "dates",
+   "admin": "January 29, 2027",
+   "kind": "deadline",
+   "label": "Last day to schedule, reschedule or cancel (10 Day Deadline)",
+   "value": "January 19, 2027",
+   "date": "2027-01-19",
+   "match": [
+    "Jan. 19"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-01-29-scores",
+   "group": "dates",
+   "admin": "January 29, 2027",
+   "kind": "scores",
+   "label": "Score release",
+   "value": "March 2, 2027",
+   "date": "2027-03-02",
+   "match": [
+    "March 2"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-01-30-test",
+   "group": "dates",
+   "admin": "January 30, 2027",
+   "kind": "test",
+   "label": "Test date",
+   "value": "January 30, 2027",
+   "date": "2027-01-30",
+   "match": [
+    "January 30"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified",
+   "note": "Select U.S. test centers only"
+  },
+  {
+   "id": "mcat-2027-01-30-deadline",
+   "group": "dates",
+   "admin": "January 30, 2027",
+   "kind": "deadline",
+   "label": "Last day to schedule, reschedule or cancel (10 Day Deadline)",
+   "value": "January 20, 2027",
+   "date": "2027-01-20",
+   "match": [
+    "Jan. 20"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-01-30-scores",
+   "group": "dates",
+   "admin": "January 30, 2027",
+   "kind": "scores",
+   "label": "Score release",
+   "value": "March 2, 2027",
+   "date": "2027-03-02",
+   "match": [
+    "March 2"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-02-12-test",
+   "group": "dates",
+   "admin": "February 12, 2027",
+   "kind": "test",
+   "label": "Test date",
+   "value": "February 12, 2027",
+   "date": "2027-02-12",
+   "match": [
+    "February 12"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-02-12-deadline",
+   "group": "dates",
+   "admin": "February 12, 2027",
+   "kind": "deadline",
+   "label": "Last day to schedule, reschedule or cancel (10 Day Deadline)",
+   "value": "February 2, 2027",
+   "date": "2027-02-02",
+   "match": [
+    "Feb. 2"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-02-12-scores",
+   "group": "dates",
+   "admin": "February 12, 2027",
+   "kind": "scores",
+   "label": "Score release",
+   "value": "March 16, 2027",
+   "date": "2027-03-16",
+   "match": [
+    "March 16"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-03-06-test",
+   "group": "dates",
+   "admin": "March 6, 2027",
+   "kind": "test",
+   "label": "Test date",
+   "value": "March 6, 2027",
+   "date": "2027-03-06",
+   "match": [
+    "March 6"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-03-06-deadline",
+   "group": "dates",
+   "admin": "March 6, 2027",
+   "kind": "deadline",
+   "label": "Last day to schedule, reschedule or cancel (10 Day Deadline)",
+   "value": "February 24, 2027",
+   "date": "2027-02-24",
+   "match": [
+    "Feb. 24"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-03-06-scores",
+   "group": "dates",
+   "admin": "March 6, 2027",
+   "kind": "scores",
+   "label": "Score release",
+   "value": "April 6, 2027",
+   "date": "2027-04-06",
+   "match": [
+    "April 6"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-03-19-test",
+   "group": "dates",
+   "admin": "March 19, 2027",
+   "kind": "test",
+   "label": "Test date",
+   "value": "March 19, 2027",
+   "date": "2027-03-19",
+   "match": [
+    "March 19"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-03-19-deadline",
+   "group": "dates",
+   "admin": "March 19, 2027",
+   "kind": "deadline",
+   "label": "Last day to schedule, reschedule or cancel (10 Day Deadline)",
+   "value": "March 9, 2027",
+   "date": "2027-03-09",
+   "match": [
+    "March 9"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-03-19-scores",
+   "group": "dates",
+   "admin": "March 19, 2027",
+   "kind": "scores",
+   "label": "Score release",
+   "value": "April 20, 2027",
+   "date": "2027-04-20",
+   "match": [
+    "April 20"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-04-09-test",
+   "group": "dates",
+   "admin": "April 9, 2027",
+   "kind": "test",
+   "label": "Test date",
+   "value": "April 9, 2027",
+   "date": "2027-04-09",
+   "match": [
+    "April 9"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-04-09-deadline",
+   "group": "dates",
+   "admin": "April 9, 2027",
+   "kind": "deadline",
+   "label": "Last day to schedule, reschedule or cancel (10 Day Deadline)",
+   "value": "March 30, 2027",
+   "date": "2027-03-30",
+   "match": [
+    "March 30"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-04-09-scores",
+   "group": "dates",
+   "admin": "April 9, 2027",
+   "kind": "scores",
+   "label": "Score release",
+   "value": "May 11, 2027",
+   "date": "2027-05-11",
+   "match": [
+    "May 11"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-04-10-test",
+   "group": "dates",
+   "admin": "April 10, 2027",
+   "kind": "test",
+   "label": "Test date",
+   "value": "April 10, 2027",
+   "date": "2027-04-10",
+   "match": [
+    "April 10"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-04-10-deadline",
+   "group": "dates",
+   "admin": "April 10, 2027",
+   "kind": "deadline",
+   "label": "Last day to schedule, reschedule or cancel (10 Day Deadline)",
+   "value": "March 31, 2027",
+   "date": "2027-03-31",
+   "match": [
+    "March 31"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-04-10-scores",
+   "group": "dates",
+   "admin": "April 10, 2027",
+   "kind": "scores",
+   "label": "Score release",
+   "value": "May 11, 2027",
+   "date": "2027-05-11",
+   "match": [
+    "May 11"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-04-16-test",
+   "group": "dates",
+   "admin": "April 16, 2027",
+   "kind": "test",
+   "label": "Test date",
+   "value": "April 16, 2027",
+   "date": "2027-04-16",
+   "match": [
+    "April 16"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-04-16-deadline",
+   "group": "dates",
+   "admin": "April 16, 2027",
+   "kind": "deadline",
+   "label": "Last day to schedule, reschedule or cancel (10 Day Deadline)",
+   "value": "April 6, 2027",
+   "date": "2027-04-06",
+   "match": [
+    "April 6"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-04-16-scores",
+   "group": "dates",
+   "admin": "April 16, 2027",
+   "kind": "scores",
+   "label": "Score release",
+   "value": "May 18, 2027",
+   "date": "2027-05-18",
+   "match": [
+    "May 18"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-04-17-test",
+   "group": "dates",
+   "admin": "April 17, 2027",
+   "kind": "test",
+   "label": "Test date",
+   "value": "April 17, 2027",
+   "date": "2027-04-17",
+   "match": [
+    "April 17"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-04-17-deadline",
+   "group": "dates",
+   "admin": "April 17, 2027",
+   "kind": "deadline",
+   "label": "Last day to schedule, reschedule or cancel (10 Day Deadline)",
+   "value": "April 7, 2027",
+   "date": "2027-04-07",
+   "match": [
+    "April 7"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-04-17-scores",
+   "group": "dates",
+   "admin": "April 17, 2027",
+   "kind": "scores",
+   "label": "Score release",
+   "value": "May 18, 2027",
+   "date": "2027-05-18",
+   "match": [
+    "May 18"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-05-01-test",
+   "group": "dates",
+   "admin": "May 1, 2027",
+   "kind": "test",
+   "label": "Test date",
+   "value": "May 1, 2027",
+   "date": "2027-05-01",
+   "match": [
+    "May 1"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-05-01-deadline",
+   "group": "dates",
+   "admin": "May 1, 2027",
+   "kind": "deadline",
+   "label": "Last day to schedule, reschedule or cancel (10 Day Deadline)",
+   "value": "April 21, 2027",
+   "date": "2027-04-21",
+   "match": [
+    "April 21"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-05-01-scores",
+   "group": "dates",
+   "admin": "May 1, 2027",
+   "kind": "scores",
+   "label": "Score release",
+   "value": "June 2, 2027",
+   "date": "2027-06-02",
+   "match": [
+    "June 2"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-05-07-test",
+   "group": "dates",
+   "admin": "May 7, 2027",
+   "kind": "test",
+   "label": "Test date",
+   "value": "May 7, 2027",
+   "date": "2027-05-07",
+   "match": [
+    "May 7"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-05-07-deadline",
+   "group": "dates",
+   "admin": "May 7, 2027",
+   "kind": "deadline",
+   "label": "Last day to schedule, reschedule or cancel (10 Day Deadline)",
+   "value": "April 27, 2027",
+   "date": "2027-04-27",
+   "match": [
+    "April 27"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-05-07-scores",
+   "group": "dates",
+   "admin": "May 7, 2027",
+   "kind": "scores",
+   "label": "Score release",
+   "value": "June 8, 2027",
+   "date": "2027-06-08",
+   "match": [
+    "June 8"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-05-08-test",
+   "group": "dates",
+   "admin": "May 8, 2027",
+   "kind": "test",
+   "label": "Test date",
+   "value": "May 8, 2027",
+   "date": "2027-05-08",
+   "match": [
+    "May 8"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-05-08-deadline",
+   "group": "dates",
+   "admin": "May 8, 2027",
+   "kind": "deadline",
+   "label": "Last day to schedule, reschedule or cancel (10 Day Deadline)",
+   "value": "April 28, 2027",
+   "date": "2027-04-28",
+   "match": [
+    "April 28"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-05-08-scores",
+   "group": "dates",
+   "admin": "May 8, 2027",
+   "kind": "scores",
+   "label": "Score release",
+   "value": "June 8, 2027",
+   "date": "2027-06-08",
+   "match": [
+    "June 8"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-05-13-test",
+   "group": "dates",
+   "admin": "May 13, 2027",
+   "kind": "test",
+   "label": "Test date",
+   "value": "May 13, 2027",
+   "date": "2027-05-13",
+   "match": [
+    "May 13"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-05-13-deadline",
+   "group": "dates",
+   "admin": "May 13, 2027",
+   "kind": "deadline",
+   "label": "Last day to schedule, reschedule or cancel (10 Day Deadline)",
+   "value": "May 3, 2027",
+   "date": "2027-05-03",
+   "match": [
+    "May 3"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-05-13-scores",
+   "group": "dates",
+   "admin": "May 13, 2027",
+   "kind": "scores",
+   "label": "Score release",
+   "value": "June 15, 2027",
+   "date": "2027-06-15",
+   "match": [
+    "June 15"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-05-14-test",
+   "group": "dates",
+   "admin": "May 14, 2027",
+   "kind": "test",
+   "label": "Test date",
+   "value": "May 14, 2027",
+   "date": "2027-05-14",
+   "match": [
+    "May 14"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified",
+   "note": "Select U.S. test centers only"
+  },
+  {
+   "id": "mcat-2027-05-14-deadline",
+   "group": "dates",
+   "admin": "May 14, 2027",
+   "kind": "deadline",
+   "label": "Last day to schedule, reschedule or cancel (10 Day Deadline)",
+   "value": "May 4, 2027",
+   "date": "2027-05-04",
+   "match": [
+    "May 4"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-05-14-scores",
+   "group": "dates",
+   "admin": "May 14, 2027",
+   "kind": "scores",
+   "label": "Score release",
+   "value": "June 15, 2027",
+   "date": "2027-06-15",
+   "match": [
+    "June 15"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-05-21-test",
+   "group": "dates",
+   "admin": "May 21, 2027",
+   "kind": "test",
+   "label": "Test date",
+   "value": "May 21, 2027",
+   "date": "2027-05-21",
+   "match": [
+    "May 21"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-05-21-deadline",
+   "group": "dates",
+   "admin": "May 21, 2027",
+   "kind": "deadline",
+   "label": "Last day to schedule, reschedule or cancel (10 Day Deadline)",
+   "value": "May 11, 2027",
+   "date": "2027-05-11",
+   "match": [
+    "May 11"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-05-21-scores",
+   "group": "dates",
+   "admin": "May 21, 2027",
+   "kind": "scores",
+   "label": "Score release",
+   "value": "June 23, 2027",
+   "date": "2027-06-23",
+   "match": [
+    "June 23"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-05-29-test",
+   "group": "dates",
+   "admin": "May 29, 2027",
+   "kind": "test",
+   "label": "Test date",
+   "value": "May 29, 2027",
+   "date": "2027-05-29",
+   "match": [
+    "May 29"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-05-29-deadline",
+   "group": "dates",
+   "admin": "May 29, 2027",
+   "kind": "deadline",
+   "label": "Last day to schedule, reschedule or cancel (10 Day Deadline)",
+   "value": "May 19, 2027",
+   "date": "2027-05-19",
+   "match": [
+    "May 19"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-05-29-scores",
+   "group": "dates",
+   "admin": "May 29, 2027",
+   "kind": "scores",
+   "label": "Score release",
+   "value": "June 29, 2027",
+   "date": "2027-06-29",
+   "match": [
+    "June 29"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-06-11-test",
+   "group": "dates",
+   "admin": "June 11, 2027",
+   "kind": "test",
+   "label": "Test date",
+   "value": "June 11, 2027",
+   "date": "2027-06-11",
+   "match": [
+    "June 11"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-06-11-deadline",
+   "group": "dates",
+   "admin": "June 11, 2027",
+   "kind": "deadline",
+   "label": "Last day to schedule, reschedule or cancel (10 Day Deadline)",
+   "value": "June 1, 2027",
+   "date": "2027-06-01",
+   "match": [
+    "June 1"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-06-11-scores",
+   "group": "dates",
+   "admin": "June 11, 2027",
+   "kind": "scores",
+   "label": "Score release",
+   "value": "July 13, 2027",
+   "date": "2027-07-13",
+   "match": [
+    "July 13"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-06-12-test",
+   "group": "dates",
+   "admin": "June 12, 2027",
+   "kind": "test",
+   "label": "Test date",
+   "value": "June 12, 2027",
+   "date": "2027-06-12",
+   "match": [
+    "June 12"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-06-12-deadline",
+   "group": "dates",
+   "admin": "June 12, 2027",
+   "kind": "deadline",
+   "label": "Last day to schedule, reschedule or cancel (10 Day Deadline)",
+   "value": "June 2, 2027",
+   "date": "2027-06-02",
+   "match": [
+    "June 2"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-06-12-scores",
+   "group": "dates",
+   "admin": "June 12, 2027",
+   "kind": "scores",
+   "label": "Score release",
+   "value": "July 13, 2027",
+   "date": "2027-07-13",
+   "match": [
+    "July 13"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-06-25-test",
+   "group": "dates",
+   "admin": "June 25, 2027",
+   "kind": "test",
+   "label": "Test date",
+   "value": "June 25, 2027",
+   "date": "2027-06-25",
+   "match": [
+    "June 25"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-06-25-deadline",
+   "group": "dates",
+   "admin": "June 25, 2027",
+   "kind": "deadline",
+   "label": "Last day to schedule, reschedule or cancel (10 Day Deadline)",
+   "value": "June 15, 2027",
+   "date": "2027-06-15",
+   "match": [
+    "June 15"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-06-25-scores",
+   "group": "dates",
+   "admin": "June 25, 2027",
+   "kind": "scores",
+   "label": "Score release",
+   "value": "July 27, 2027",
+   "date": "2027-07-27",
+   "match": [
+    "July 27"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-06-26-test",
+   "group": "dates",
+   "admin": "June 26, 2027",
+   "kind": "test",
+   "label": "Test date",
+   "value": "June 26, 2027",
+   "date": "2027-06-26",
+   "match": [
+    "June 26"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-06-26-deadline",
+   "group": "dates",
+   "admin": "June 26, 2027",
+   "kind": "deadline",
+   "label": "Last day to schedule, reschedule or cancel (10 Day Deadline)",
+   "value": "June 16, 2027",
+   "date": "2027-06-16",
+   "match": [
+    "June 16"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-2027-06-26-scores",
+   "group": "dates",
+   "admin": "June 26, 2027",
+   "kind": "scores",
+   "label": "Score release",
+   "value": "July 27, 2027",
+   "date": "2027-07-27",
+   "match": [
+    "July 27"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  }
+ ]
+}

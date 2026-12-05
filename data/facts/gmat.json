@@ -1,0 +1,91 @@
+{
+ "exam": "gmat",
+ "notes": {
+  "format": "GMAC: you choose the order of the three sections, and you can take the optional break after the first or second section."
+ },
+ "facts": [
+  {
+   "id": "gmat-total",
+   "group": "format",
+   "label": "Total time",
+   "value": "2 hours 15 minutes, 64 questions",
+   "match": [
+    "2 hours and 15 minutes",
+    "64 questions"
+   ],
+   "source_url": "https://www.mba.com/exams/gmat-exam/about/exam-structure",
+   "source_name": "GMAC (mba.com)",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "gmat-quant",
+   "group": "format",
+   "label": "Quantitative Reasoning",
+   "value": "21 questions, 45 minutes",
+   "match": [
+    "Quantitative Reasoning",
+    "21 questions, 45 minutes"
+   ],
+   "source_url": "https://www.mba.com/exams/gmat-exam/about/exam-structure",
+   "source_name": "GMAC (mba.com)",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "gmat-verbal",
+   "group": "format",
+   "label": "Verbal Reasoning",
+   "value": "23 questions, 45 minutes",
+   "match": [
+    "Verbal Reasoning",
+    "23 questions, 45 minutes"
+   ],
+   "source_url": "https://www.mba.com/exams/gmat-exam/about/exam-structure",
+   "source_name": "GMAC (mba.com)",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "gmat-di",
+   "group": "format",
+   "label": "Data Insights",
+   "value": "20 questions, 45 minutes",
+   "match": [
+    "Data Insights",
+    "20 questions, 45 minutes"
+   ],
+   "source_url": "https://www.mba.com/exams/gmat-exam/about/exam-structure",
+   "source_name": "GMAC (mba.com)",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "gmat-break",
+   "group": "format",
+   "label": "Break",
+   "value": "One optional 10-minute break",
+   "match": [
+    "optional 10-minute break"
+   ],
+   "source_url": "https://www.mba.com/exams/gmat-exam/about/exam-structure",
+   "source_name": "GMAC (mba.com)",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "gmat-scale",
+   "group": "scores",
+   "label": "Score range",
+   "value": "205 to 805",
+   "match": [
+    "maximum score of 805",
+    "minimum score of 205"
+   ],
+   "source_url": "https://www.mba.com/exams-and-exam-prep/gmat-exam/everything-you-need-to-know-about-gmat",
+   "source_name": "GMAC (mba.com)",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  }
+ ]
+}

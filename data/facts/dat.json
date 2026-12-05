@@ -1,0 +1,118 @@
+{
+ "exam": "dat",
+ "notes": {
+  "format": "ADA: the total administration time includes an optional tutorial, an optional scheduled break after the first two sections and an optional post-test survey.",
+  "scores": "ADA: candidates must submit a new application and fee for each attempt."
+ },
+ "facts": [
+  {
+   "id": "dat-fee",
+   "group": "fees",
+   "label": "Examination fee (2026)",
+   "value": "$580",
+   "match": [
+    "$580",
+    "Examination Fee"
+   ],
+   "source_url": "https://www.ada.org/-/media/project/ada-organization/ada/ada-org/files/education/dat_candidate_guide.pdf",
+   "source_name": "ADA (DAT 2026 Candidate Guide)",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "dat-sns",
+   "group": "format",
+   "label": "Survey of the Natural Sciences",
+   "value": "100 items, 90 minutes (biology, general chemistry, organic chemistry)",
+   "match": [
+    "100 items",
+    "90 minutes"
+   ],
+   "source_url": "https://www.ada.org/-/media/project/ada-organization/ada/ada-org/files/education/dat_candidate_guide.pdf",
+   "source_name": "ADA (DAT 2026 Candidate Guide)",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "dat-pat",
+   "group": "format",
+   "label": "Perceptual Ability",
+   "value": "90 items, 60 minutes (six subtests)",
+   "match": [
+    "90 items",
+    "60 minutes"
+   ],
+   "source_url": "https://www.ada.org/-/media/project/ada-organization/ada/ada-org/files/education/dat_candidate_guide.pdf",
+   "source_name": "ADA (DAT 2026 Candidate Guide)",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "dat-rc",
+   "group": "format",
+   "label": "Reading Comprehension",
+   "value": "50 items, 60 minutes (three passages)",
+   "match": [
+    "50 items"
+   ],
+   "source_url": "https://www.ada.org/-/media/project/ada-organization/ada/ada-org/files/education/dat_candidate_guide.pdf",
+   "source_name": "ADA (DAT 2026 Candidate Guide)",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "dat-qr",
+   "group": "format",
+   "label": "Quantitative Reasoning",
+   "value": "40 items, 45 minutes",
+   "match": [
+    "40 items",
+    "45 minutes"
+   ],
+   "source_url": "https://www.ada.org/-/media/project/ada-organization/ada/ada-org/files/education/dat_candidate_guide.pdf",
+   "source_name": "ADA (DAT 2026 Candidate Guide)",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "dat-total",
+   "group": "format",
+   "label": "Total administration time",
+   "value": "5 hours 15 minutes",
+   "match": [
+    "five hours and 15 minutes"
+   ],
+   "source_url": "https://www.ada.org/-/media/project/ada-organization/ada/ada-org/files/education/dat_candidate_guide.pdf",
+   "source_name": "ADA (DAT 2026 Candidate Guide)",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "dat-scale",
+   "group": "scores",
+   "label": "Score range",
+   "value": "200 to 600, in 10-point steps",
+   "match": [
+    "200 to 600"
+   ],
+   "source_url": "https://www.ada.org/-/media/project/ada-organization/ada/ada-org/files/education/dat_candidate_guide.pdf",
+   "source_name": "ADA (DAT 2026 Candidate Guide)",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "dat-retest",
+   "group": "scores",
+   "label": "Retesting",
+   "value": "Wait 60 days between attempts; at most four attempts in any 12 months",
+   "match": [
+    "wait 60 days between testing attempts",
+    "maximum of four"
+   ],
+   "source_url": "https://www.ada.org/-/media/project/ada-organization/ada/ada-org/files/education/dat_candidate_guide.pdf",
+   "source_name": "ADA (DAT 2026 Candidate Guide)",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  }
+ ]
+}

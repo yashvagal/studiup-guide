@@ -1,0 +1,209 @@
+{
+ "exam": "lsat",
+ "notes": {
+  "dates": "LSAC lists all dates in Eastern Time and says they are subject to change. Registration deadlines are by 11:59 p.m. ET."
+ },
+ "facts": [
+  {
+   "id": "lsat-2027-01-test",
+   "group": "dates",
+   "admin": "January 2027",
+   "kind": "test",
+   "label": "Test dates",
+   "value": "January 13-16, 2027",
+   "date": "2027-01-13",
+   "match": [
+    "1/13/2027",
+    "1/14/2027",
+    "1/15/2027",
+    "1/16/2027"
+   ],
+   "source_url": "https://www.lsac.org/LSATdates",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-2027-01-deadline",
+   "group": "dates",
+   "admin": "January 2027",
+   "kind": "deadline",
+   "label": "Registration deadline",
+   "value": "December 1, 2026",
+   "date": "2026-12-01",
+   "match": [
+    "12/1/2026"
+   ],
+   "source_url": "https://www.lsac.org/LSATdates",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-2027-01-scores",
+   "group": "dates",
+   "admin": "January 2027",
+   "kind": "scores",
+   "label": "Score release",
+   "value": "February 3, 2027",
+   "date": "2027-02-03",
+   "match": [
+    "2/3/2027"
+   ],
+   "source_url": "https://www.lsac.org/LSATdates",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-2027-02-test",
+   "group": "dates",
+   "admin": "February 2027",
+   "kind": "test",
+   "label": "Test dates",
+   "value": "February 12-13, 2027",
+   "date": "2027-02-12",
+   "match": [
+    "2/12/2027",
+    "2/13/2027"
+   ],
+   "source_url": "https://www.lsac.org/LSATdates",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-2027-02-deadline",
+   "group": "dates",
+   "admin": "February 2027",
+   "kind": "deadline",
+   "label": "Registration deadline",
+   "value": "December 29, 2026",
+   "date": "2026-12-29",
+   "match": [
+    "12/29/2026"
+   ],
+   "source_url": "https://www.lsac.org/LSATdates",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-2027-02-scores",
+   "group": "dates",
+   "admin": "February 2027",
+   "kind": "scores",
+   "label": "Score release",
+   "value": "March 3, 2027",
+   "date": "2027-03-03",
+   "match": [
+    "3/3/2027"
+   ],
+   "source_url": "https://www.lsac.org/LSATdates",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-2027-04-test",
+   "group": "dates",
+   "admin": "April 2027",
+   "kind": "test",
+   "label": "Test dates",
+   "value": "April 8-10, 2027",
+   "date": "2027-04-08",
+   "match": [
+    "4/8/2027",
+    "4/9/2027",
+    "4/10/2027"
+   ],
+   "source_url": "https://www.lsac.org/LSATdates",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-2027-04-deadline",
+   "group": "dates",
+   "admin": "April 2027",
+   "kind": "deadline",
+   "label": "Registration deadline",
+   "value": "February 25, 2027",
+   "date": "2027-02-25",
+   "match": [
+    "2/25/2027"
+   ],
+   "source_url": "https://www.lsac.org/LSATdates",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-2027-04-scores",
+   "group": "dates",
+   "admin": "April 2027",
+   "kind": "scores",
+   "label": "Score release",
+   "value": "April 28, 2027",
+   "date": "2027-04-28",
+   "match": [
+    "4/28/2027"
+   ],
+   "source_url": "https://www.lsac.org/LSATdates",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-2027-06-test",
+   "group": "dates",
+   "admin": "June 2027",
+   "kind": "test",
+   "label": "Test dates",
+   "value": "June 9-12, 2027",
+   "date": "2027-06-09",
+   "match": [
+    "6/9/2027",
+    "6/10/2027",
+    "6/11/2027",
+    "6/12/2027"
+   ],
+   "source_url": "https://www.lsac.org/LSATdates",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-2027-06-deadline",
+   "group": "dates",
+   "admin": "June 2027",
+   "kind": "deadline",
+   "label": "Registration deadline",
+   "value": "April 29, 2027",
+   "date": "2027-04-29",
+   "match": [
+    "4/29/2027"
+   ],
+   "source_url": "https://www.lsac.org/LSATdates",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-2027-06-scores",
+   "group": "dates",
+   "admin": "June 2027",
+   "kind": "scores",
+   "label": "Score release",
+   "value": "June 30, 2027",
+   "date": "2027-06-30",
+   "match": [
+    "6/30/2027"
+   ],
+   "source_url": "https://www.lsac.org/LSATdates",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  }
+ ]
+}
