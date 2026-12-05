@@ -4,7 +4,14 @@
   "siteUrl": "https://guide.studiup.app",
   "previewUrl": "https://studiup-guide.pages.dev",
   "publishingPaused": false,
-  "approvedKinds": [],
+  "approvedKinds": [
+    "home",
+    "hub",
+    "guide",
+    "news",
+    "qotd",
+    "about"
+  ],
   "kinds": {
     "home": "Home page",
     "hub": "Exam hub",
@@ -13,7 +20,11 @@
     "qotd": "Question of the day",
     "about": "Editorial policy"
   },
-  "limits": { "newsPerExamPerDay": 2, "quotesPerPage": 1, "quoteMaxWords": 14 },
+  "limits": {
+    "newsPerExamPerDay": 2,
+    "quotesPerPage": 1,
+    "quoteMaxWords": 14
+  },
   "factMaxAgeDays": 30,
   "qotdStart": "2026-12-05"
 }
