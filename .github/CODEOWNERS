@@ -1,0 +1,6 @@
+# Changes to these need Yash. Agents never edit them.
+/config/        @yashvagal
+/functions/     @yashvagal
+/.github/       @yashvagal
+/build/         @yashvagal
+/checks/        @yashvagal
