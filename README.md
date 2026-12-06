@@ -34,3 +34,7 @@ A self-running exam news site for the LSAT, MCAT, GRE, GMAT, NCLEX and DAT. Fron
 
 ## Live (since Dec 5, 2026)
 `live: true` in `config/site.json`; custom domain `guide.studiup.app` (proxied CNAME in the studiup.app Cloudflare zone). `studiup-guide.pages.dev` redirects to it, and branch previews (`<branch>.studiup-guide.pages.dev`) send `X-Robots-Tag: noindex`. Setting `live: false` brings back noindex, the preview bar and a robots.txt that blocks crawlers.
+
+## Map for agents
+
+Before changing a table, a page, a schedule, a webhook or a deploy setting, open [map/AGENTS.md](map/AGENTS.md): what each piece is, what a change hits, and what outside services point in.
