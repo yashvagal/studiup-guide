@@ -10,7 +10,8 @@
     "guide",
     "news",
     "qotd",
-    "about"
+    "about",
+    "book"
   ],
   "kinds": {
     "home": "Home page",
