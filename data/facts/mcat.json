@@ -1,7 +1,8 @@
 {
  "exam": "mcat",
  "notes": {
-  "dates": "From AAMC's 2027 U.S. testing calendar. The 10 Day Deadline is the last day to schedule, reschedule or cancel. Scheduling deadlines are 11:59 p.m. local test center time; scores are released by 5:00 p.m. ET. January 30 and May 14 are offered only at select U.S. test centers."
+  "dates": "From AAMC's 2027 U.S. testing calendar. The 10 Day Deadline is the last day to schedule, reschedule or cancel. Scheduling deadlines are 11:59 p.m. local test center time; scores are released by 5:00 p.m. ET. January 30 and May 14 are offered only at select U.S. test centers.",
+  "fees": "AAMC fees for 2027 test dates (standard rates; Fee Assistance has its own lower change fees). No changes are allowed less than 10 days before the exam."
  },
  "facts": [
   {
@@ -1106,6 +1107,89 @@
     "July 27"
    ],
    "source_url": "https://students-residents.aamc.org/register-mcat-exam/us-mcat-calendar-scheduling-deadlines-and-score-release-dates-0",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-fee",
+   "group": "fees",
+   "label": "Standard registration",
+   "value": "$360",
+   "match": [
+    "Standard Registration",
+    "$360"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/mcat-scheduling-fees",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-fee-fap",
+   "group": "fees",
+   "label": "Registration with Fee Assistance",
+   "value": "$145",
+   "match": [
+    "Fee Assistance Program Registration",
+    "$145"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/mcat-scheduling-fees",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-intl",
+   "group": "fees",
+   "label": "International fee (added to registration)",
+   "value": "$130",
+   "match": [
+    "will be charged a $130 International fee"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/mcat-scheduling-fees",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-change-60",
+   "group": "fees",
+   "label": "Reschedule 60 or more days before",
+   "value": "$55",
+   "match": [
+    "60 or more days before exam",
+    "$55"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/mcat-scheduling-fees",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-change-30",
+   "group": "fees",
+   "label": "Reschedule 30-59 days before",
+   "value": "$110",
+   "match": [
+    "30-59 days before exam",
+    "$110"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/mcat-scheduling-fees",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-change-10",
+   "group": "fees",
+   "label": "Reschedule 10-29 days before",
+   "value": "$210",
+   "match": [
+    "10-29 days before exam",
+    "$210"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/mcat-scheduling-fees",
    "source_name": "AAMC",
    "checked_at": "2026-12-05",
    "status": "verified"

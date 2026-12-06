@@ -1,7 +1,9 @@
 {
  "exam": "lsat",
  "notes": {
-  "dates": "LSAC lists all dates in Eastern Time and says they are subject to change. Registration deadlines are by 11:59 p.m. ET."
+  "dates": "LSAC lists all dates in Eastern Time and says they are subject to change. Registration deadlines are by 11:59 p.m. ET.",
+  "fees": "LSAC lists these fees for the August 2026-June 2027 testing year, in U.S. dollars.",
+  "format": "LSAC says the LSAT will look a little different starting with the August 2027 administration. This is the format until then."
  },
  "facts": [
   {
@@ -201,6 +203,91 @@
     "6/30/2027"
    ],
    "source_url": "https://www.lsac.org/LSATdates",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-fee",
+   "group": "fees",
+   "label": "LSAT registration (includes Argumentative Writing)",
+   "value": "$253",
+   "match": [
+    "For the August 2026-June 2027 testing year",
+    "LSAT registration costs $253"
+   ],
+   "source_url": "https://www.lsac.org/lsat/register-lsat/lsat-cas-fees",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-cas",
+   "group": "fees",
+   "label": "Credential Assembly Service (CAS)",
+   "value": "$219",
+   "match": [
+    "Credential Assembly Service (CAS)",
+    "$219"
+   ],
+   "source_url": "https://www.lsac.org/lsat/register-lsat/lsat-cas-fees",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-report",
+   "group": "fees",
+   "label": "CAS law school report (each)",
+   "value": "$45",
+   "match": [
+    "CAS Law School Report",
+    "$45"
+   ],
+   "source_url": "https://www.lsac.org/lsat/register-lsat/lsat-cas-fees",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-mc",
+   "group": "format",
+   "label": "Multiple-choice sections",
+   "value": "Four 35-minute sections: two Logical Reasoning, one Reading Comprehension and one unscored variable section",
+   "match": [
+    "four 35-minute multiple-choice sections",
+    "one unscored variable section",
+    "two sections of Logical Reasoning"
+   ],
+   "source_url": "https://www.lsac.org/lsat/register-lsat/accommodations/specifications-lsat-and-lsat-argumentative-writing",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-break",
+   "group": "format",
+   "label": "Break",
+   "value": "10 minutes, between the second and third sections",
+   "match": [
+    "a 10-minute intermission"
+   ],
+   "source_url": "https://www.lsac.org/lsat/register-lsat/accommodations/specifications-lsat-and-lsat-argumentative-writing",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-aw",
+   "group": "format",
+   "label": "LSAT Argumentative Writing",
+   "value": "Unscored, about 50 minutes: 15 minutes to plan, then 35 minutes to write",
+   "match": [
+    "is an unscored section of the LSAT",
+    "a total of 50 minutes",
+    "15 minutes for prewriting analysis"
+   ],
+   "source_url": "https://www.lsac.org/lsat/about/lsat-argumentative-writing",
    "source_name": "LSAC",
    "checked_at": "2026-12-05",
    "status": "verified"

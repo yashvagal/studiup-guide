@@ -1,7 +1,8 @@
 {
  "exam": "nclex",
  "notes": {
-  "fees": "NCSBN: the date you register sets the fee, not the date you test. Your nursing regulatory body charges its own licensure fee."
+  "fees": "NCSBN: the date you register sets the fee, not the date you test. Your nursing regulatory body charges its own licensure fee.",
+  "format": "From the NCLEX test plans in effect April 2026 through March 2029."
  },
  "facts": [
   {
@@ -72,6 +73,89 @@
    ],
    "source_url": "https://www.nclex.com/fees-payment.page",
    "source_name": "NCSBN (nclex.com)",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "nclex-rn-length",
+   "group": "format",
+   "label": "NCLEX-RN length",
+   "value": "85-150 items",
+   "match": [
+    "minimum of 85 items",
+    "150"
+   ],
+   "source_url": "https://www.nclex.com/files/2026_rn_test-plan.pdf",
+   "source_name": "NCSBN (2026 RN test plan)",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "nclex-rn-time",
+   "group": "format",
+   "label": "NCLEX-RN time limit",
+   "value": "5 hours, including all breaks",
+   "match": [
+    "five-hour limit",
+    "includes all breaks"
+   ],
+   "source_url": "https://www.nclex.com/files/2026_rn_test-plan.pdf",
+   "source_name": "NCSBN (2026 RN test plan)",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "nclex-rn-pretest",
+   "group": "format",
+   "label": "Unscored items (RN)",
+   "value": "15 pretest items",
+   "match": [
+    "unscored pretest items",
+    "15"
+   ],
+   "source_url": "https://www.nclex.com/files/2026_rn_test-plan.pdf",
+   "source_name": "NCSBN (2026 RN test plan)",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "nclex-pn-length",
+   "group": "format",
+   "label": "NCLEX-PN length",
+   "value": "85-150 items",
+   "match": [
+    "minimum of 85 items",
+    "150"
+   ],
+   "source_url": "https://www.nclex.com/files/2026_pn_test-plan.pdf",
+   "source_name": "NCSBN (2026 PN test plan)",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "nclex-pn-time",
+   "group": "format",
+   "label": "NCLEX-PN time limit",
+   "value": "5 hours, including all breaks",
+   "match": [
+    "five-hour limit",
+    "includes all breaks"
+   ],
+   "source_url": "https://www.nclex.com/files/2026_pn_test-plan.pdf",
+   "source_name": "NCSBN (2026 PN test plan)",
+   "checked_at": "2026-12-05",
+   "status": "verified"
+  },
+  {
+   "id": "nclex-cat",
+   "group": "format",
+   "label": "How it is given",
+   "value": "Computerized adaptive testing (CAT)",
+   "match": [
+    "computerized adaptive testing (CAT)"
+   ],
+   "source_url": "https://www.nclex.com/files/2026_rn_test-plan.pdf",
+   "source_name": "NCSBN (2026 RN test plan)",
    "checked_at": "2026-12-05",
    "status": "verified"
   }
