@@ -1,0 +1,76 @@
+{
+ "intro": "You apply to the ADA with your DENTPIN, then book your seat with Prometric once you are eligible.",
+ "where": "Prometric test centers in the United States, its territories and parts of Canada.",
+ "dateMode": "pick",
+ "primary": {
+  "label": "Apply on the ADA site",
+  "url": "https://www.ada.org/en/education/testing/exams/dental-admission-test-dat/apply-for-the-dental-admission-test-dat"
+ },
+ "book": {
+  "label": "Book with Prometric",
+  "url": "https://www.prometric.com/test-takers/search/ada"
+ },
+ "steps": [
+  {
+   "title": "Get your DENTPIN",
+   "text": "Your DENTPIN is your ID for every ADA dental test. If you already have one, use it.",
+   "link": {
+    "label": "Get or manage your DENTPIN",
+    "url": "https://www.ada.org/education/manage-your-dentpin"
+   }
+  },
+  {
+   "title": "Read the DAT Candidate Guide",
+   "text": "Applying means you agree to the rules in the Candidate Guide, including the fee and ID rules.",
+   "link": {
+    "label": "DAT Candidate Guide",
+    "url": "https://www.ada.org/-/media/project/ada-organization/ada/ada-org/files/education/dat_candidate_guide.pdf"
+   }
+  },
+  {
+   "title": "Apply and pay",
+   "text": "Sign in with your DENTPIN and apply, using your name exactly as it is on your ID. Request accommodations in the same place, if you need them.",
+   "link": {
+    "label": "Apply for the DAT",
+    "url": "https://adadts.my.site.com/dts/s/login/"
+   }
+  },
+  {
+   "title": "Wait for your eligibility email",
+   "text": "The ADA emails you when you are eligible. You can’t book until then, so check your spam folder too."
+  },
+  {
+   "title": "Book your seat with Prometric",
+   "text": "Book early, because seats fill up.",
+   "link": {
+    "label": "Prometric for the DAT",
+    "url": "https://www.prometric.com/test-takers/search/ada"
+   }
+  },
+  {
+   "title": "Get ready for test day",
+   "text": "Go through the ADA test day checklist.",
+   "link": {
+    "label": "Apply page and checklist",
+    "url": "https://www.ada.org/en/education/testing/exams/dental-admission-test-dat/apply-for-the-dental-admission-test-dat"
+   }
+  }
+ ],
+ "ready": [
+  "A DENTPIN",
+  "A payment card",
+  "A government ID with exactly the same name as your application",
+  "Accommodation requests sent early, if you need them"
+ ],
+ "links": [
+  {
+   "label": "About the DAT (retakes, changes)",
+   "url": "https://www.ada.org/education/testing/exams/dental-admission-test-dat"
+  }
+ ],
+ "source": {
+  "name": "American Dental Association",
+  "url": "https://www.ada.org/en/education/testing/exams/dental-admission-test-dat/apply-for-the-dental-admission-test-dat",
+  "checked_at": "2026-12-05"
+ }
+}

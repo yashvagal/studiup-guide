@@ -2,7 +2,7 @@
 // Cloudflare Pages runs this on every push to main (build command: node build/build.mjs, output: dist).
 import { mkdirSync, writeFileSync, copyFileSync, readdirSync, rmSync, existsSync, readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
-import { ROOT, exams, site, facts, qotdPool, qotdFor, posts, esc, md, todayET, dayNumber, isoFromDay, prettyDate, fingerprint, readVerified } from './lib.mjs';
+import { ROOT, exams, site, facts, booking, qotdPool, qotdFor, posts, esc, md, todayET, dayNumber, isoFromDay, prettyDate, fingerprint, readVerified } from './lib.mjs';
 
 const S = site();
 const EX = exams();
@@ -172,7 +172,7 @@ ${nx ? `<div class="next"><b>Next: ${nx.group === 'dates' ? `${kindWord[nx.kind]
   const body = `<section class="hero"><div class="wrap">
 <span class="eyebrow">Exam news and guides</span>
 <h1 class="big">Dates, fees and changes, <span class="hl serif">checked</span> against the official sites.</h1>
-<p class="lede">For the LSAT, MCAT, GRE, GMAT, NCLEX and DAT. Every date, deadline and fee links to the page it came from, with the day we checked it. Plus one free practice question a day for each exam.</p>
+<p class="lede">For the LSAT, MCAT, GRE, GMAT, NCLEX and DAT. Every date, deadline and fee links to the page it came from, with the day we checked it. ${SHOW_BOOK ? 'Plus how to book each test, and one free practice question a day.' : 'Plus one free practice question a day for each exam.'}</p>
 </div></section>
 <section><div class="wrap"><div class="grid">${cards}</div></div></section>
 ${qs ? `<section><div class="wrap"><h2>Today's questions</h2><p class="muted">One original practice question per exam, new every day at midnight Eastern.</p><div class="grid">${qs}</div></div></section>` : ''}
@@ -195,6 +195,7 @@ function hubPage(e) {
 <span class="eyebrow">${esc(e.full)}</span>
 <h1>${e.name} news, dates and guides</h1>
 <p class="lede">Everything here links to ${esc(e.body)}, the organization that runs the ${e.name}, with the day we last checked it.</p>
+${bookingOn(e.slug) ? `<div class="row" style="margin-top:18px"><a class="btn exam" href="/${e.slug}/book/">Book your ${e.name}</a></div>` : ''}
 </div></section>
 ${nx.length ? `<section><div class="wrap"><h2>Coming up</h2><div class="grid">${nx.map((r) => `<div class="card" style="--c:var(--${e.slug})"><span class="tag"><span class="dot"></span>${r.group === 'dates' ? kindWord[r.kind] || esc(r.label) : 'Change'}</span><h3 style="margin-top:8px">${esc(r.value)}</h3><p class="muted" style="margin:0">${esc(r.label)}${r.admin ? ` · ${esc(r.admin)}` : ''}${r.note ? ` · ${esc(r.note)}` : ''}</p>${sourceLine(r, e)}</div>`).join('')}</div></div></section>` : ''}
 ${groups.length ? `<section><div class="wrap"><h2>Guides</h2><div class="grid">${groups.map((g) => `<a class="card" href="/${e.slug}/guides/${g}/" style="--c:var(--${e.slug})"><span class="tag"><span class="dot"></span>Guide</span><h3 style="margin-top:8px">${GROUP_SHORT[g]}</h3><p class="muted" style="margin:0">Updates itself when ${esc(e.body)} changes it.</p></a>`).join('')}</div></div></section>` : ''}
@@ -202,6 +203,66 @@ ${q ? `<section><div class="wrap"><h2>Today's ${e.name} question</h2><a class="c
 <section><div class="wrap"><h2>${e.name} news</h2>${news.length ? `<ul class="list">${news.map((p) => newsItem(p)).join('')}</ul>` : `<p class="muted">No ${e.name} news yet. When ${esc(e.body)} announces a change, it shows up here.</p>`}</div></section>
 <section><div class="wrap">${cta(e, 'hub')}</div></section>`;
   write(`/${e.slug}/`, layout({ title: `${e.name} news, test dates, fees and guides | StudiUp Guide`, description: `${e.name} test dates, deadlines, fees and format, each linked to ${e.body}, plus ${e.name} news and a free practice question every day.`, path: `/${e.slug}/`, body, exam: e.slug, kind: 'hub', jsonld: [crumbs([['Guide', '/'], [e.name, `/${e.slug}/`]])] }));
+}
+
+// ----- book your test: the official steps and links, checked dates and fees, and a planner that runs on the reader's device
+// New page kind: shown on branch previews and local builds, and on the live site once Yash adds "book" to approvedKinds.
+const SHOW_BOOK = S.approvedKinds.includes('book') || !S.live || (process.env.CF_PAGES === '1' && process.env.CF_PAGES_BRANCH !== 'main') || (process.env.GITHUB_ACTIONS === 'true' && process.env.GITHUB_REF_NAME !== 'main') || (!process.env.CF_PAGES && !process.env.GITHUB_ACTIONS);
+const bookingOn = (slug) => SHOW_BOOK && booking(slug);
+function bookPage(e) {
+  const b = bookingOn(e.slug);
+  if (!b) return;
+  const { rows } = factRows(e.slug);
+  const ok = rows.filter((r) => r.status !== 'rechecking');
+  const keyFees = ok.filter((r) => r.group === 'fees');
+  let admins = [];
+  if (b.dateMode === 'admin') {
+    const names = [...new Set(ok.filter((r) => r.group === 'dates').map((r) => r.admin))];
+    admins = names.map((a) => {
+      const pick = (k) => ok.find((r) => r.admin === a && r.kind === k);
+      const t = pick('test'), d = pick('deadline'), sc = pick('scores');
+      return t && { admin: a, test: t.date, testLabel: t.value, deadline: d && d.date, deadlineLabel: d && d.value, scores: sc && sc.date, scoresLabel: sc && sc.value };
+    }).filter((x) => x && x.test >= TODAY).sort((x, y) => (x.test < y.test ? -1 : 1));
+  }
+  const open = admins.filter((a) => !a.deadline || a.deadline >= TODAY);
+  const src = (r) => `<span class="src"><span class="badge">${fmtChecked(r.checked_at)}</span> Source: <a href="${esc(r.source_url)}" rel="noopener">${esc(r.source_name)}</a></span>`;
+  const datesBox = b.dateMode === 'admin' ? (open.length ? `<div class="table-wrap"><table class="facts"><thead><tr><th scope="col">Test date</th><th scope="col">${esc(b.deadlineLabel)}</th><th scope="col">Scores</th></tr></thead><tbody>${open.slice(0, 6).map((a) => `<tr><th scope="row">${esc(a.testLabel)}</th><td>${a.deadline ? esc(a.deadlineLabel) : '<span class="muted">-</span>'}</td><td>${a.scores ? esc(a.scoresLabel) : '<span class="muted">-</span>'}</td></tr>`).join('')}</tbody></table></div>${src(ok.find((r) => r.group === 'dates'))}<p class="muted" style="font-size:15px">All dates: <a href="/${e.slug}/guides/dates/">${e.name} dates and deadlines</a>.</p>` : `<p class="note">No open ${e.name} dates confirmed right now. See <a href="${esc(e.bodyUrl)}" rel="noopener">${esc(e.body)}</a>.</p>`) : `<p class="note">The ${e.name} runs year-round. You pick any open date when you book.</p>`;
+  const feesBox = keyFees.length ? `<dl class="kv">${keyFees.map((r) => `<div><dt>${esc(r.label)}</dt><dd>${esc(r.value)}${r.note ? ` <span class="muted">(${esc(r.note)})</span>` : ''}<br>${src(r)}</dd></div>`).join('')}</dl>` : `<p class="note">We haven't confirmed the ${e.name} fee on an official page yet. See the current fee on <a href="${esc((b.links.find((l) => /fee/i.test(l.label)) || b.primary).url)}" rel="noopener">${esc(e.body)}</a>.</p>`;
+  const plannerData = { exam: e.name, mode: b.dateMode, deadlineLabel: b.deadlineLabel || '', admins: open, book: b.book.url, today: TODAY };
+  const planner = `<div class="planner card" data-planner style="--c:var(--${e.slug})">
+<span class="tag"><span class="dot"></span>Test day planner</span>
+<h3>Plan your ${e.name} date</h3>
+${b.dateMode === 'admin' && open.length ? `<label class="field"><span>Which test date?</span><select data-pick>${open.map((a, i) => `<option value="${i}">${esc(a.testLabel)}</option>`).join('')}</select></label>` : `<label class="field"><span>Your test date (or the one you're aiming for)</span><input type="date" data-date min="${TODAY}"></label>`}
+<div class="plan-out" data-out aria-live="polite"></div>
+<div class="row"><button class="btn small exam" type="button" data-ics disabled>Add reminders to my calendar</button><a class="btn small line" href="${esc(b.book.url)}" rel="noopener">${esc(b.book.label)}</a></div>
+<p class="muted" style="font-size:13.5px;margin:0">The calendar file is made on your device. Nothing you pick here is sent to us.</p>
+<script type="application/json" data-plan>${JSON.stringify(plannerData).replace(/</g, '\\u003c')}</script>
+</div>`;
+  const body = `<section class="band hero" style="--c:var(--${e.slug})"><div class="wrap">
+<div class="crumbs"><a href="/">Guide</a> / <a href="/${e.slug}/">${e.name}</a> / Book your test</div>
+<span class="eyebrow">Book your test</span>
+<h1>How to book the ${e.name}</h1>
+<p class="lede">${esc(b.intro)} We link you straight to ${esc(e.body)}'s own pages to book. StudiUp never takes your login or payment.</p>
+<div class="row" style="margin-top:18px"><a class="btn exam" href="${esc(b.primary.url)}" rel="noopener">${esc(b.primary.label)}</a></div>
+</div></section>
+<section><div class="wrap book-grid">
+<div>
+<h2>Step by step</h2>
+<ol class="steps">${b.steps.map((st) => `<li><h3>${esc(st.title)}</h3><p>${esc(st.text)}</p>${st.link ? `<a class="go" href="${esc(st.link.url)}" rel="noopener">${esc(st.link.label)} →</a>` : ''}</li>`).join('')}</ol>
+<p class="muted" style="font-size:14px"><span class="badge">${fmtChecked(b.source.checked_at)}</span> Steps from <a href="${esc(b.source.url)}" rel="noopener">${esc(b.source.name)}</a>. If anything here differs from ${esc(e.body)}'s page, theirs is right.</p>
+</div>
+<aside class="book-side">
+${planner}
+<div class="card"><span class="tag"><span class="dot"></span>Have these ready</span><ul class="ticks">${b.ready.map((x) => `<li>${esc(x)}</li>`).join('')}</ul><p class="muted" style="font-size:15px;margin:0">Where you test: ${esc(b.where)}</p></div>
+</aside>
+</div></section>
+<section><div class="wrap"><h2>${b.dateMode === 'admin' ? 'Open test dates' : 'When you can test'}</h2>${datesBox}</div></section>
+<section><div class="wrap"><h2>Fees</h2>${feesBox}</div></section>
+<section><div class="wrap"><h2>Official links</h2><div class="grid">${[b.primary, b.book, ...b.links].filter((l, i, a) => a.findIndex((x) => x.url === l.url) === i).map((l) => `<a class="card link-card" href="${esc(l.url)}" rel="noopener" style="--c:var(--${e.slug})"><span class="tag"><span class="dot"></span>${esc(new URL(l.url).hostname.replace(/^www\./, ''))}</span><h3>${esc(l.label)}</h3><span class="go">Open →</span></a>`).join('')}</div></div></section>
+<section><div class="wrap">${cta(e, 'book')}</div></section>`;
+  const path = `/${e.slug}/book/`;
+  const howto = { '@context': 'https://schema.org', '@type': 'HowTo', name: `How to book the ${e.name}`, step: b.steps.map((st, i) => ({ '@type': 'HowToStep', position: i + 1, name: st.title, text: st.text, ...(st.link ? { url: st.link.url } : {}) })) };
+  write(path, layout({ title: `How to book the ${e.name}: steps, official links and dates | StudiUp Guide`, description: `Step-by-step ${e.name} registration and scheduling with ${e.body}, the official links to book, open dates, fees and a test day planner.`, path, body, exam: e.slug, kind: 'book', jsonld: [howto, crumbs([['Guide', '/'], [e.name, `/${e.slug}/`], ['Book your test', path]])] }));
 }
 
 function cta(e, from) {
@@ -342,7 +403,7 @@ async function fonts() {
   const dir = join(OUT, 'fonts');
   mkdirSync(dir, { recursive: true });
   const local = join(ROOT, 'public-fonts');
-  const names = ['bricolage-grotesque.woff2', 'figtree-400.woff2', 'figtree-600.woff2', 'figtree-800.woff2', 'instrument-serif-italic.woff2'];
+  const names = ['bricolage-grotesque.woff2', 'figtree-400.woff2', 'figtree-500.woff2', 'figtree-600.woff2', 'figtree-700.woff2', 'figtree-800.woff2', 'instrument-serif-italic.woff2'];
   for (const n of names) {
     if (existsSync(join(local, n))) { copyFileSync(join(local, n), join(dir, n)); continue; }
     try {
@@ -357,6 +418,7 @@ async function fonts() {
 homePage();
 for (const e of EX) {
   hubPage(e);
+  bookPage(e);
   for (const g of groupsOf(e.slug)) guidePage(e, g);
   qotdPages(e);
 }

@@ -1,0 +1,76 @@
+{
+ "intro": "You book the GMAT exam from your mba.com account, online or at a test center.",
+ "where": "Online or at a test center.",
+ "dateMode": "pick",
+ "primary": {
+  "label": "Register on mba.com",
+  "url": "https://www.mba.com/exams/gmat-exam/register"
+ },
+ "book": {
+  "label": "Book your GMAT on mba.com",
+  "url": "https://www.mba.com/my-account"
+ },
+ "steps": [
+  {
+   "title": "Create your free mba.com account",
+   "text": "You book, change and cancel your exam from your mba.com account.",
+   "link": {
+    "label": "Registration",
+    "url": "https://www.mba.com/exams/gmat-exam/register"
+   }
+  },
+  {
+   "title": "Choose online or test center",
+   "text": "On your account page, choose Register and pick online or test center.",
+   "link": {
+    "label": "Open My Account",
+    "url": "https://www.mba.com/my-account"
+   }
+  },
+  {
+   "title": "Complete your profile",
+   "text": "Enter your name exactly as it appears on your ID.",
+   "link": {
+    "label": "ID requirements",
+    "url": "https://www.mba.com/exams/gmat-exam/register/id-requirements"
+   }
+  },
+  {
+   "title": "Pick a date and time, then pay",
+   "text": "For a test center, also pick the location. Payment confirms the booking.",
+   "link": {
+    "label": "Payment",
+    "url": "https://www.mba.com/exams/gmat-exam/register/exam-payment"
+   }
+  },
+  {
+   "title": "Know the change rules",
+   "text": "Rescheduling and cancelling have fees that depend on how early you change.",
+   "link": {
+    "label": "Exam policies",
+    "url": "https://www.mba.com/exams/gmat-exam/register/exam-policies"
+   }
+  }
+ ],
+ "ready": [
+  "An mba.com account",
+  "A payment card",
+  "A government ID with the same name as your profile",
+  "Accommodation requests sent early, if you need them"
+ ],
+ "links": [
+  {
+   "label": "Testing accommodations",
+   "url": "https://www.mba.com/exams/gmat-exam/register/testing-accommodations"
+  },
+  {
+   "label": "Registration guide",
+   "url": "https://www.mba.com/exams-and-exam-prep/gmat-exam/gmat-registration-guide"
+  }
+ ],
+ "source": {
+  "name": "GMAC (mba.com)",
+  "url": "https://www.mba.com/exams/gmat-exam/register",
+  "checked_at": "2026-12-05"
+ }
+}

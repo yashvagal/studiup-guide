@@ -4,7 +4,7 @@
 //        node checks/check-content.mjs --main     (also refuse unapproved kinds: used on the main branch)
 import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
-import { ROOT, exams, site, sources, facts, posts, qotdPool, domainAllowed } from '../build/lib.mjs';
+import { ROOT, exams, site, sources, facts, posts, qotdPool, domainAllowed, booking, bookingDomains } from '../build/lib.mjs';
 
 const S = site();
 const EX = exams().map((e) => e.slug);
@@ -104,6 +104,30 @@ for (const post of posts()) {
   perDay[key] = (perDay[key] || 0) + 1;
   if (perDay[key] > S.limits.newsPerExamPerDay) err(where, `more than ${S.limits.newsPerExamPerDay} ${m.exam} posts on ${m.date}`);
 }
+
+// --- Book your test pages: official links only, and no dates or fees typed into the steps
+// (dates and fees on those pages come from the checked facts files). Until Yash adds "book" to
+// approvedKinds, the production build leaves these pages out (branch previews still show them).
+const BD = bookingDomains();
+for (const exam of EX) {
+  const b = booking(exam);
+  if (!b) continue;
+  const where = `data/booking/${exam}.json`;
+  for (const k of ['intro', 'where', 'dateMode', 'primary', 'book', 'steps', 'ready', 'links', 'source']) if (!b[k]) err(where, `missing ${k}`);
+  if (!['admin', 'pick'].includes(b.dateMode)) err(where, 'dateMode must be admin or pick');
+  if (b.dateMode === 'admin' && !b.deadlineLabel) err(where, 'admin dates need a deadlineLabel');
+  const allowed = BD[exam] || [];
+  const urls = [b.primary, b.book, b.source, ...(b.links || []), ...(b.steps || []).map((st) => st.link).filter(Boolean)].map((l) => l && l.url);
+  for (const u of urls) {
+    if (!/^https:\/\//.test(u || '')) err(where, `link must be https: ${u}`);
+    else if (!domainAllowed(u, allowed)) err(where, `${u} is not an allowed ${exam} booking domain (${allowed.join(', ')})`);
+  }
+  const text = [b.intro, b.where, ...(b.steps || []).flatMap((st) => [st.title, st.text]), ...(b.ready || [])].join('\n');
+  const hit = text.match(new RegExp(MONEY_OR_DATE, 'i'));
+  if (hit) err(where, `"${hit[0]}" typed into booking text; dates and fees must come from data/facts`);
+  lint(where, text);
+}
+if (EX.some((x) => booking(x)) && !S.approvedKinds.includes('book')) warn.push('kind "book" is waiting for Yash: the live site leaves the Book your test pages out until it is in approvedKinds');
 
 // --- about page and question pool
 lint('content/pages/about.md', readFileSync(join(ROOT, 'content/pages/about.md'), 'utf8'));

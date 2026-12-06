@@ -1,0 +1,85 @@
+{
+ "intro": "You register and book your seat in one place, the AAMC MCAT Registration System.",
+ "where": "Test centers in the United States, Canada and other countries.",
+ "dateMode": "admin",
+ "deadlineLabel": "Last day to schedule, reschedule or cancel",
+ "primary": {
+  "label": "Open the MCAT Registration System",
+  "url": "https://mcat.aamc.org/mrs/"
+ },
+ "book": {
+  "label": "Book your seat with AAMC",
+  "url": "https://mcat.aamc.org/mrs/"
+ },
+ "steps": [
+  {
+   "title": "Sign in with your AAMC account",
+   "text": "You use the same AAMC account for registration, scores and medical school applications. Create one if you are new.",
+   "link": {
+    "label": "Registering for the MCAT",
+    "url": "https://students-residents.aamc.org/register-mcat-exam/register-mcat-exam"
+   }
+  },
+  {
+   "title": "Read the MCAT Essentials",
+   "text": "The Essentials for your testing year has the rules you agree to when you register.",
+   "link": {
+    "label": "MCAT Essentials",
+    "url": "https://students-residents.aamc.org/register-mcat-exam/publication/mcat-essentials-testing-year-2027"
+   }
+  },
+  {
+   "title": "Apply for help first, if you need it",
+   "text": "If you plan to use the Fee Assistance Program or need accommodations, start those before you book.",
+   "link": {
+    "label": "Fee Assistance Program",
+    "url": "https://students-residents.aamc.org/fee-assistance-program/fee-assistance-program"
+   }
+  },
+  {
+   "title": "Pick a date and test center, then pay",
+   "text": "In the MCAT Registration System, choose your test date and a test center with open seats and pay to confirm.",
+   "link": {
+    "label": "MCAT Registration System",
+    "url": "https://mcat.aamc.org/mrs/"
+   }
+  },
+  {
+   "title": "Watch the last day to make changes",
+   "text": "Each test date has a last day to schedule, reschedule or cancel. It is in the dates below."
+  },
+  {
+   "title": "Get ready for test day",
+   "text": "Check the test day rules, including the ID you need to bring.",
+   "link": {
+    "label": "MCAT test day",
+    "url": "https://students-residents.aamc.org/taking-mcat-exam/mcat-test-day"
+   }
+  }
+ ],
+ "ready": [
+  "An AAMC account",
+  "A payment card, or a Fee Assistance approval",
+  "A government ID with the same name as your registration",
+  "Accommodation requests sent early, if you need them"
+ ],
+ "links": [
+  {
+   "label": "Testing accommodations",
+   "url": "https://students-residents.aamc.org/mcat-exam-accommodations/take-mcat-exam-accommodations"
+  },
+  {
+   "label": "Taking the MCAT",
+   "url": "https://students-residents.aamc.org/taking-mcat-exam/take-mcat-exam"
+  },
+  {
+   "label": "Contact the MCAT program",
+   "url": "https://students-residents.aamc.org/taking-mcat-exam/contact-mcat-program"
+  }
+ ],
+ "source": {
+  "name": "AAMC",
+  "url": "https://students-residents.aamc.org/taking-mcat-exam/take-mcat-exam",
+  "checked_at": "2026-12-05"
+ }
+}
