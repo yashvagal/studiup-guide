@@ -1,8 +1,22 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "checked": 129,
- "passed": 129,
- "failed": [],
+ "passed": 123,
+ "failed": [
+  "data/facts/gmat.json gmat-total (Total time: 2 hours 15 minutes, 64 questions): not found on the page: \"2 hours and 15 minutes\", \"64 questions\" [https://www.mba.com/exams/gmat-exam/about/exam-structure]",
+  "data/facts/gmat.json gmat-quant (Quantitative Reasoning: 21 questions, 45 minutes): not found on the page: \"Quantitative Reasoning\", \"21 questions, 45 minutes\" [https://www.mba.com/exams/gmat-exam/about/exam-structure]",
+  "data/facts/gmat.json gmat-verbal (Verbal Reasoning: 23 questions, 45 minutes): not found on the page: \"Verbal Reasoning\", \"23 questions, 45 minutes\" [https://www.mba.com/exams/gmat-exam/about/exam-structure]",
+  "data/facts/gmat.json gmat-di (Data Insights: 20 questions, 45 minutes): not found on the page: \"Data Insights\", \"20 questions, 45 minutes\" [https://www.mba.com/exams/gmat-exam/about/exam-structure]",
+  "data/facts/gmat.json gmat-break (Break: One optional 10-minute break): not found on the page: \"optional 10-minute break\" [https://www.mba.com/exams/gmat-exam/about/exam-structure]",
+  "data/facts/gmat.json gmat-scale (Score range: 205 to 805): not found on the page: \"maximum score of 805\", \"minimum score of 205\" [https://www.mba.com/exams-and-exam-prep/gmat-exam/everything-you-need-to-know-about-gmat]"
+ ],
  "unreachable": [],
- "updated": []
+ "updated": [
+  "gmat-total: marked being re-checked",
+  "gmat-quant: marked being re-checked",
+  "gmat-verbal: marked being re-checked",
+  "gmat-di: marked being re-checked",
+  "gmat-break: marked being re-checked",
+  "gmat-scale: marked being re-checked"
+ ]
 }
