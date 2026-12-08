@@ -138,12 +138,12 @@
    "label": "NCLEX-PN time limit",
    "value": "5 hours, including all breaks",
    "match": [
-    "five-hour limit",
+    "allotted five-hour period",
     "includes all breaks"
    ],
    "source_url": "https://www.nclex.com/files/2026_pn_test-plan.pdf",
    "source_name": "NCSBN (2026 PN test plan)",
-   "checked_at": "2026-12-05",
+   "checked_at": "2026-12-07",
    "status": "verified"
   },
   {
