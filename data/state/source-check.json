@@ -1,22 +1,28 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "checked": 129,
  "passed": 123,
  "failed": [
-  "data/facts/gmat.json gmat-total (Total time: 2 hours 15 minutes, 64 questions): not found on the page: \"2 hours and 15 minutes\", \"64 questions\" [https://www.mba.com/exams/gmat-exam/about/exam-structure]",
-  "data/facts/gmat.json gmat-quant (Quantitative Reasoning: 21 questions, 45 minutes): not found on the page: \"Quantitative Reasoning\", \"21 questions, 45 minutes\" [https://www.mba.com/exams/gmat-exam/about/exam-structure]",
-  "data/facts/gmat.json gmat-verbal (Verbal Reasoning: 23 questions, 45 minutes): not found on the page: \"Verbal Reasoning\", \"23 questions, 45 minutes\" [https://www.mba.com/exams/gmat-exam/about/exam-structure]",
-  "data/facts/gmat.json gmat-di (Data Insights: 20 questions, 45 minutes): not found on the page: \"Data Insights\", \"20 questions, 45 minutes\" [https://www.mba.com/exams/gmat-exam/about/exam-structure]",
-  "data/facts/gmat.json gmat-break (Break: One optional 10-minute break): not found on the page: \"optional 10-minute break\" [https://www.mba.com/exams/gmat-exam/about/exam-structure]",
-  "data/facts/gmat.json gmat-scale (Score range: 205 to 805): not found on the page: \"maximum score of 805\", \"minimum score of 205\" [https://www.mba.com/exams-and-exam-prep/gmat-exam/everything-you-need-to-know-about-gmat]"
+  "data/facts/mcat.json mcat-fee (Standard registration: $360): not found on the page: \"Standard Registration\", \"$360\" [https://students-residents.aamc.org/register-mcat-exam/mcat-scheduling-fees]",
+  "data/facts/mcat.json mcat-fee-fap (Registration with Fee Assistance: $145): not found on the page: \"Fee Assistance Program Registration\", \"$145\" [https://students-residents.aamc.org/register-mcat-exam/mcat-scheduling-fees]",
+  "data/facts/mcat.json mcat-intl (International fee (added to registration): $130): not found on the page: \"will be charged a $130 International fee\" [https://students-residents.aamc.org/register-mcat-exam/mcat-scheduling-fees]",
+  "data/facts/mcat.json mcat-change-60 (Reschedule 60 or more days before: $55): not found on the page: \"60 or more days before exam\", \"$55\" [https://students-residents.aamc.org/register-mcat-exam/mcat-scheduling-fees]",
+  "data/facts/mcat.json mcat-change-30 (Reschedule 30-59 days before: $110): not found on the page: \"30-59 days before exam\", \"$110\" [https://students-residents.aamc.org/register-mcat-exam/mcat-scheduling-fees]",
+  "data/facts/mcat.json mcat-change-10 (Reschedule 10-29 days before: $210): not found on the page: \"10-29 days before exam\", \"$210\" [https://students-residents.aamc.org/register-mcat-exam/mcat-scheduling-fees]"
  ],
  "unreachable": [],
  "updated": [
-  "gmat-total: marked being re-checked",
-  "gmat-quant: marked being re-checked",
-  "gmat-verbal: marked being re-checked",
-  "gmat-di: marked being re-checked",
-  "gmat-break: marked being re-checked",
-  "gmat-scale: marked being re-checked"
+  "mcat-fee: marked being re-checked",
+  "mcat-fee-fap: marked being re-checked",
+  "mcat-intl: marked being re-checked",
+  "mcat-change-60: marked being re-checked",
+  "mcat-change-30: marked being re-checked",
+  "mcat-change-10: marked being re-checked",
+  "gmat-total: matches again, back to verified",
+  "gmat-quant: matches again, back to verified",
+  "gmat-verbal: matches again, back to verified",
+  "gmat-di: matches again, back to verified",
+  "gmat-break: matches again, back to verified",
+  "gmat-scale: matches again, back to verified"
  ]
 }

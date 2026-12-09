@@ -15,8 +15,8 @@
    ],
    "source_url": "https://www.mba.com/exams/gmat-exam/about/exam-structure",
    "source_name": "GMAC (mba.com)",
-   "checked_at": "2026-12-07",
-   "status": "rechecking"
+   "checked_at": "2026-12-09",
+   "status": "verified"
   },
   {
    "id": "gmat-quant",
@@ -29,8 +29,8 @@
    ],
    "source_url": "https://www.mba.com/exams/gmat-exam/about/exam-structure",
    "source_name": "GMAC (mba.com)",
-   "checked_at": "2026-12-07",
-   "status": "rechecking"
+   "checked_at": "2026-12-09",
+   "status": "verified"
   },
   {
    "id": "gmat-verbal",
@@ -43,8 +43,8 @@
    ],
    "source_url": "https://www.mba.com/exams/gmat-exam/about/exam-structure",
    "source_name": "GMAC (mba.com)",
-   "checked_at": "2026-12-07",
-   "status": "rechecking"
+   "checked_at": "2026-12-09",
+   "status": "verified"
   },
   {
    "id": "gmat-di",
@@ -57,8 +57,8 @@
    ],
    "source_url": "https://www.mba.com/exams/gmat-exam/about/exam-structure",
    "source_name": "GMAC (mba.com)",
-   "checked_at": "2026-12-07",
-   "status": "rechecking"
+   "checked_at": "2026-12-09",
+   "status": "verified"
   },
   {
    "id": "gmat-break",
@@ -70,8 +70,8 @@
    ],
    "source_url": "https://www.mba.com/exams/gmat-exam/about/exam-structure",
    "source_name": "GMAC (mba.com)",
-   "checked_at": "2026-12-07",
-   "status": "rechecking"
+   "checked_at": "2026-12-09",
+   "status": "verified"
   },
   {
    "id": "gmat-scale",
@@ -84,8 +84,8 @@
    ],
    "source_url": "https://www.mba.com/exams-and-exam-prep/gmat-exam/everything-you-need-to-know-about-gmat",
    "source_name": "GMAC (mba.com)",
-   "checked_at": "2026-12-07",
-   "status": "rechecking"
+   "checked_at": "2026-12-09",
+   "status": "verified"
   }
  ]
 }
