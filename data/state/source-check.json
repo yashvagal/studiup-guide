@@ -1,15 +1,15 @@
 {
  "date": "2026-12-10",
  "checked": 129,
- "passed": 129,
+ "passed": 123,
  "failed": [],
- "unreachable": [],
- "updated": [
-  "mcat-fee: matches again, back to verified",
-  "mcat-fee-fap: matches again, back to verified",
-  "mcat-intl: matches again, back to verified",
-  "mcat-change-60: matches again, back to verified",
-  "mcat-change-30: matches again, back to verified",
-  "mcat-change-10: matches again, back to verified"
- ]
+ "unreachable": [
+  "data/facts/gmat.json gmat-total: the page didn't load as a person would see it (bot wall or empty page; none of its values were found) (run 1 of 3 before it is marked) [https://www.mba.com/exams/gmat-exam/about/exam-structure]",
+  "data/facts/gmat.json gmat-quant: the page didn't load as a person would see it (bot wall or empty page; none of its values were found) (run 1 of 3 before it is marked) [https://www.mba.com/exams/gmat-exam/about/exam-structure]",
+  "data/facts/gmat.json gmat-verbal: the page didn't load as a person would see it (bot wall or empty page; none of its values were found) (run 1 of 3 before it is marked) [https://www.mba.com/exams/gmat-exam/about/exam-structure]",
+  "data/facts/gmat.json gmat-di: the page didn't load as a person would see it (bot wall or empty page; none of its values were found) (run 1 of 3 before it is marked) [https://www.mba.com/exams/gmat-exam/about/exam-structure]",
+  "data/facts/gmat.json gmat-break: the page didn't load as a person would see it (bot wall or empty page; none of its values were found) (run 1 of 3 before it is marked) [https://www.mba.com/exams/gmat-exam/about/exam-structure]",
+  "data/facts/gmat.json gmat-scale: the page didn't load as a person would see it (bot wall or empty page; none of its values were found) (run 1 of 3 before it is marked) [https://www.mba.com/exams-and-exam-prep/gmat-exam/everything-you-need-to-know-about-gmat]"
+ ],
+ "updated": []
 }
