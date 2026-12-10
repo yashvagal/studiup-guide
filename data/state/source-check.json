@@ -1,28 +1,15 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "checked": 129,
- "passed": 123,
- "failed": [
-  "data/facts/mcat.json mcat-fee (Standard registration: $360): not found on the page: \"Standard Registration\", \"$360\" [https://students-residents.aamc.org/register-mcat-exam/mcat-scheduling-fees]",
-  "data/facts/mcat.json mcat-fee-fap (Registration with Fee Assistance: $145): not found on the page: \"Fee Assistance Program Registration\", \"$145\" [https://students-residents.aamc.org/register-mcat-exam/mcat-scheduling-fees]",
-  "data/facts/mcat.json mcat-intl (International fee (added to registration): $130): not found on the page: \"will be charged a $130 International fee\" [https://students-residents.aamc.org/register-mcat-exam/mcat-scheduling-fees]",
-  "data/facts/mcat.json mcat-change-60 (Reschedule 60 or more days before: $55): not found on the page: \"60 or more days before exam\", \"$55\" [https://students-residents.aamc.org/register-mcat-exam/mcat-scheduling-fees]",
-  "data/facts/mcat.json mcat-change-30 (Reschedule 30-59 days before: $110): not found on the page: \"30-59 days before exam\", \"$110\" [https://students-residents.aamc.org/register-mcat-exam/mcat-scheduling-fees]",
-  "data/facts/mcat.json mcat-change-10 (Reschedule 10-29 days before: $210): not found on the page: \"10-29 days before exam\", \"$210\" [https://students-residents.aamc.org/register-mcat-exam/mcat-scheduling-fees]"
- ],
+ "passed": 129,
+ "failed": [],
  "unreachable": [],
  "updated": [
-  "mcat-fee: marked being re-checked",
-  "mcat-fee-fap: marked being re-checked",
-  "mcat-intl: marked being re-checked",
-  "mcat-change-60: marked being re-checked",
-  "mcat-change-30: marked being re-checked",
-  "mcat-change-10: marked being re-checked",
-  "gmat-total: matches again, back to verified",
-  "gmat-quant: matches again, back to verified",
-  "gmat-verbal: matches again, back to verified",
-  "gmat-di: matches again, back to verified",
-  "gmat-break: matches again, back to verified",
-  "gmat-scale: matches again, back to verified"
+  "mcat-fee: matches again, back to verified",
+  "mcat-fee-fap: matches again, back to verified",
+  "mcat-intl: matches again, back to verified",
+  "mcat-change-60: matches again, back to verified",
+  "mcat-change-30: matches again, back to verified",
+  "mcat-change-10: matches again, back to verified"
  ]
 }

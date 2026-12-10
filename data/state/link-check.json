@@ -1,7 +1,5 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "checked": 64,
- "dead": [
-  "/nclex/book/ -> https://wsr.pearsonvue.com/testtaker/signin/SignInPage/NCLEXTESTING (HTTP 404)"
- ]
+ "dead": []
 }
