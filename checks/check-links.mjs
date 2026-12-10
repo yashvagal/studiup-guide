@@ -29,10 +29,12 @@ for (const file of files) {
 const deadExternal = [];
 if (EXTERNAL) {
   const UA = 'Mozilla/5.0 (compatible; StudiUpGuideLinkCheck/1.0; +https://guide.studiup.app/about/)';
+  const BROWSER_UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36 StudiUpGuideLinkCheck/1.0';
   for (const [url, page] of external) {
     try {
       let r = await fetch(url, { method: 'HEAD', headers: { 'User-Agent': UA }, redirect: 'follow', signal: AbortSignal.timeout(20000) });
-      if (r.status === 405 || r.status === 403) r = await fetch(url, { headers: { 'User-Agent': UA }, redirect: 'follow', signal: AbortSignal.timeout(20000) });
+      // Many sites answer HEAD (or robots) with 403/404/405 while the page works in a browser: confirm with a browser-like GET.
+      if ([403, 404, 405, 410].includes(r.status)) r = await fetch(url, { headers: { 'User-Agent': BROWSER_UA, Accept: 'text/html,application/xhtml+xml', 'Accept-Language': 'en-US,en;q=0.9' }, redirect: 'follow', signal: AbortSignal.timeout(20000) });
       if (r.status === 404 || r.status === 410) deadExternal.push(`${page} -> ${url} (HTTP ${r.status})`);
     } catch (e) { /* timeouts and bot walls are not proof a link is dead */ }
   }

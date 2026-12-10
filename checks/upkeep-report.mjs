@@ -20,7 +20,8 @@ if (!weekly) {
     for (const f of src.failed) out.push(`- ${f}`);
     out.push('');
   }
-  if (links?.dead?.length) { out.push('### Dead external links', ''); for (const d of links.dead) out.push(`- ${d}`); }
+  if (links?.dead?.length) { out.push('### Dead external links', ''); for (const d of links.dead) out.push(`- ${d}`); out.push(''); }
+  if (src?.unreachable?.length) { out.push("### Pages that couldn't be read today (values kept for now)", ''); for (const u of src.unreachable) out.push(`- ${u}`); }
   console.log(out.join('\n'));
   process.exit(0);
 }
