@@ -1,22 +1,15 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "checked": 129,
- "passed": 123,
- "failed": [
-  "data/facts/gmat.json gmat-total (Total time: 2 hours 15 minutes, 64 questions): the page didn't load as a person would see it (bot wall or empty page; none of its values were found), 3 runs in a row [https://www.mba.com/exams/gmat-exam/about/exam-structure]",
-  "data/facts/gmat.json gmat-quant (Quantitative Reasoning: 21 questions, 45 minutes): the page didn't load as a person would see it (bot wall or empty page; none of its values were found), 3 runs in a row [https://www.mba.com/exams/gmat-exam/about/exam-structure]",
-  "data/facts/gmat.json gmat-verbal (Verbal Reasoning: 23 questions, 45 minutes): the page didn't load as a person would see it (bot wall or empty page; none of its values were found), 3 runs in a row [https://www.mba.com/exams/gmat-exam/about/exam-structure]",
-  "data/facts/gmat.json gmat-di (Data Insights: 20 questions, 45 minutes): the page didn't load as a person would see it (bot wall or empty page; none of its values were found), 3 runs in a row [https://www.mba.com/exams/gmat-exam/about/exam-structure]",
-  "data/facts/gmat.json gmat-break (Break: One optional 10-minute break): the page didn't load as a person would see it (bot wall or empty page; none of its values were found), 3 runs in a row [https://www.mba.com/exams/gmat-exam/about/exam-structure]",
-  "data/facts/gmat.json gmat-scale (Score range: 205 to 805): the page didn't load as a person would see it (bot wall or empty page; none of its values were found), 3 runs in a row [https://www.mba.com/exams-and-exam-prep/gmat-exam/everything-you-need-to-know-about-gmat]"
- ],
+ "passed": 129,
+ "failed": [],
  "unreachable": [],
  "updated": [
-  "gmat-total: marked being re-checked after 3 unreadable runs",
-  "gmat-quant: marked being re-checked after 3 unreadable runs",
-  "gmat-verbal: marked being re-checked after 3 unreadable runs",
-  "gmat-di: marked being re-checked after 3 unreadable runs",
-  "gmat-break: marked being re-checked after 3 unreadable runs",
-  "gmat-scale: marked being re-checked after 3 unreadable runs"
+  "gmat-total: matches again, back to verified",
+  "gmat-quant: matches again, back to verified",
+  "gmat-verbal: matches again, back to verified",
+  "gmat-di: matches again, back to verified",
+  "gmat-break: matches again, back to verified",
+  "gmat-scale: matches again, back to verified"
  ]
 }
