@@ -1,15 +1,8 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "checked": 129,
  "passed": 129,
  "failed": [],
  "unreachable": [],
- "updated": [
-  "gmat-total: matches again, back to verified",
-  "gmat-quant: matches again, back to verified",
-  "gmat-verbal: matches again, back to verified",
-  "gmat-di: matches again, back to verified",
-  "gmat-break: matches again, back to verified",
-  "gmat-scale: matches again, back to verified"
- ]
+ "updated": []
 }
