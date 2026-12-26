@@ -1,8 +1,8 @@
 {
- "gmat-break": 1,
- "gmat-di": 1,
- "gmat-quant": 1,
- "gmat-scale": 1,
- "gmat-total": 1,
- "gmat-verbal": 1
+ "gmat-break": 2,
+ "gmat-di": 2,
+ "gmat-quant": 2,
+ "gmat-scale": 2,
+ "gmat-total": 2,
+ "gmat-verbal": 2
 }
