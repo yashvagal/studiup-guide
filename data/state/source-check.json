@@ -1,22 +1,8 @@
 {
  "date": "2026-12-28",
  "checked": 129,
- "passed": 123,
+ "passed": 129,
  "failed": [],
- "unreachable": [
-  "data/facts/mcat.json mcat-fee: the page didn't load as a person would see it (bot wall or empty page; none of its values were found) (run 1 of 3 before it is marked) [https://students-residents.aamc.org/register-mcat-exam/mcat-scheduling-fees]",
-  "data/facts/mcat.json mcat-fee-fap: the page didn't load as a person would see it (bot wall or empty page; none of its values were found) (run 1 of 3 before it is marked) [https://students-residents.aamc.org/register-mcat-exam/mcat-scheduling-fees]",
-  "data/facts/mcat.json mcat-intl: the page didn't load as a person would see it (bot wall or empty page; none of its values were found) (run 1 of 3 before it is marked) [https://students-residents.aamc.org/register-mcat-exam/mcat-scheduling-fees]",
-  "data/facts/mcat.json mcat-change-60: the page didn't load as a person would see it (bot wall or empty page; none of its values were found) (run 1 of 3 before it is marked) [https://students-residents.aamc.org/register-mcat-exam/mcat-scheduling-fees]",
-  "data/facts/mcat.json mcat-change-30: the page didn't load as a person would see it (bot wall or empty page; none of its values were found) (run 1 of 3 before it is marked) [https://students-residents.aamc.org/register-mcat-exam/mcat-scheduling-fees]",
-  "data/facts/mcat.json mcat-change-10: the page didn't load as a person would see it (bot wall or empty page; none of its values were found) (run 1 of 3 before it is marked) [https://students-residents.aamc.org/register-mcat-exam/mcat-scheduling-fees]"
- ],
- "updated": [
-  "gmat-total: matches again, back to verified",
-  "gmat-quant: matches again, back to verified",
-  "gmat-verbal: matches again, back to verified",
-  "gmat-di: matches again, back to verified",
-  "gmat-break: matches again, back to verified",
-  "gmat-scale: matches again, back to verified"
- ]
+ "unreachable": [],
+ "updated": []
 }
