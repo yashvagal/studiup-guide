@@ -291,6 +291,183 @@
    "source_name": "LSAC",
    "checked_at": "2026-12-31",
    "status": "verified"
+  },
+  {
+   "id": "lsat-fp-october-2026-primary-test-dates",
+   "group": "changes",
+   "label": "October 2026 Primary Test Dates",
+   "value": "10/7/2026, 10/8/2026, 10/9/2026, 10/10/2026",
+   "date": "2026-10-07",
+   "match": [
+    "10/7/2026, 10/8/2026, 10/9/2026, 10/10/2026"
+   ],
+   "source_url": "https://www.lsac.org/LSATdates",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-fp-october-2026-registration-deadline",
+   "group": "changes",
+   "label": "October 2026 Registration Deadline",
+   "value": "8/27/2026",
+   "date": "2026-08-27",
+   "match": [
+    "8/27/2026"
+   ],
+   "source_url": "https://www.lsac.org/LSATdates",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-fp-november-2026-registration-deadline",
+   "group": "changes",
+   "label": "November 2026 Registration Deadline",
+   "value": "10/1/2026",
+   "date": "2026-10-01",
+   "match": [
+    "10/1/2026"
+   ],
+   "source_url": "https://www.lsac.org/LSATdates",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-fp-january-2027-registration-deadline",
+   "group": "changes",
+   "label": "January 2027 Registration Deadline",
+   "value": "12/1/2026",
+   "date": "2026-12-01",
+   "match": [
+    "12/1/2026"
+   ],
+   "source_url": "https://www.lsac.org/LSATdates",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-fp-february-2027-registration-deadline",
+   "group": "changes",
+   "label": "February 2027 Registration Deadline",
+   "value": "12/29/2026",
+   "date": "2026-12-29",
+   "match": [
+    "12/29/2026"
+   ],
+   "source_url": "https://www.lsac.org/LSATdates",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-fp-february-2027-lsat-puerto-rico-registration-deadline",
+   "group": "changes",
+   "label": "February 2027 LSAT-Puerto Rico Registration Deadline",
+   "value": "1/5/2027",
+   "date": "2027-01-05",
+   "match": [
+    "1/5/2027"
+   ],
+   "source_url": "https://www.lsac.org/LSATdates",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-fp-april-2027-registration-deadline",
+   "group": "changes",
+   "label": "April 2027 Registration Deadline",
+   "value": "2/25/2027",
+   "date": "2027-02-25",
+   "match": [
+    "2/25/2027"
+   ],
+   "source_url": "https://www.lsac.org/LSATdates",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-fp-june-2027-registration-deadline",
+   "group": "changes",
+   "label": "June 2027 Registration Deadline",
+   "value": "4/29/2027",
+   "date": "2027-04-29",
+   "match": [
+    "4/29/2027"
+   ],
+   "source_url": "https://www.lsac.org/LSATdates",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-fp-lsat-score-preview-prior-to-first-day-of-testing",
+   "group": "changes",
+   "label": "LSAT Score Preview (prior to first day of testing)",
+   "value": "$46",
+   "match": [
+    "$46"
+   ],
+   "source_url": "https://www.lsac.org/lsat/register-lsat/lsat-cas-fees",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-fp-lsat-score-preview-after-testing-concludes",
+   "group": "changes",
+   "label": "LSAT Score Preview (after testing concludes)",
+   "value": "$87",
+   "match": [
+    "$87"
+   ],
+   "source_url": "https://www.lsac.org/lsat/register-lsat/lsat-cas-fees",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-fp-official-candidate-lsat-score-report-fee",
+   "group": "changes",
+   "label": "Official Candidate LSAT Score Report Fee",
+   "value": "$50",
+   "match": [
+    "$50"
+   ],
+   "source_url": "https://www.lsac.org/lsat/register-lsat/lsat-cas-fees",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-fp-score-audit-fee",
+   "group": "changes",
+   "label": "Score Audit Fee",
+   "value": "$150 (or $75 if you have been pre-approved for a fee waiver)",
+   "match": [
+    "$150 (or $75 if you have been pre-approved for a fee waiver)"
+   ],
+   "source_url": "https://www.lsac.org/lsat/register-lsat/lsat-cas-fees",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-fp-test-date-change-up-to-7-days-after-registration-dea",
+   "group": "changes",
+   "label": "Test Date Change (up to 7 days after registration deadline)",
+   "value": "$153",
+   "match": [
+    "$153"
+   ],
+   "source_url": "https://www.lsac.org/lsat/register-lsat/lsat-cas-fees",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
   }
  ]
 }
