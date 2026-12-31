@@ -1193,6 +1193,123 @@
    "source_name": "AAMC",
    "checked_at": "2026-12-31",
    "status": "verified"
+  },
+  {
+   "id": "mcat-fp-standard-cancellation-refund-60-or-more-days-before-",
+   "group": "fees",
+   "label": "Standard Cancellation Refund (60 or more days before exam)",
+   "value": "$180",
+   "match": [
+    "$180"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/mcat-scheduling-fees",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-fp-standard-cancellation-refund-30-59-days-before-exam",
+   "group": "fees",
+   "label": "Standard Cancellation Refund (30-59 days before exam)",
+   "value": "$180",
+   "match": [
+    "$180"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/mcat-scheduling-fees",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-fp-standard-cancellation-refund-10-29-days-before-exam",
+   "group": "fees",
+   "label": "Standard Cancellation Refund (10-29 days before exam)",
+   "value": "$0",
+   "match": [
+    "$0"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/mcat-scheduling-fees",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-fp-fee-assistance-program-reschedule-fee-60-or-more-day",
+   "group": "fees",
+   "label": "Fee Assistance Program Reschedule Fee (60 or more days before exam)",
+   "value": "$25",
+   "match": [
+    "$25"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/mcat-scheduling-fees",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-fp-fee-assistance-program-reschedule-fee-30-59-days-bef",
+   "group": "fees",
+   "label": "Fee Assistance Program Reschedule Fee (30-59 days before exam)",
+   "value": "$45",
+   "match": [
+    "$45"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/mcat-scheduling-fees",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-fp-fee-assistance-program-reschedule-fee-10-29-days-bef",
+   "group": "fees",
+   "label": "Fee Assistance Program Reschedule Fee (10-29 days before exam)",
+   "value": "$85",
+   "match": [
+    "$85"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/mcat-scheduling-fees",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-fp-fee-assistance-program-cancellation-refund-60-or-mor",
+   "group": "fees",
+   "label": "Fee Assistance Program Cancellation Refund (60 or more days before exam)",
+   "value": "$75",
+   "match": [
+    "$75"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/mcat-scheduling-fees",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-fp-fee-assistance-program-cancellation-refund-30-59-day",
+   "group": "fees",
+   "label": "Fee Assistance Program Cancellation Refund (30-59 days before exam)",
+   "value": "$75",
+   "match": [
+    "$75"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/mcat-scheduling-fees",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-fp-fee-assistance-program-cancellation-refund-10-29-day",
+   "group": "fees",
+   "label": "Fee Assistance Program Cancellation Refund (10-29 days before exam)",
+   "value": "$0",
+   "match": [
+    "$0"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/mcat-scheduling-fees",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
   }
  ]
 }
