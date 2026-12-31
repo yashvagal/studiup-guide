@@ -291,6 +291,34 @@
    "source_name": "LSAC",
    "checked_at": "2026-12-31",
    "status": "verified"
+  },
+  {
+   "id": "lsat-fp-october-2026-primary-test-dates",
+   "group": "changes",
+   "label": "October 2026 Primary Test Dates",
+   "value": "10/7/2026, 10/8/2026, 10/9/2026, 10/10/2026",
+   "date": "2026-10-07",
+   "match": [
+    "10/7/2026, 10/8/2026, 10/9/2026, 10/10/2026"
+   ],
+   "source_url": "https://www.lsac.org/LSATdates",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-fp-october-2026-registration-deadline",
+   "group": "changes",
+   "label": "October 2026 Registration Deadline",
+   "value": "8/27/2026",
+   "date": "2026-08-27",
+   "match": [
+    "8/27/2026"
+   ],
+   "source_url": "https://www.lsac.org/LSATdates",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
   }
  ]
 }
