@@ -291,6 +291,85 @@
    "source_name": "LSAC",
    "checked_at": "2026-12-31",
    "status": "verified"
+  },
+  {
+   "id": "lsat-fp-lsat-score-preview-sign-up-prior-to-first-day-of-tes",
+   "group": "fees",
+   "label": "LSAT Score Preview (sign up prior to first day of testing)",
+   "value": "$46",
+   "match": [
+    "$46"
+   ],
+   "source_url": "https://www.lsac.org/lsat/register-lsat/lsat-cas-fees",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-fp-lsat-score-preview-sign-up-during-specified-period-a",
+   "group": "fees",
+   "label": "LSAT Score Preview (sign up during specified period after testing)",
+   "value": "$87",
+   "match": [
+    "$87"
+   ],
+   "source_url": "https://www.lsac.org/lsat/register-lsat/lsat-cas-fees",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-fp-official-candidate-lsat-score-report",
+   "group": "fees",
+   "label": "Official Candidate LSAT Score Report",
+   "value": "$50",
+   "match": [
+    "$50"
+   ],
+   "source_url": "https://www.lsac.org/lsat/register-lsat/lsat-cas-fees",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-fp-score-audit",
+   "group": "fees",
+   "label": "Score Audit",
+   "value": "$150 (or $75 if pre-approved for a fee waiver)",
+   "match": [
+    "$75",
+    "$150"
+   ],
+   "source_url": "https://www.lsac.org/lsat/register-lsat/lsat-cas-fees",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-fp-test-date-change-through-registration-deadline",
+   "group": "fees",
+   "label": "Test Date Change (through registration deadline)",
+   "value": "No charge",
+   "match": [
+    "No charge"
+   ],
+   "source_url": "https://www.lsac.org/lsat/register-lsat/lsat-cas-fees",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-fp-test-date-change-up-to-7-days-after-registration-dea",
+   "group": "fees",
+   "label": "Test Date Change (up to 7 days after registration deadline)",
+   "value": "$153",
+   "match": [
+    "$153"
+   ],
+   "source_url": "https://www.lsac.org/lsat/register-lsat/lsat-cas-fees",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
   }
  ]
 }
