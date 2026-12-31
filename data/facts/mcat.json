@@ -1193,6 +1193,45 @@
    "source_name": "AAMC",
    "checked_at": "2026-12-31",
    "status": "verified"
+  },
+  {
+   "id": "mcat-fp-fee-assistance-program-reschedule-fee-60-days",
+   "group": "fees",
+   "label": "Fee Assistance Program Reschedule Fee (60+ days)",
+   "value": "$25",
+   "match": [
+    "$25"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/mcat-scheduling-fees",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-fp-fee-assistance-program-reschedule-fee-30-59-days",
+   "group": "fees",
+   "label": "Fee Assistance Program Reschedule Fee (30-59 days)",
+   "value": "$45",
+   "match": [
+    "$45"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/mcat-scheduling-fees",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "mcat-fp-fee-assistance-program-reschedule-fee-10-29-days",
+   "group": "fees",
+   "label": "Fee Assistance Program Reschedule Fee (10-29 days)",
+   "value": "$85",
+   "match": [
+    "$85"
+   ],
+   "source_url": "https://students-residents.aamc.org/register-mcat-exam/mcat-scheduling-fees",
+   "source_name": "AAMC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
   }
  ]
 }
