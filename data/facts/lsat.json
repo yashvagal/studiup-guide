@@ -291,6 +291,170 @@
    "source_name": "LSAC",
    "checked_at": "2026-12-31",
    "status": "verified"
+  },
+  {
+   "id": "lsat-fp-lsat-score-preview-sign-up-prior-to-first-day-of-tes",
+   "group": "changes",
+   "label": "LSAT Score Preview (sign up prior to first day of testing)",
+   "value": "$46",
+   "match": [
+    "$46"
+   ],
+   "source_url": "https://www.lsac.org/lsat/register-lsat/lsat-cas-fees",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-fp-lsat-score-preview-sign-up-during-specified-period-a",
+   "group": "changes",
+   "label": "LSAT Score Preview (sign up during specified period after testing)",
+   "value": "$87",
+   "match": [
+    "$87"
+   ],
+   "source_url": "https://www.lsac.org/lsat/register-lsat/lsat-cas-fees",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-fp-official-candidate-lsat-score-report",
+   "group": "changes",
+   "label": "Official Candidate LSAT Score Report",
+   "value": "$50",
+   "match": [
+    "$50"
+   ],
+   "source_url": "https://www.lsac.org/lsat/register-lsat/lsat-cas-fees",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-fp-score-audit",
+   "group": "changes",
+   "label": "Score Audit",
+   "value": "$150 (or $75 if pre-approved for fee waiver)",
+   "match": [
+    "$75",
+    "$150"
+   ],
+   "source_url": "https://www.lsac.org/lsat/register-lsat/lsat-cas-fees",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-fp-test-date-change-up-to-7-days-after-registration-dea",
+   "group": "changes",
+   "label": "Test Date Change (up to 7 days after registration deadline)",
+   "value": "$153",
+   "match": [
+    "$153"
+   ],
+   "source_url": "https://www.lsac.org/lsat/register-lsat/lsat-cas-fees",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-fp-october-2026-primary-test-dates",
+   "group": "changes",
+   "label": "October 2026 Primary Test Dates",
+   "value": "10/7/2026, 10/8/2026, 10/9/2026, 10/10/2026",
+   "date": "2026-10-07",
+   "match": [
+    "10/7/2026, 10/8/2026, 10/9/2026, 10/10/2026"
+   ],
+   "source_url": "https://www.lsac.org/LSATdates",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-fp-november-2026-primary-test-dates",
+   "group": "changes",
+   "label": "November 2026 Primary Test Dates",
+   "value": "11/11/2026, 11/12/2026, 11/13/2026, 11/14/2026",
+   "date": "2026-11-11",
+   "match": [
+    "11/11/2026, 11/12/2026, 11/13/2026, 11/14/2026"
+   ],
+   "source_url": "https://www.lsac.org/LSATdates",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-fp-january-2027-primary-test-dates",
+   "group": "changes",
+   "label": "January 2027 Primary Test Dates",
+   "value": "1/13/2027, 1/14/2027, 1/15/2027, 1/16/2027",
+   "date": "2027-01-13",
+   "match": [
+    "1/13/2027, 1/14/2027, 1/15/2027, 1/16/2027"
+   ],
+   "source_url": "https://www.lsac.org/LSATdates",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-fp-february-2027-primary-test-dates",
+   "group": "changes",
+   "label": "February 2027 Primary Test Dates",
+   "value": "2/12/2027, 2/13/2027",
+   "date": "2027-02-12",
+   "match": [
+    "2/12/2027, 2/13/2027"
+   ],
+   "source_url": "https://www.lsac.org/LSATdates",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-fp-february-2027-lsat-puerto-rico-primary-test-dates",
+   "group": "changes",
+   "label": "February 2027: LSAT-Puerto Rico Primary Test Dates",
+   "value": "2/18/2027, 2/19/2027, 2/20/2027",
+   "date": "2027-02-18",
+   "match": [
+    "2/18/2027, 2/19/2027, 2/20/2027"
+   ],
+   "source_url": "https://www.lsac.org/LSATdates",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-fp-april-2027-primary-test-dates",
+   "group": "changes",
+   "label": "April 2027 Primary Test Dates",
+   "value": "4/8/2027, 4/9/2027, 4/10/2027",
+   "date": "2027-04-08",
+   "match": [
+    "4/8/2027, 4/9/2027, 4/10/2027"
+   ],
+   "source_url": "https://www.lsac.org/LSATdates",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "lsat-fp-june-2027-primary-test-dates",
+   "group": "changes",
+   "label": "June 2027 Primary Test Dates",
+   "value": "6/9/2027, 6/10/2027, 6/11/2027, 6/12/2027",
+   "date": "2027-06-09",
+   "match": [
+    "6/9/2027, 6/10/2027, 6/11/2027, 6/12/2027"
+   ],
+   "source_url": "https://www.lsac.org/LSATdates",
+   "source_name": "LSAC",
+   "checked_at": "2026-12-31",
+   "status": "verified"
   }
  ]
 }
