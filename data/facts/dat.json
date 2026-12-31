@@ -113,6 +113,58 @@
    "source_name": "ADA (DAT 2026 Candidate Guide)",
    "checked_at": "2026-12-31",
    "status": "verified"
+  },
+  {
+   "id": "dat-fp-waiting-period-between-attempts",
+   "group": "changes",
+   "label": "Waiting period between attempts",
+   "value": "60 days",
+   "match": [
+    "60 days"
+   ],
+   "source_url": "https://www.ada.org/en/education-careers/dental-admission-test/dat-guide",
+   "source_name": "ADA",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "dat-fp-maximum-administrations-in-a-12-month-period",
+   "group": "changes",
+   "label": "Maximum administrations in a 12-month period",
+   "value": "four (4) such administrations permitted during any 12-month period of time",
+   "match": [
+    "four (4) such administrations permitted during any 12-month period of time"
+   ],
+   "source_url": "https://www.ada.org/en/education-careers/dental-admission-test/dat-guide",
+   "source_name": "ADA",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "dat-fp-requirement-for-3-or-more-attempts",
+   "group": "changes",
+   "label": "Requirement for 3 or more attempts",
+   "value": "must apply for permission to test again, providing proof of recent application to dental school",
+   "match": [
+    "must apply for permission to test again, providing proof of recent application to dental school"
+   ],
+   "source_url": "https://www.ada.org/en/education-careers/dental-admission-test/dat-guide",
+   "source_name": "ADA",
+   "checked_at": "2026-12-31",
+   "status": "verified"
+  },
+  {
+   "id": "dat-fp-retesting-after-fifth-attempt",
+   "group": "changes",
+   "label": "Retesting after fifth attempt",
+   "value": "Subsequent to the candidate's fifth DAT attempt, the candidate may retest only once per 12-month period",
+   "match": [
+    "Subsequent to the candidate's fifth DAT attempt, the candidate may retest only once per 12-month period"
+   ],
+   "source_url": "https://www.ada.org/en/education-careers/dental-admission-test/dat-guide",
+   "source_name": "ADA",
+   "checked_at": "2026-12-31",
+   "status": "verified"
   }
  ]
 }
